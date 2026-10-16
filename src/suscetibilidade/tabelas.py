@@ -1,7 +1,6 @@
-"""Tabelas de apoio publicadas junto com os GeoParquet: cartas, municípios, resumo por UF,
-dicionário de dados e o LEIAME.md (a descrição do registro no Zenodo)."""
+"""Arquivos de apoio publicados junto com os GeoParquet: cartas, municípios, resumo por UF,
+dicionário de dados e a malha municipal usada."""
 import json
-import re
 
 import pandas as pd
 import pyarrow.parquet as pq
@@ -10,7 +9,10 @@ from . import dicionario
 from .coletar import ler_itens
 from .config import Config
 from .harmonizar import TEMAS
+from .municipios import CRS, ler_malha
 from .util import gravar
+
+MALHA_PARQUET = "malha_municipal_ibge_2024.parquet"
 
 # Cartas sem polígonos cuja causa foi conferida à mão na coleta de 2026-10-13
 MOTIVOS_CONHECIDOS = {
@@ -100,14 +102,12 @@ def tabela_resumo(attrs: pd.DataFrame) -> pd.DataFrame:
             .agg(municipios=("cd_mun", "nunique"), poligonos=("cd_mun", "size")).reset_index())
 
 
-def leiame(cfg: Config) -> None:
-    """LEIAME.md: o trecho de <saida_dir>/ZENODO.md entre os marcadores inicio-descricao e fim-descricao."""
-    if not cfg.zenodo_md.exists():
-        print(f"  [AVISO] {cfg.zenodo_md} não existe: LEIAME.md não foi gravado")
-        return
-    texto = cfg.zenodo_md.read_text(encoding="utf-8")
-    m = re.search(r"<!-- inicio-descricao -->\n(.*)<!-- fim-descricao -->", texto, re.S)
-    gravar(cfg.saida / "LEIAME.md", lambda p: p.write_text(m.group(1).strip() + "\n", encoding="utf-8"))
+def malha(cfg: Config) -> None:
+    """A malha municipal do IBGE 2024 usada para o código dos municípios, em GeoParquet, com as
+    colunas do IBGE em minúsculas."""
+    m = ler_malha(cfg.malha, todas_colunas=True)
+    gravar(cfg.saida / MALHA_PARQUET,
+           lambda p: m.to_parquet(p, compression="zstd", write_covering_bbox=True, index=False))
 
 
 def tabelas(cfg: Config) -> None:
@@ -116,6 +116,6 @@ def tabelas(cfg: Config) -> None:
                      ("resumo_por_uf.csv", tabela_resumo(attrs)),
                      ("dicionario.csv", pd.DataFrame(dicionario.linhas()))]:
         gravar(cfg.saida / nome, lambda p, df=df: df.to_csv(p, index=False))
-    leiame(cfg)
+    malha(cfg)
     print(f"  {attrs['cd_mun'].nunique()} municípios, {attrs['handle'].nunique()} cartas, {len(attrs):,} polígonos"
           f" -> {cfg.saida}")

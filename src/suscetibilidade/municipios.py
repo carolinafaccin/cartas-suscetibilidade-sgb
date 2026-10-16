@@ -19,15 +19,17 @@ def garantir_malha(caminho: Path) -> None:
         baixar_arquivo(URL_MALHA, caminho)
 
 
-def ler_malha(caminho: Path, com_geometria: bool = True) -> gpd.GeoDataFrame:
-    """cd_mun, nm_mun, sigla_uf (e geometria em EPSG:4674), do GeoPackage ou do zip do IBGE."""
+def ler_malha(caminho: Path, com_geometria: bool = True, todas_colunas: bool = False) -> gpd.GeoDataFrame:
+    """cd_mun, nm_mun, sigla_uf (ou todas as colunas do IBGE) e geometria em EPSG:4674,
+    do GeoPackage ou do zip do IBGE."""
     fonte = f"/vsizip/{caminho}" if caminho.suffix == ".zip" else str(caminho)
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")
         m = gpd.read_file(fonte, ignore_geometry=not com_geometria)
     m = m.rename(columns={c: c.lower() for c in m.columns})  # o shapefile do IBGE usa CD_MUN, NM_MUN...
     m["cd_mun"] = m["cd_mun"].astype(str)
-    m = m[["cd_mun", "nm_mun", "sigla_uf"] + (["geometry"] if com_geometria else [])]
+    if not todas_colunas:
+        m = m[["cd_mun", "nm_mun", "sigla_uf"] + (["geometry"] if com_geometria else [])]
     return m.to_crs(CRS) if com_geometria else m
 
 

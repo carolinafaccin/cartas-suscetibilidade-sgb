@@ -28,9 +28,9 @@ from .util import baixar_arquivo
 # ── Estilo ────────────────────────────────────────────────────────────────────
 FONTE_URL = "https://github.com/adobe-fonts/source-code-pro/raw/release/TTF/SourceCodePro-{}.ttf"
 TINTA, CINZA_TEXTO, EIXO, GRADE = "#383D2F", "#737464", "#DAD2CC", "#E7E1DA"
-TERRA = "#F4F0EA"                                       # fundo dos mapas
+TERRA = "#F4F0EA"                                       # fundo do mapa de um município
+TERRA_BR = "#E7E1DA"                                    # fundo do mapa do Brasil, com mais contraste com o branco
 LARANJA = ["#F0A07A", "#E2733D", "#C24A12", "#8E300B", "#561A03"]  # rampa sequencial
-VERDE = ["#A3BC88", "#6E9A4D", "#40682A", "#26451A"]    # segunda rampa sequencial
 CATEGORIAS = ["#5E8A3F", "#8C2F0C"]                     # duas categorias sem ordem
 DESTAQUE = "#D94701"                                    # série única
 # Paletas conferidas com um validador de daltonismo e contraste (rampas: luminosidade
@@ -138,9 +138,9 @@ def panorama_nacional(muns, ufs, municipios: pd.DataFrame, saidas: list[Path]) -
     fig = plt.figure(figsize=(largura, altura))
     topo, base = 1 - (HEAD + 0.75) / altura, FOOT / altura + 0.02
     ax = fig.add_axes([0.04, base, 0.92, topo - base])
-    ufs.plot(ax=ax, color=TERRA, linewidth=0)
+    ufs.plot(ax=ax, color=TERRA_BR, linewidth=0)
     handles = []
-    for (rotulo, a0, a1), cor in zip(PERIODOS, VERDE):
+    for (rotulo, a0, a1), cor in zip(PERIODOS, LARANJA[1:]):  # sem o passo mais claro, que some no fundo
         com[com["ano"].between(a0, a1)].plot(ax=ax, color=cor, linewidth=0)
         handles.append(Patch(color=cor, label=f"{rotulo} ({int(com['ano'].between(a0, a1).sum())})"))
     ufs.boundary.plot(ax=ax, color="white", linewidth=0.6)

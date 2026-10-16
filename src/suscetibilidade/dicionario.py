@@ -77,12 +77,32 @@ _CAMADAS = [
     ("coluna_classe", "texto", "Nome da coluna de classe na camada original"),
 ]
 
+_MALHA = [
+    ("cd_mun", "texto", "Código IBGE do município (7 dígitos). Inclui as áreas operacionais Lagoa Mirim (4300001) e Lagoa dos Patos (4300002), no RS, que não são municípios"),
+    ("nm_mun", "texto", "Nome do município"),
+    ("cd_rgi", "texto", "Código da região geográfica imediata"),
+    ("nm_rgi", "texto", "Nome da região geográfica imediata"),
+    ("cd_rgint", "texto", "Código da região geográfica intermediária"),
+    ("nm_rgint", "texto", "Nome da região geográfica intermediária"),
+    ("cd_uf", "texto", "Código da UF"),
+    ("nm_uf", "texto", "Nome da UF"),
+    ("sigla_uf", "texto", "Sigla da UF"),
+    ("cd_regia", "texto", "Código da grande região"),
+    ("nm_regia", "texto", "Nome da grande região"),
+    ("sigla_rg", "texto", "Sigla da grande região"),
+    ("cd_concu", "texto", "Código da concentração urbana, quando o município faz parte de uma"),
+    ("nm_concu", "texto", "Nome da concentração urbana"),
+    ("area_km2", "decimal", "Área do município em km², calculada pelo IBGE"),
+    ("geometry", "geometria", "MultiPolygon em SIRGAS 2000 (EPSG:4674), geometria original do IBGE (BR_Municipios_2024)"),
+]
+
 ARQUIVOS = {
     "suscetibilidade_<tema>_<UF>.parquet": _PARQUET,
     "cartas.csv": _CARTAS,
     "municipios.csv": _MUNICIPIOS,
     "resumo_por_uf.csv": _RESUMO,
     "camadas.csv": _CAMADAS,
+    "malha_municipal_ibge_2024.parquet": _MALHA,
 }
 
 COLUNAS_PARQUET = [c for c, _, _ in _PARQUET]

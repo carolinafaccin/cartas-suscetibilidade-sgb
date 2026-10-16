@@ -11,7 +11,8 @@ from .tabelas import parquets
 
 TEMA_PROCESSOS = {"inundacao": {"inundacao", "enxurrada"},
                   "massa": {"movimento_massa", "corrida_massa", "bacias_corrida_enxurrada"}}
-CSVS = ["cartas.csv", "municipios.csv", "resumo_por_uf.csv", "camadas.csv", "dicionario.csv"]
+CSVS = ["cartas.csv", "municipios.csv", "resumo_por_uf.csv", "camadas.csv", "dicionario.csv",
+        "malha_municipal_ibge_2024.parquet", "previa.jpg"]
 
 
 def validar(cfg: Config) -> bool:

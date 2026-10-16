@@ -52,7 +52,7 @@ def diagnostico(cfg: Config) -> str:
     if len(so_inund):
         detalhe += f"; só inundação: {_lista(so_inund)}"
 
-    md = ["| Situação | Municípios | Quais |", "|---|---:|---|",
+    md = ["| Situação | N | Descrição |", "|---|---:|---|",
           f"| Listados no portal do SGB | {len(d)} | {len(itens)} linhas do portal, {n_itens} cartas no RIGEO |",
           f"| **Incluídos na base** | **{len(inc)}** | {detalhe} |",
           f"| **Não incluídos** | **{len(fora)}** | |"]

@@ -3,7 +3,7 @@
     python pipeline.py coletar [--uf AC,ES]        portal do SGB + RIGEO -> catálogo das cartas
     python pipeline.py baixar [--uf AC,ES]         zips das cartas, conferidos pelo MD5
     python pipeline.py harmonizar [--uf AC,ES]     GeoParquet por tema e UF + camadas.csv
-    python pipeline.py tabelas                     cartas, municípios, resumo, dicionário, LEIAME.md
+    python pipeline.py tabelas                     cartas, municípios, resumo, dicionário, malha
     python pipeline.py validar                     confere a saída antes do upload
     python pipeline.py figuras                     figuras do README e previa.jpg
     python pipeline.py diagnostico                 tabela de cobertura em Markdown

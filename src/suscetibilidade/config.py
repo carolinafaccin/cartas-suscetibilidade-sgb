@@ -23,7 +23,6 @@ class Config:
         self.dados = Path(c["dados_dir"])
         self.zips = Path(c.get("zips_dir") or self.dados / "zips")
         self.saida = Path(c["saida_dir"])
-        self.zenodo_md = self.saida / "ZENODO.md"  # campos e descrição do registro; não vai no upload
         self.malha = Path(c.get("malha_municipal") or self.dados / "ibge" / "BR_Municipios_2024.zip")
         self.itens = DOCS / "itens_rigeo.csv"                # catálogo das cartas (`coletar`)
         self.manifesto = DOCS / "manifesto_download.csv"     # url, caminho, bytes, baixado_em (`baixar`)
