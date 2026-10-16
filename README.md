@@ -6,7 +6,7 @@ Este repositório tem o código completo da coleta do catálogo no portal do SGB
 
 **Data da última coleta**: 13/10/2026
 
-![Mapa do Brasil com os 839 municípios com carta, em quatro tons de laranja a vinho pelo período de publicação: até 2015 (290), 2016–2019 (252), 2020–2023 (171) e 2024–2026 (126), concentrados no Sudeste e em Santa Catarina](docs/img/panorama_nacional.png)
+![Mapa do Brasil com os 839 municípios com dados harmonizados em laranja, ao lado dos números 860 municípios com carta no portal do SGB, 839 na base e 27 UFs, e barras com a parcela dos municípios de cada grande região com carta: Sudeste 28%, Sul 16%, Norte 13%, Nordeste 6% e Centro-Oeste 4%](docs/img/panorama_nacional.png)
 
 ## Dados disponíveis na base
 
@@ -20,7 +20,7 @@ Este repositório tem o código completo da coleta do catálogo no portal do SGB
 
 Um arquivo por tema e UF (`suscetibilidade_inundacao_<UF>.parquet`, `suscetibilidade_massa_<UF>.parquet`) e cinco tabelas de apoio: `cartas.csv` (cada carta, com autores, escala e a citação recomendada pelo SGB), `municipios.csv`, `resumo_por_uf.csv`, `camadas.csv` (procedência de cada camada) e `dicionario.csv`. Vai junto a malha municipal do IBGE de 2024 usada para o código dos municípios (`malha_municipal_ibge_2024.parquet`). Cada carta tem autores próprios, e quem usa a carta de um município deve citá-la também. A descrição de cada coluna está em `dicionario.csv`, e a dos arquivos, na descrição do registro no Zenodo.
 
-![Dois mapas de Blumenau-SC: movimento de massa, com classe alta na maior parte do município e baixa no centro, e inundação, com classe alta ao longo do rio Itajaí-Açu e afluentes](docs/img/exemplo_blumenau.png)
+![Dois mapas de Encantado-RS, no Vale do Taquari: movimento de massa, com classes alta e média nas encostas de quase todo o município (28% da área em classe alta), e inundação, com classe alta ao longo do rio Taquari e afluentes (8% da área)](docs/img/exemplo_encantado.png)
 
 ![Barras horizontais com o número de municípios por processo: inundação 834 e movimento de massa 839 com classes alta, média e baixa; enxurrada 500 e corrida de massa 304 só como área suscetível; bacias 186 com classes e 6 só suscetível](docs/img/processos.png)
 
@@ -48,7 +48,7 @@ O portal do SGB lista 860 municípios com carta. Desse total, 839 entraram na ba
 
 A tabela sai de `python pipeline.py diagnostico`. Catálogo do SGB consultado em 13 de outubro de 2026.
 
-![Barras horizontais com os municípios com carta por UF: SP 217, SC 151, RJ 92 (100% dos municípios), ES 76 (97%), MG 75, e as demais UFs com menos de 40](docs/img/municipios_por_uf.png)
+![Mapa do Sudeste e do Sul com os municípios com carta em laranja: 627 dos 839, numa faixa quase contínua do litoral do Rio de Janeiro ao de Santa Catarina, com o Brasil em miniatura mostrando o recorte](docs/img/sudeste_sul.png)
 
 ![Barras com o número de cartas por ano de publicação: uma em 2006, 80 em 2014, 208 em 2015 e entre 32 e 86 por ano de 2016 a 2026](docs/img/cartas_por_ano.png)
 
