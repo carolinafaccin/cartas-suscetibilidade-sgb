@@ -1,0 +1,1677 @@
+cd_mun,tema,handle,data_carta,n_poligonos,esquemas,processos,situacao,nm_mun,sigla_uf
+1200104,inundacao,doc/22899,2022-09,418,ordinal,inundacao,usada,Brasiléia,AC
+1200104,massa,doc/22899,2022-09,7564,ordinal,movimento_massa,usada,Brasiléia,AC
+1200203,inundacao,doc/23702,2023,356,ordinal,inundacao,usada,Cruzeiro do Sul,AC
+1200203,massa,doc/23702,2023,1680,ordinal,movimento_massa,usada,Cruzeiro do Sul,AC
+1200401,inundacao,doc/14861,2014,3147,ordinal,inundacao,usada,Rio Branco,AC
+1200401,massa,doc/14861,2014,21,ordinal,movimento_massa,usada,Rio Branco,AC
+2700300,inundacao,doc/24901,2024-07,473,ordinal,inundacao,usada,Arapiraca,AL
+2700300,massa,doc/24901,2024-07,207,ordinal,movimento_massa,usada,Arapiraca,AL
+2701100,inundacao,doc/14862,2014,98,binario|ordinal,enxurrada|inundacao,usada,Branquinha,AL
+2701100,massa,doc/14862,2014,501,ordinal,movimento_massa,usada,Branquinha,AL
+2702306,inundacao,doc/14863,2014,127,ordinal,inundacao,usada,Coruripe,AL
+2702306,massa,doc/14863,2014,904,ordinal,movimento_massa,usada,Coruripe,AL
+2704302,inundacao,doc/14864,2014,246,ordinal,inundacao,usada,Maceió,AL
+2704302,massa,doc/14864,2014,1276,ordinal,movimento_massa,usada,Maceió,AL
+2704708,inundacao,doc/14865,2014,129,ordinal,inundacao,usada,Marechal Deodoro,AL
+2704708,massa,doc/14865,2014,303,ordinal,movimento_massa,usada,Marechal Deodoro,AL
+2705507,inundacao,doc/14866,2014,292,binario|ordinal,enxurrada|inundacao,usada,Murici,AL
+2705507,massa,doc/14866,2014,990,binario|ordinal,corrida_massa|movimento_massa,usada,Murici,AL
+2706448,inundacao,doc/14867,2014,55,ordinal,inundacao,usada,Paripueira,AL
+2706448,massa,doc/14867,2014,171,ordinal,movimento_massa,usada,Paripueira,AL
+2709301,inundacao,doc/14868,2014,571,binario|ordinal,enxurrada|inundacao,usada,União dos Palmares,AL
+2709301,massa,doc/14868,2014,939,ordinal,movimento_massa,usada,União dos Palmares,AL
+1301852,inundacao,doc/25706,2025-10,6218,ordinal,inundacao,usada,Iranduba,AM
+1301852,massa,doc/25706,2025-10,2809,ordinal,movimento_massa,usada,Iranduba,AM
+1302504,inundacao,doc/24401,2023,7988,ordinal,inundacao,usada,Manacapuru,AM
+1302504,massa,doc/24401,2023,33110,ordinal,movimento_massa,usada,Manacapuru,AM
+1302603,inundacao,doc/24765,2024-03,3122,binario|ordinal,enxurrada|inundacao,usada,Manaus,AM
+1302603,massa,doc/24765,2024-03,3,ordinal,movimento_massa,usada,Manaus,AM
+1304203,inundacao,doc/14874,2015,1402,ordinal,inundacao,usada,Tefé,AM
+1304203,massa,doc/14874,2015,1,ordinal,movimento_massa,usada,Tefé,AM
+1600154,inundacao,doc/22900,2022-09,221,ordinal,inundacao,usada,Pedra Branca do Amapari,AP
+1600154,massa,doc/22900,2022-09,11522,ordinal,movimento_massa,usada,Pedra Branca do Amapari,AP
+1600238,inundacao,doc/22898,2022-09,435,ordinal,inundacao,usada,Ferreira Gomes,AP
+1600238,massa,doc/22898,2022-09,5720,ordinal,movimento_massa,usada,Ferreira Gomes,AP
+1600303,inundacao,doc/14872,2015,175,ordinal,inundacao,usada,Macapá,AP
+1600303,massa,doc/14872,2015,8,ordinal,movimento_massa,usada,Macapá,AP
+1600535,inundacao,doc/21743,2020-06,449,ordinal,inundacao,usada,Porto Grande,AP
+1600535,massa,doc/21743,2020-06,3768,ordinal,movimento_massa,usada,Porto Grande,AP
+1600600,inundacao,doc/14873,2015,144,ordinal,inundacao,usada,Santana,AP
+1600600,massa,doc/14873,2015,1,ordinal,movimento_massa,usada,Santana,AP
+1600808,inundacao,doc/22696,2022-04,156,ordinal,inundacao,usada,Vitória do Jari,AP
+1600808,massa,doc/22696,2022-04,4843,ordinal,movimento_massa,usada,Vitória do Jari,AP
+2300754,inundacao,doc/14881,2015,7,ordinal,inundacao,usada,Amontada,CE
+2300754,massa,doc/14881,2015,1,ordinal,movimento_massa,usada,Amontada,CE
+2302602,inundacao,doc/24975,2024,3,ordinal,inundacao,usada,Camocim,CE
+2302602,massa,doc/24975,2024,2,ordinal,movimento_massa,usada,Camocim,CE
+2303709,inundacao,doc/14882,2015,83,binario|ordinal,enxurrada|inundacao,usada,Caucaia,CE
+2303709,massa,doc/14882,2015,590,binario|ordinal,corrida_massa|movimento_massa,usada,Caucaia,CE
+2304251,inundacao,doc/24976,2024,3,ordinal,inundacao,usada,Cruz,CE
+2304251,massa,doc/24976,2024,2,ordinal,movimento_massa,usada,Cruz,CE
+2304400,inundacao,doc/14883,2015,335,ordinal,inundacao,usada,Fortaleza,CE
+2304400,massa,doc/14883,2015,105,ordinal,movimento_massa,usada,Fortaleza,CE
+2306405,inundacao,doc/26030,2026-04,1788,binario|ordinal,enxurrada|inundacao,usada,Itapipoca,CE
+2306405,massa,doc/26030,2026-04,1733,binario|ordinal,corrida_massa|movimento_massa,usada,Itapipoca,CE
+2307007,inundacao,doc/14884,2014,196,ordinal,inundacao,usada,Jaguaruana,CE
+2307007,massa,doc/14884,2014,46,ordinal,movimento_massa,usada,Jaguaruana,CE
+2307254,inundacao,doc/24737,2024-02,5,ordinal,inundacao,usada,Jijoca de Jericoacoara,CE
+2307254,massa,doc/24737,2024-02,12,ordinal,movimento_massa,usada,Jijoca de Jericoacoara,CE
+2307502,inundacao,doc/14885,2014,198,ordinal,inundacao,usada,Lavras da Mangabeira,CE
+2307502,massa,doc/14885,2014,1124,binario|ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Lavras da Mangabeira,CE
+2307700,inundacao,doc/23906,2023,19,binario|ordinal,enxurrada|inundacao,usada,Maranguape,CE
+2307700,massa,doc/23906,2023,10,binario|ordinal,corrida_massa|movimento_massa,usada,Maranguape,CE
+2308708,inundacao,doc/14886,2014,1693,ordinal,inundacao,usada,Morada Nova,CE
+2308708,massa,doc/14886,2014,2367,binario|ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Morada Nova,CE
+2310100,inundacao,doc/23758,2023-04,14,binario|ordinal,enxurrada|inundacao,usada,Palmácia,CE
+2310100,massa,doc/23758,2023-04,292,ordinal,movimento_massa,usada,Palmácia,CE
+2312908,inundacao,doc/14887,2014,1913,ordinal,inundacao,usada,Sobral,CE
+2312908,massa,doc/14887,2014,1829,binario|ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Sobral,CE
+2313807,inundacao,doc/26073,2026-05,89,binario|ordinal,enxurrada|inundacao,usada,Uruburetama,CE
+2313807,massa,doc/26073,2026-05,514,binario|ordinal,corrida_massa|movimento_massa,usada,Uruburetama,CE
+5300108,inundacao,doc/23754,2023-04,5224,binario|ordinal,enxurrada|inundacao,usada,Brasília,DF
+5300108,massa,doc/23754,2023-04,8735,ordinal,movimento_massa,usada,Brasília,DF
+3200102,inundacao,doc/15997,2016,1440,binario|ordinal,enxurrada|inundacao,usada,Afonso Cláudio,ES
+3200102,massa,doc/15997,2016,17687,binario|ordinal,corrida_massa|movimento_massa,usada,Afonso Cláudio,ES
+3200136,inundacao,doc/19213,2018-03,456,binario|ordinal,enxurrada|inundacao,usada,Águia Branca,ES
+3200136,massa,doc/19213,2018-03,5286,ordinal,movimento_massa,usada,Águia Branca,ES
+3200169,inundacao,doc/14888,2015,7398,binario|ordinal,enxurrada|inundacao,usada,Água Doce do Norte,ES
+3200169,massa,doc/14888,2015,16,binario|ordinal,corrida_massa|movimento_massa,usada,Água Doce do Norte,ES
+3200201,inundacao,doc/14889,2015,1624,binario|ordinal,enxurrada|inundacao,usada,Alegre,ES
+3200201,massa,doc/14889,2015,2936,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Alegre,ES
+3200300,inundacao,doc/16340,2016,284,binario|ordinal,enxurrada|inundacao,usada,Alfredo Chaves,ES
+3200300,massa,doc/16340,2016,96,binario|ordinal,corrida_massa|movimento_massa,usada,Alfredo Chaves,ES
+3200359,inundacao,doc/17711,2016-09,51,binario|ordinal,enxurrada|inundacao,usada,Alto Rio Novo,ES
+3200359,massa,doc/17711,2016-09,7,binario|ordinal,corrida_massa|movimento_massa,usada,Alto Rio Novo,ES
+3200409,inundacao,doc/15663,2015,2640,binario|ordinal,enxurrada|inundacao,usada,Anchieta,ES
+3200409,massa,doc/15663,2015,3882,binario|ordinal,corrida_massa|movimento_massa,usada,Anchieta,ES
+3200508,inundacao,doc/16416,2016,634,binario|ordinal,enxurrada|inundacao,usada,Apiacá,ES
+3200508,massa,doc/16416,2016,2041,binario|ordinal,corrida_massa|movimento_massa,usada,Apiacá,ES
+3200607,inundacao,doc/14890,2015,2447,binario|ordinal,enxurrada|inundacao,usada,Aracruz,ES
+3200607,massa,doc/14890,2015,3,ordinal,movimento_massa,usada,Aracruz,ES
+3200706,inundacao,doc/18172,2017-10,9,binario|ordinal,enxurrada|inundacao,usada,Atílio Vivácqua,ES
+3200706,massa,doc/18172,2017-10,654,binario|ordinal,corrida_massa|movimento_massa,usada,Atílio Vivácqua,ES
+3200805,inundacao,doc/15669,2015,358,binario|ordinal,enxurrada|inundacao,usada,Baixo Guandu,ES
+3200805,massa,doc/15669,2015,12191,binario|ordinal,corrida_massa|movimento_massa,usada,Baixo Guandu,ES
+3200904,inundacao,doc/17407,2017,1309,binario|ordinal,enxurrada|inundacao,usada,Barra de São Francisco,ES
+3200904,massa,doc/17407,2017,11189,binario|ordinal,corrida_massa|movimento_massa,usada,Barra de São Francisco,ES
+3201100,inundacao,doc/14891,2015,91,ordinal,inundacao,usada,Bom Jesus do Norte,ES
+3201100,massa,doc/14891,2015,9,ordinal,movimento_massa,usada,Bom Jesus do Norte,ES
+3201159,inundacao,doc/17195,2016,186,binario|ordinal,enxurrada|inundacao,usada,Brejetuba,ES
+3201159,massa,doc/17195,2016,7319,binario|ordinal,corrida_massa|movimento_massa,usada,Brejetuba,ES
+3201209,inundacao,doc/14892,2015,1733,binario|ordinal,enxurrada|inundacao,usada,Cachoeiro de Itapemirim,ES
+3201209,massa,doc/14892,2015,2223,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Cachoeiro de Itapemirim,ES
+3201308,inundacao,doc/14893,2015,467,binario|ordinal,enxurrada|inundacao,usada,Cariacica,ES
+3201308,massa,doc/14893,2015,614,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Cariacica,ES
+3201407,inundacao,doc/19411,2018-06,160,binario|ordinal,enxurrada|inundacao,usada,Castelo,ES
+3201407,massa,doc/19411,2018-06,3966,binario|ordinal,corrida_massa|movimento_massa,usada,Castelo,ES
+3201506,inundacao,doc/14894,2015,1564,binario|ordinal,enxurrada|inundacao,usada,Colatina,ES
+3201506,massa,doc/14894,2015,14011,binario|ordinal,corrida_massa|movimento_massa,usada,Colatina,ES
+3201605,inundacao,doc/19802,2018-08,19,ordinal,inundacao,usada,Conceição da Barra,ES
+3201605,massa,doc/19802,2018-08,3039,ordinal,movimento_massa,usada,Conceição da Barra,ES
+3201704,inundacao,doc/15566,2016,756,binario|ordinal,enxurrada|inundacao,usada,Conceição do Castelo,ES
+3201704,massa,doc/15566,2016,6901,binario|ordinal,corrida_massa|movimento_massa,usada,Conceição do Castelo,ES
+3201803,inundacao,doc/16518,2016,1499,binario|ordinal,enxurrada|inundacao,usada,Divino de São Lourenço,ES
+3201803,massa,doc/16518,2016,3280,binario|ordinal,corrida_massa|movimento_massa,usada,Divino de São Lourenço,ES
+3201902,inundacao,doc/22486,2017-04,5252,binario|ordinal,enxurrada|inundacao,usada,Domingos Martins,ES
+3201902,massa,doc/22486,2017-04,27749,binario|ordinal,corrida_massa|movimento_massa,usada,Domingos Martins,ES
+3202009,inundacao,doc/15996,2016,1393,binario|ordinal,enxurrada|inundacao,usada,Dores do Rio Preto,ES
+3202009,massa,doc/15996,2016,2532,binario|ordinal,corrida_massa|movimento_massa,usada,Dores do Rio Preto,ES
+3202108,inundacao,doc/21283,2019-08,1,binario,enxurrada,usada,Ecoporanga,ES
+3202108,massa,doc/21283,2019-08,19791,binario|ordinal,corrida_massa|movimento_massa,usada,Ecoporanga,ES
+3202207,inundacao,doc/19803,2018-07,1091,binario|ordinal,enxurrada|inundacao,usada,Fundão,ES
+3202207,massa,doc/19803,2018-07,3032,binario|ordinal,corrida_massa|movimento_massa,usada,Fundão,ES
+3202256,inundacao,doc/15670,2015,1923,binario|ordinal,enxurrada|inundacao,usada,Governador Lindenberg,ES
+3202256,massa,doc/15670,2015,1098,binario|ordinal,corrida_massa|movimento_massa,usada,Governador Lindenberg,ES
+3202306,inundacao,doc/14895,2015,62,binario|ordinal,enxurrada|inundacao,usada,Guaçuí,ES
+3202306,massa,doc/14895,2015,3878,binario|ordinal,corrida_massa|movimento_massa,usada,Guaçuí,ES
+3202405,inundacao,doc/15671,2015,645,binario|ordinal,enxurrada|inundacao,usada,Guarapari,ES
+3202405,massa,doc/15671,2015,8654,binario|ordinal,corrida_massa|movimento_massa,usada,Guarapari,ES
+3202454,inundacao,doc/17172,2016,472,binario|ordinal,enxurrada|inundacao,usada,Ibatiba,ES
+3202454,massa,doc/17172,2016,11802,binario|ordinal,corrida_massa|movimento_massa,usada,Ibatiba,ES
+3202504,inundacao,doc/19807,2018-08,237,binario|ordinal,enxurrada|inundacao,usada,Ibiraçu,ES
+3202504,massa,doc/19807,2018-08,1390,binario|ordinal,corrida_massa|movimento_massa,usada,Ibiraçu,ES
+3202553,inundacao,doc/16476,2016,1302,binario|ordinal,enxurrada|inundacao,usada,Ibitirama,ES
+3202553,massa,doc/16476,2016,5983,binario|ordinal,corrida_massa|movimento_massa,usada,Ibitirama,ES
+3202603,inundacao,doc/19401,2018,17,binario|ordinal,enxurrada|inundacao,usada,Iconha,ES
+3202603,massa,doc/19401,2018,7,binario|ordinal,corrida_massa|movimento_massa,usada,Iconha,ES
+3202652,inundacao,doc/18306,2017-10,246,binario|ordinal,enxurrada|inundacao,usada,Irupi,ES
+3202652,massa,doc/18306,2017-10,822,ordinal,movimento_massa,usada,Irupi,ES
+3202702,inundacao,doc/15984,2016,71,binario|ordinal,enxurrada|inundacao,usada,Itaguaçu,ES
+3202702,massa,doc/15984,2016,38,binario|ordinal,corrida_massa|movimento_massa,usada,Itaguaçu,ES
+3202801,inundacao,doc/18390,2017-11,623,ordinal,inundacao,usada,Itapemirim,ES
+3202801,massa,doc/18390,2017-11,1332,ordinal,movimento_massa,usada,Itapemirim,ES
+3202900,inundacao,doc/15672,2016,194,binario|ordinal,enxurrada|inundacao,usada,Itarana,ES
+3202900,massa,doc/15672,2016,5078,binario|ordinal,corrida_massa|movimento_massa,usada,Itarana,ES
+3203007,inundacao,doc/16478,2016,2062,binario|ordinal,enxurrada|inundacao,usada,Iúna,ES
+3203007,massa,doc/16478,2016,7934,binario|ordinal,corrida_massa|movimento_massa,usada,Iúna,ES
+3203056,inundacao,doc/19002,2018-02,1383,ordinal,inundacao,usada,Jaguaré,ES
+3203056,massa,doc/19002,2018-02,926,ordinal,movimento_massa,usada,Jaguaré,ES
+3203106,inundacao,doc/15673,2016,373,binario|ordinal,enxurrada|inundacao,usada,Jerônimo Monteiro,ES
+3203106,massa,doc/15673,2016,2150,binario|ordinal,corrida_massa|movimento_massa,usada,Jerônimo Monteiro,ES
+3203130,inundacao,doc/15675,2015,552,binario|ordinal,enxurrada|inundacao,usada,João Neiva,ES
+3203130,massa,doc/15675,2015,19,binario|ordinal,corrida_massa|movimento_massa,usada,João Neiva,ES
+3203163,inundacao,doc/14896,2015,168,binario|ordinal,enxurrada|inundacao,usada,Laranja da Terra,ES
+3203163,massa,doc/14896,2015,4987,ordinal,movimento_massa,usada,Laranja da Terra,ES
+3203205,inundacao,doc/19380,2018-05,292,binario|ordinal,enxurrada|inundacao,usada,Linhares,ES
+3203205,massa,doc/19380,2018-05,6,binario|ordinal,corrida_massa|movimento_massa,usada,Linhares,ES
+3203304,inundacao,doc/17726,2016-09,2376,binario|ordinal,enxurrada|inundacao,usada,Mantenópolis,ES
+3203304,massa,doc/17726,2016-09,4561,binario|ordinal,corrida_massa|movimento_massa,usada,Mantenópolis,ES
+3203320,inundacao,doc/19379,2018-05,3,ordinal,inundacao,usada,Marataízes,ES
+3203320,massa,doc/19379,2018-05,2,ordinal,movimento_massa,usada,Marataízes,ES
+3203353,inundacao,doc/15677,2016,2480,binario|ordinal,enxurrada|inundacao,usada,Marilândia,ES
+3203353,massa,doc/15677,2016,1501,binario|ordinal,corrida_massa|movimento_massa,usada,Marilândia,ES
+3203403,inundacao,doc/14898,2015,522,binario|ordinal,enxurrada|inundacao,usada,Mimoso do Sul,ES
+3203403,massa,doc/14898,2015,10205,binario|ordinal,corrida_massa|movimento_massa,usada,Mimoso do Sul,ES
+3203502,inundacao,doc/20188,2018-09,3,ordinal,inundacao,usada,Montanha,ES
+3203502,massa,doc/20188,2018-09,3,ordinal,movimento_massa,usada,Montanha,ES
+3203601,inundacao,doc/20047,2018-08,3,ordinal,inundacao,usada,Mucurici,ES
+3203601,massa,doc/20047,2018-08,3,ordinal,movimento_massa,usada,Mucurici,ES
+3203700,inundacao,doc/17215,2016,677,binario|ordinal,enxurrada|inundacao,usada,Muniz Freire,ES
+3203700,massa,doc/17215,2016,11550,binario|ordinal,corrida_massa|movimento_massa,usada,Muniz Freire,ES
+3203809,inundacao,doc/15679,2016,555,binario|ordinal,enxurrada|inundacao,usada,Muqui,ES
+3203809,massa,doc/15679,2016,5260,binario|ordinal,corrida_massa|movimento_massa,usada,Muqui,ES
+3203908,inundacao,doc/14899,2015,2488,binario|ordinal,enxurrada|inundacao,usada,Nova Venécia,ES
+3203908,massa,doc/14899,2015,11813,binario|ordinal,corrida_massa|movimento_massa,usada,Nova Venécia,ES
+3204005,inundacao,doc/15878,2016,4630,binario|ordinal,enxurrada|inundacao,usada,Pancas,ES
+3204005,massa,doc/15878,2016,4899,binario|ordinal,corrida_massa|movimento_massa,usada,Pancas,ES
+3204054,inundacao,doc/20046,2018-08,248,ordinal,inundacao,usada,Pedro Canário,ES
+3204054,massa,doc/20046,2018-08,3,ordinal,movimento_massa,usada,Pedro Canário,ES
+3204104,inundacao,doc/20192,2018-09,667,ordinal,inundacao,usada,Pinheiros,ES
+3204104,massa,doc/20192,2018-09,4888,ordinal,movimento_massa,usada,Pinheiros,ES
+3204203,inundacao,doc/15678,2015,224,binario|ordinal,enxurrada|inundacao,usada,Piúma,ES
+3204203,massa,doc/15678,2015,408,ordinal,movimento_massa,usada,Piúma,ES
+3204252,inundacao,doc/20191,2018-09,11,binario|ordinal,enxurrada|inundacao,usada,Ponto Belo,ES
+3204252,massa,doc/20191,2018-09,3,ordinal,movimento_massa,usada,Ponto Belo,ES
+3204302,inundacao,doc/19262,2018-04,3,ordinal,inundacao,usada,Presidente Kennedy,ES
+3204302,massa,doc/19262,2018-04,3,ordinal,movimento_massa,usada,Presidente Kennedy,ES
+3204351,inundacao,doc/15680,2015,2410,binario|ordinal,enxurrada|inundacao,usada,Rio Bananal,ES
+3204351,massa,doc/15680,2015,1851,ordinal,movimento_massa,usada,Rio Bananal,ES
+3204401,inundacao,doc/14900,2015,502,binario|ordinal,enxurrada|inundacao,usada,Rio Novo do Sul,ES
+3204401,massa,doc/14900,2015,667,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Rio Novo do Sul,ES
+3204500,inundacao,doc/14901,2015,970,binario|ordinal,enxurrada|inundacao,usada,Santa Leopoldina,ES
+3204500,massa,doc/14901,2015,2711,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Santa Leopoldina,ES
+3204559,inundacao,doc/15681,2016,675,binario|ordinal,enxurrada|inundacao,usada,Santa Maria de Jetibá,ES
+3204559,massa,doc/15681,2016,15434,ordinal,movimento_massa,usada,Santa Maria de Jetibá,ES
+3204609,inundacao,doc/16118,2016,748,binario|ordinal,enxurrada|inundacao,usada,Santa Teresa,ES
+3204609,massa,doc/16118,2016,4778,binario|ordinal,corrida_massa|movimento_massa,usada,Santa Teresa,ES
+3204658,inundacao,doc/15674,2015,1353,binario|ordinal,enxurrada|inundacao,usada,São Domingos do Norte,ES
+3204658,massa,doc/15674,2015,711,ordinal,movimento_massa,usada,São Domingos do Norte,ES
+3204708,inundacao,doc/15676,2015,3673,binario|ordinal,enxurrada|inundacao,usada,São Gabriel da Palha,ES
+3204708,massa,doc/15676,2015,914,ordinal,movimento_massa,usada,São Gabriel da Palha,ES
+3204807,inundacao,doc/16119,2016,3661,binario|ordinal,enxurrada|inundacao,usada,São José do Calçado,ES
+3204807,massa,doc/16119,2016,3140,binario|ordinal,corrida_massa|movimento_massa,usada,São José do Calçado,ES
+3204906,inundacao,doc/20825,2019-02,1104,ordinal,inundacao,usada,São Mateus,ES
+3204906,massa,doc/20825,2019-02,6791,ordinal,movimento_massa,usada,São Mateus,ES
+3204955,inundacao,doc/15686,2016,43,binario|ordinal,enxurrada|inundacao,usada,São Roque do Canaã,ES
+3204955,massa,doc/15686,2016,22,binario|ordinal,corrida_massa|movimento_massa,usada,São Roque do Canaã,ES
+3205002,inundacao,doc/20049,2018-08,952,binario|ordinal,enxurrada|inundacao,usada,Serra,ES
+3205002,massa,doc/20049,2018-08,2840,binario|ordinal,corrida_massa|movimento_massa,usada,Serra,ES
+3205010,inundacao,doc/19001,2018-02,1056,ordinal,inundacao,usada,Sooretama,ES
+3205010,massa,doc/19001,2018-02,1267,ordinal,movimento_massa,usada,Sooretama,ES
+3205036,inundacao,doc/14902,2015,761,binario|ordinal,enxurrada|inundacao,usada,Vargem Alta,ES
+3205036,massa,doc/14902,2015,1720,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Vargem Alta,ES
+3205069,inundacao,doc/19812,2018-07,469,binario|ordinal,enxurrada|inundacao,usada,Venda Nova do Imigrante,ES
+3205069,massa,doc/19812,2018-07,814,binario|ordinal,corrida_massa|movimento_massa,usada,Venda Nova do Imigrante,ES
+3205101,inundacao,doc/15781,2015,1018,binario|ordinal,enxurrada|inundacao,usada,Viana,ES
+3205101,massa,doc/15781,2015,873,binario|ordinal,corrida_massa|movimento_massa,usada,Viana,ES
+3205150,inundacao,doc/19456,2018-06,2885,binario|ordinal,enxurrada|inundacao,usada,Vila Pavão,ES
+3205150,massa,doc/19456,2018-06,1424,binario|ordinal,corrida_massa|movimento_massa,usada,Vila Pavão,ES
+3205176,inundacao,doc/19455,2018-06,860,binario|ordinal,enxurrada|inundacao,usada,Vila Valério,ES
+3205176,massa,doc/19455,2018-06,615,ordinal,movimento_massa,usada,Vila Valério,ES
+3205200,inundacao,doc/14903,2015,256,binario|ordinal,enxurrada|inundacao,usada,Vila Velha,ES
+3205200,massa,doc/14903,2015,85,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Vila Velha,ES
+3205309,inundacao,doc/14904,2015,244,binario|ordinal,enxurrada|inundacao,usada,Vitória,ES
+3205309,massa,doc/14904,2015,509,ordinal,movimento_massa,usada,Vitória,ES
+5201108,inundacao,doc/24634,2024,1427,binario|ordinal,enxurrada|inundacao,usada,Anápolis,GO
+5201108,massa,doc/24634,2024,52,ordinal,movimento_massa,usada,Anápolis,GO
+5201405,inundacao,doc/22168,2021-02,310,ordinal,inundacao,usada,Aparecida de Goiânia,GO
+5201405,massa,doc/22168,2021-02,348,ordinal,movimento_massa,usada,Aparecida de Goiânia,GO
+5204854,inundacao,doc/24635,2024,249,ordinal,inundacao,usada,Campo Limpo de Goiás,GO
+5204854,massa,doc/24635,2024,37,ordinal,movimento_massa,usada,Campo Limpo de Goiás,GO
+5208707,inundacao,doc/22761,2022-06,649,ordinal,inundacao,usada,Goiânia,GO
+5208707,massa,doc/22761,2022-06,1006,ordinal,movimento_massa,usada,Goiânia,GO
+2100055,inundacao,doc/25563,2025,3434,ordinal,inundacao,usada,Açailândia,MA
+2100055,massa,doc/25563,2025,17097,ordinal,movimento_massa,usada,Açailândia,MA
+2100204,inundacao,doc/25564,2025,4538,ordinal,inundacao,usada,Alcântara,MA
+2100204,massa,doc/25564,2025,3473,ordinal,movimento_massa,usada,Alcântara,MA
+2101202,inundacao,doc/14905,2015,511,ordinal,inundacao,usada,Bacabal,MA
+2101202,massa,doc/14905,2015,21,ordinal,movimento_massa,usada,Bacabal,MA
+2101707,inundacao,doc/22339,2021-09,519,ordinal,inundacao,usada,Barreirinhas,MA
+2101707,massa,doc/22339,2021-09,108,ordinal,movimento_massa,usada,Barreirinhas,MA
+2102036,inundacao,doc/25565,2025,1781,ordinal,inundacao,usada,Bom Jesus das Selvas,MA
+2102036,massa,doc/25565,2025,22925,ordinal,movimento_massa,usada,Bom Jesus das Selvas,MA
+2104800,inundacao,doc/14906,2015,1709,binario|ordinal,enxurrada|inundacao,usada,Grajaú,MA
+2104800,massa,doc/14906,2015,12413,ordinal,movimento_massa,usada,Grajaú,MA
+2105302,inundacao,doc/14907,2015,2031,ordinal,inundacao,usada,Imperatriz,MA
+2105302,massa,doc/14907,2015,684,ordinal,movimento_massa,usada,Imperatriz,MA
+2108207,inundacao,doc/14908,2015,1303,ordinal,inundacao,usada,Pedreiras,MA
+2108207,massa,doc/14908,2015,3079,ordinal,movimento_massa,usada,Pedreiras,MA
+2108603,inundacao,doc/24638,2024,2186,ordinal,inundacao,usada,Pinheiro,MA
+2108603,massa,doc/24638,2024,3,ordinal,movimento_massa,usada,Pinheiro,MA
+2111300,inundacao,doc/14909,2015,1982,ordinal,inundacao,usada,São Luís,MA
+2111300,massa,doc/14909,2015,27,ordinal,movimento_massa,usada,São Luís,MA
+2112233,inundacao,doc/14910,2015,594,ordinal,inundacao,usada,Trizidela do Vale,MA
+2112233,massa,doc/14910,2015,2192,ordinal,movimento_massa,usada,Trizidela do Vale,MA
+2112506,inundacao,doc/24641,2024,499,ordinal,inundacao,usada,Tutóia,MA
+2112506,massa,doc/24641,2024,1,ordinal,movimento_massa,usada,Tutóia,MA
+2112902,inundacao,doc/14911,2015,33,ordinal,inundacao,usada,Vitória do Mearim,MA
+2112902,massa,doc/14911,2015,136,ordinal,movimento_massa,usada,Vitória do Mearim,MA
+5002704,inundacao,doc/22939,2022-10,3,ordinal,inundacao,usada,Campo Grande,MS
+5002704,massa,doc/22939,2022-10,90,ordinal,movimento_massa,usada,Campo Grande,MS
+5003207,inundacao,doc/14913,2015,91,binario|ordinal,enxurrada|inundacao,usada,Corumbá,MS
+5003207,massa,doc/14913,2015,199,binario|ordinal,corrida_massa|movimento_massa,usada,Corumbá,MS
+5003702,inundacao,doc/24334,2023,3,ordinal,inundacao,usada,Dourados,MS
+5003702,massa,doc/24334,2023,3,ordinal,movimento_massa,usada,Dourados,MS
+5005202,inundacao,doc/14913,2015,29,binario|ordinal,enxurrada|inundacao,usada,Ladário,MS
+5005202,massa,doc/14913,2015,57,binario|ordinal,corrida_massa|movimento_massa,usada,Ladário,MS
+5006606,inundacao,doc/24741,2024-02,5293,binario|ordinal,enxurrada|inundacao,usada,Ponta Porã,MS
+5006606,massa,doc/24741,2024-02,3,ordinal,movimento_massa,usada,Ponta Porã,MS
+5100201,inundacao,doc/25626,2025,7251,ordinal,inundacao,usada,Água Boa,MT
+5100201,massa,doc/25626,2025,517,ordinal,movimento_massa,usada,Água Boa,MT
+5101308,inundacao,doc/25705,2025-10,402,ordinal,inundacao,usada,Arenápolis,MT
+5101308,massa,doc/25705,2025-10,542,ordinal,movimento_massa,usada,Arenápolis,MT
+5103007,inundacao,doc/25797,2025,3905,binario|ordinal,enxurrada|inundacao,usada,Chapada dos Guimarães,MT
+5103007,massa,doc/25797,2025,22948,ordinal,movimento_massa,usada,Chapada dos Guimarães,MT
+5103304,inundacao,doc/14912,2015,2,ordinal,inundacao,usada,Comodoro,MT
+5103304,massa,doc/14912,2015,3,ordinal,movimento_massa,usada,Comodoro,MT
+5103403,inundacao,doc/22635,2022-02,2016,binario|ordinal,enxurrada|inundacao,usada,Cuiabá,MT
+5103403,massa,doc/22635,2022-02,6708,binario|ordinal,corrida_massa|movimento_massa,usada,Cuiabá,MT
+5106257,inundacao,doc/25627,2025,10360,ordinal,inundacao,usada,Nova Xavantina,MT
+5106257,massa,doc/25627,2025,1781,ordinal,movimento_massa,usada,Nova Xavantina,MT
+5106752,inundacao,doc/25972,2026-03,7226,ordinal,inundacao,usada,Pontes e Lacerda,MT
+5106752,massa,doc/25972,2026-03,8610,ordinal,movimento_massa,usada,Pontes e Lacerda,MT
+5106828,inundacao,doc/24640,2024,3,ordinal,inundacao,usada,Porto Esperidião,MT
+5106828,massa,doc/24640,2024,6,ordinal,movimento_massa,usada,Porto Esperidião,MT
+5107909,inundacao,doc/25533,2025-05,5258,ordinal,inundacao,usada,Sinop,MT
+5107909,massa,doc/25533,2025-05,4828,ordinal,movimento_massa,usada,Sinop,MT
+5108055,inundacao,doc/25403,2025,1994,ordinal,inundacao,usada,Terra Nova do Norte,MT
+5108055,massa,doc/25403,2025,10190,ordinal,movimento_massa,usada,Terra Nova do Norte,MT
+5108402,inundacao,doc/25663,2025,3,ordinal,inundacao,usada,Várzea Grande,MT
+5108402,massa,doc/25663,2025,3,ordinal,movimento_massa,usada,Várzea Grande,MT
+1500404,inundacao,doc/14983,2015,207,ordinal,inundacao,usada,Alenquer,PA
+1500404,massa,doc/14983,2015,59,ordinal,movimento_massa,usada,Alenquer,PA
+1500503,inundacao,doc/14984,2015,14,ordinal,inundacao,usada,Almeirim,PA
+1500503,massa,doc/14984,2015,389,ordinal,movimento_massa,usada,Almeirim,PA
+1500602,inundacao,doc/14985,2015,38911,ordinal,inundacao,usada,Altamira,PA
+1500602,massa,doc/14985,2015,3,ordinal,movimento_massa,usada,Altamira,PA
+1501204,inundacao,doc/14986,2014,127,ordinal,inundacao,usada,Baião,PA
+1501204,massa,doc/14986,2014,8,ordinal,movimento_massa,usada,Baião,PA
+1501303,inundacao,doc/24414,2023,2831,ordinal,inundacao,usada,Barcarena,PA
+1501303,massa,doc/24414,2023,598,ordinal,movimento_massa,usada,Barcarena,PA
+1501402,inundacao,doc/14987,2015,151,ordinal,inundacao,usada,Belém,PA
+1501402,massa,doc/14987,2015,1,ordinal,movimento_massa,usada,Belém,PA
+1502103,inundacao,doc/25447,2025-02,4456,ordinal,inundacao,usada,Cametá,PA
+1502103,massa,doc/25447,2025-02,208,ordinal,movimento_massa,usada,Cametá,PA
+1502152,inundacao,doc/23403,2023-01,501,binario|ordinal,enxurrada|inundacao,usada,Canaã dos Carajás,PA
+1502152,massa,doc/23403,2023-01,520,ordinal,movimento_massa,usada,Canaã dos Carajás,PA
+1502400,inundacao,doc/22833,2022,3,ordinal,inundacao,usada,Castanhal,PA
+1502400,massa,doc/22833,2022,1,ordinal,movimento_massa,usada,Castanhal,PA
+1503507,inundacao,doc/24762,2024-03,1625,ordinal,inundacao,usada,Irituia,PA
+1503507,massa,doc/24762,2024-03,4947,ordinal,movimento_massa,usada,Irituia,PA
+1503606,inundacao,doc/14989,2014,2193,ordinal,inundacao,usada,Itaituba,PA
+1503606,massa,doc/14989,2014,9467,ordinal,movimento_massa,usada,Itaituba,PA
+1503903,inundacao,doc/24764,2024-03,4083,ordinal,inundacao,usada,Juruti,PA
+1503903,massa,doc/24764,2024-03,8071,ordinal,movimento_massa,usada,Juruti,PA
+1504208,inundacao,doc/14990,2015,386,ordinal,inundacao,usada,Marabá,PA
+1504208,massa,doc/14990,2015,639,ordinal,movimento_massa,usada,Marabá,PA
+1504802,inundacao,doc/14991,2015,2996,ordinal,inundacao,usada,Monte Alegre,PA
+1504802,massa,doc/14991,2015,945,ordinal,movimento_massa,usada,Monte Alegre,PA
+1505106,inundacao,doc/14992,2014,114,ordinal,inundacao,usada,Óbidos,PA
+1505106,massa,doc/14992,2014,333,ordinal,movimento_massa,usada,Óbidos,PA
+1505304,inundacao,doc/14993,2014,114,ordinal,inundacao,usada,Oriximiná,PA
+1505304,massa,doc/14993,2014,333,ordinal,movimento_massa,usada,Oriximiná,PA
+1505502,inundacao,doc/24402,2023,623,ordinal,inundacao,usada,Paragominas,PA
+1505502,massa,doc/24402,2023,13870,ordinal,movimento_massa,usada,Paragominas,PA
+1505536,inundacao,doc/23419,2023-01,567,binario|ordinal,enxurrada|inundacao,usada,Parauapebas,PA
+1505536,massa,doc/23419,2023-01,1273,ordinal,movimento_massa,usada,Parauapebas,PA
+1505908,inundacao,doc/14995,2014,51,ordinal,inundacao,usada,Porto de Moz,PA
+1505908,massa,doc/14995,2014,1174,ordinal,movimento_massa,usada,Porto de Moz,PA
+1506005,inundacao,doc/14994,2014,18,ordinal,inundacao,usada,Prainha,PA
+1506005,massa,doc/14994,2014,38,ordinal,movimento_massa,usada,Prainha,PA
+1506195,inundacao,doc/14996,2014,1,ordinal,inundacao,usada,Rurópolis,PA
+1506195,massa,doc/14996,2014,3,ordinal,movimento_massa,usada,Rurópolis,PA
+1506807,inundacao,doc/14998,2015,887,ordinal,inundacao,usada,Santarém,PA
+1506807,massa,doc/14998,2015,1021,ordinal,movimento_massa,usada,Santarém,PA
+1507508,inundacao,doc/14999,2015,24,ordinal,inundacao,usada,São João do Araguaia,PA
+1507508,massa,doc/14999,2015,1876,ordinal,movimento_massa,usada,São João do Araguaia,PA
+1508050,inundacao,doc/25511,2025-04,2170,ordinal,inundacao,usada,Trairão,PA
+1508050,massa,doc/25511,2025-04,48752,ordinal,movimento_massa,usada,Trairão,PA
+1508100,inundacao,doc/15000,2015,94,ordinal,inundacao,usada,Tucuruí,PA
+1508100,massa,doc/15000,2015,1323,ordinal,movimento_massa,usada,Tucuruí,PA
+1508407,inundacao,doc/23907,2023,925,ordinal,inundacao,usada,Xinguara,PA
+1508407,massa,doc/23907,2023,4856,ordinal,movimento_massa,usada,Xinguara,PA
+2503209,inundacao,doc/25399,2025,167,ordinal,inundacao,usada,Cabedelo,PB
+2503209,massa,doc/25399,2025,23,ordinal,movimento_massa,usada,Cabedelo,PB
+2504603,inundacao,doc/25535,2025-05,507,binario|ordinal,enxurrada|inundacao,usada,Conde,PB
+2504603,massa,doc/25535,2025-05,388,ordinal,movimento_massa,usada,Conde,PB
+2507507,inundacao,doc/23409,2023-01,314,ordinal,inundacao,usada,João Pessoa,PB
+2507507,massa,doc/23409,2023-01,461,ordinal,movimento_massa,usada,João Pessoa,PB
+2600054,inundacao,doc/15015,2014,39,ordinal,inundacao,usada,Abreu e Lima,PE
+2600054,massa,doc/15015,2014,503,ordinal,movimento_massa,usada,Abreu e Lima,PE
+2600401,inundacao,doc/15016,2014,1948,ordinal,inundacao,usada,Água Preta,PE
+2600401,massa,doc/15016,2014,2896,ordinal,movimento_massa,usada,Água Preta,PE
+2601300,inundacao,doc/15017,2014,129,ordinal,inundacao,usada,Barra de Guabiraba,PE
+2601300,massa,doc/15017,2014,647,ordinal,movimento_massa,usada,Barra de Guabiraba,PE
+2601508,inundacao,doc/22597,2022-01,305,binario|ordinal,enxurrada|inundacao,usada,Belém de Maria,PE
+2601508,massa,doc/22597,2022-01,648,ordinal,movimento_massa,usada,Belém de Maria,PE
+2602308,inundacao,doc/21466,2019-10,3006,binario|ordinal,enxurrada|inundacao,usada,Bonito,PE
+2602308,massa,doc/21466,2019-10,2856,binario|ordinal,corrida_massa|movimento_massa,usada,Bonito,PE
+2602902,inundacao,doc/15018,2014,214,ordinal,inundacao,usada,Cabo de Santo Agostinho,PE
+2602902,massa,doc/15018,2014,1973,ordinal,movimento_massa,usada,Cabo de Santo Agostinho,PE
+2603306,inundacao,doc/23402,2023-01,3,ordinal,inundacao,usada,Calçado,PE
+2603306,massa,doc/23402,2023-01,3,ordinal,movimento_massa,usada,Calçado,PE
+2603454,inundacao,doc/15020,2014,25,ordinal,inundacao,usada,Camaragibe,PE
+2603454,massa,doc/15020,2014,191,ordinal,movimento_massa,usada,Camaragibe,PE
+2603504,inundacao,doc/21467,2019-09,214,ordinal,inundacao,usada,Camocim de São Félix,PE
+2603504,massa,doc/21467,2019-09,394,ordinal,movimento_massa,usada,Camocim de São Félix,PE
+2604106,inundacao,doc/15021,2014,272,binario|ordinal,enxurrada|inundacao,usada,Caruaru,PE
+2604106,massa,doc/15021,2014,1277,ordinal,movimento_massa,usada,Caruaru,PE
+2604205,inundacao,doc/15022,2014,222,binario|ordinal,enxurrada|inundacao,usada,Catende,PE
+2604205,massa,doc/15022,2014,1280,ordinal,movimento_massa,usada,Catende,PE
+2604403,inundacao,doc/21468,2019-10,235,ordinal,inundacao,usada,Chã de Alegria,PE
+2604403,massa,doc/21468,2019-10,360,ordinal,movimento_massa,usada,Chã de Alegria,PE
+2604809,inundacao,doc/22762,2022-06,678,binario|ordinal,enxurrada|inundacao,usada,Cortês,PE
+2604809,massa,doc/22762,2022-06,1070,ordinal,movimento_massa,usada,Cortês,PE
+2605202,inundacao,doc/15023,2015,5378,ordinal,inundacao,usada,Escada,PE
+2605202,massa,doc/15023,2015,723,ordinal,movimento_massa,usada,Escada,PE
+2606101,inundacao,doc/21469,2019-09,728,ordinal,inundacao,usada,Glória do Goitá,PE
+2606101,massa,doc/21469,2019-09,1672,ordinal,movimento_massa,usada,Glória do Goitá,PE
+2606200,inundacao,doc/25401,2025,473,ordinal,inundacao,usada,Goiana,PE
+2606200,massa,doc/25401,2025,989,ordinal,movimento_massa,usada,Goiana,PE
+2607208,inundacao,doc/15024,2014,187,ordinal,inundacao,usada,Ipojuca,PE
+2607208,massa,doc/15024,2014,2118,ordinal,movimento_massa,usada,Ipojuca,PE
+2607901,inundacao,doc/15025,2014,109,ordinal,inundacao,usada,Jaboatão dos Guararapes,PE
+2607901,massa,doc/15025,2014,978,ordinal,movimento_massa,usada,Jaboatão dos Guararapes,PE
+2607950,inundacao,doc/21470,2019-09,98,binario|ordinal,enxurrada|inundacao,usada,Jaqueira,PE
+2607950,massa,doc/21470,2019-09,704,ordinal,movimento_massa,usada,Jaqueira,PE
+2608206,inundacao,doc/22180,2021-03,277,binario|ordinal,enxurrada|inundacao,usada,Joaquim Nabuco,PE
+2608206,massa,doc/22180,2021-03,1156,ordinal,movimento_massa,usada,Joaquim Nabuco,PE
+2608255,inundacao,doc/23703,2023-03,186,ordinal,inundacao,usada,Jucati,PE
+2608255,massa,doc/23703,2023-03,497,ordinal,movimento_massa,usada,Jucati,PE
+2608305,inundacao,doc/23526,2023-02,174,ordinal,inundacao,usada,Jupi,PE
+2608305,massa,doc/23526,2023-02,597,ordinal,movimento_massa,usada,Jupi,PE
+2608800,inundacao,doc/23410,2023-01,207,ordinal,inundacao,usada,Lajedo,PE
+2608800,massa,doc/23410,2023-01,2,ordinal,movimento_massa,usada,Lajedo,PE
+2609204,inundacao,doc/22886,2022,5,binario|ordinal,enxurrada|inundacao,usada,Maraial,PE
+2609204,massa,doc/22886,2022,3,ordinal,movimento_massa,usada,Maraial,PE
+2609600,inundacao,doc/15026,2015,16,ordinal,inundacao,usada,Olinda,PE
+2609600,massa,doc/15026,2015,74,ordinal,movimento_massa,usada,Olinda,PE
+2610004,inundacao,doc/15027,2014,331,binario|ordinal,enxurrada|inundacao,usada,Palmares,PE
+2610004,massa,doc/15027,2014,1776,ordinal,movimento_massa,usada,Palmares,PE
+2610707,inundacao,doc/15028,2014,35,ordinal,inundacao,usada,Paulista,PE
+2610707,massa,doc/15028,2014,196,ordinal,movimento_massa,usada,Paulista,PE
+2611507,inundacao,doc/15029,2014,127,binario|ordinal,enxurrada|inundacao,usada,Quipapá,PE
+2611507,massa,doc/15029,2014,1218,ordinal,movimento_massa,usada,Quipapá,PE
+2611606,inundacao,doc/15030,2015,506,ordinal,inundacao,usada,Recife,PE
+2611606,massa,doc/15030,2015,489,ordinal,movimento_massa,usada,Recife,PE
+2611804,inundacao,doc/24858,2024,867,binario|ordinal,enxurrada|inundacao,usada,Ribeirão,PE
+2611804,massa,doc/24858,2024,2342,ordinal,movimento_massa,usada,Ribeirão,PE
+2612901,inundacao,doc/21471,2019-09,355,binario|ordinal,enxurrada|inundacao,usada,São Benedito do Sul,PE
+2612901,massa,doc/21471,2019-09,1447,ordinal,movimento_massa,usada,São Benedito do Sul,PE
+2613701,inundacao,doc/22243,2021-06,198,ordinal,inundacao,usada,São Lourenço da Mata,PE
+2613701,massa,doc/22243,2021-06,1690,ordinal,movimento_massa,usada,São Lourenço da Mata,PE
+2614204,inundacao,doc/24859,2024,1067,ordinal,inundacao,usada,Sirinhaém,PE
+2614204,massa,doc/24859,2024,3,ordinal,movimento_massa,usada,Sirinhaém,PE
+2615409,inundacao,doc/21472,2019-10,52,binario|ordinal,enxurrada|inundacao,usada,Toritama,PE
+2615409,massa,doc/21472,2019-10,3,ordinal,movimento_massa,usada,Toritama,PE
+2616407,inundacao,doc/15031,2014,222,binario|ordinal,enxurrada|inundacao,usada,Vitória de Santo Antão,PE
+2616407,massa,doc/15031,2014,1391,ordinal,movimento_massa,usada,Vitória de Santo Antão,PE
+2616506,inundacao,doc/22242,2021-05,355,ordinal,inundacao,usada,Xexéu,PE
+2616506,massa,doc/22242,2021-05,1054,ordinal,movimento_massa,usada,Xexéu,PE
+2200400,inundacao,doc/23905,2023,3,ordinal,inundacao,usada,Altos,PI
+2200400,massa,doc/23905,2023,1035,ordinal,movimento_massa,usada,Altos,PI
+2201200,inundacao,doc/15032,2014,608,ordinal,inundacao,usada,Barras,PI
+2201200,massa,doc/15032,2014,367,ordinal,movimento_massa,usada,Barras,PI
+2202208,inundacao,doc/15033,2014,594,ordinal,inundacao,usada,Campo Maior,PI
+2202208,massa,doc/15033,2014,44,ordinal,movimento_massa,usada,Campo Maior,PI
+2203701,inundacao,doc/15034,2014,464,ordinal,inundacao,usada,Esperantina,PI
+2203701,massa,doc/15034,2014,65,ordinal,movimento_massa,usada,Esperantina,PI
+2211001,inundacao,doc/15035,2014,489,ordinal,inundacao,usada,Teresina,PI
+2211001,massa,doc/15035,2014,1066,ordinal,movimento_massa,usada,Teresina,PI
+4100400,inundacao,doc/15001,2015,501,ordinal,inundacao,usada,Almirante Tamandaré,PR
+4100400,massa,doc/15001,2015,1137,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Almirante Tamandaré,PR
+4101200,inundacao,doc/24995,2025,468,binario|ordinal,enxurrada|inundacao,usada,Antonina,PR
+4101200,massa,doc/24995,2025,17,binario|ordinal,corrida_massa|movimento_massa,usada,Antonina,PR
+4101804,inundacao,doc/25484,2025,1708,ordinal,inundacao,usada,Araucária,PR
+4101804,massa,doc/25484,2025,3,ordinal,movimento_massa,usada,Araucária,PR
+4104204,inundacao,doc/25400,2025,1754,binario|ordinal,enxurrada|inundacao,usada,Campo Largo,PR
+4104204,massa,doc/25400,2025,4,binario|ordinal,corrida_massa|movimento_massa,usada,Campo Largo,PR
+4104600,inundacao,doc/15002,2015,247,ordinal,inundacao,usada,Capitão Leônidas Marques,PR
+4104600,massa,doc/15002,2015,105,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Capitão Leônidas Marques,PR
+4104808,inundacao,doc/25448,2025-02,2395,binario|ordinal,enxurrada|inundacao,usada,Cascavel,PR
+4104808,massa,doc/25448,2025-02,6499,ordinal,movimento_massa,usada,Cascavel,PR
+4106902,inundacao,doc/15008,2015,3590,ordinal,inundacao,usada,Curitiba,PR
+4106902,massa,doc/15008,2015,664,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Curitiba,PR
+4107652,inundacao,doc/15009,2015,376,ordinal,inundacao,usada,Fazenda Rio Grande,PR
+4107652,massa,doc/15009,2015,661,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Fazenda Rio Grande,PR
+4108304,inundacao,doc/22733,2022-05,327,ordinal,inundacao,usada,Foz do Iguaçu,PR
+4108304,massa,doc/22733,2022-05,3,ordinal,movimento_massa,usada,Foz do Iguaçu,PR
+4113908,inundacao,doc/22293,2021-07,777,binario|ordinal,enxurrada|inundacao,usada,Mallet,PR
+4113908,massa,doc/22293,2021-07,4654,ordinal,movimento_massa,usada,Mallet,PR
+4115606,inundacao,doc/22634,2022-02,132,binario|ordinal,enxurrada|inundacao,usada,Matelândia,PR
+4115606,massa,doc/22634,2022-02,8145,ordinal,movimento_massa,usada,Matelândia,PR
+4117305,inundacao,doc/22760,2022-07,93,binario|ordinal,enxurrada|inundacao,usada,Ortigueira,PR
+4117305,massa,doc/22760,2022-07,21391,binario|ordinal,corrida_massa|movimento_massa,usada,Ortigueira,PR
+4118204,inundacao,doc/24996,2025,997,binario|ordinal,enxurrada|inundacao,usada,Paranaguá,PR
+4118204,massa,doc/24996,2025,6,binario|ordinal,corrida_massa|movimento_massa,usada,Paranaguá,PR
+4119152,inundacao,doc/15011,2015,729,ordinal,inundacao,usada,Pinhais,PR
+4119152,massa,doc/15011,2015,615,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Pinhais,PR
+4122206,inundacao,doc/15012,2015,560,binario|ordinal,enxurrada|inundacao,usada,Rio Branco do Sul,PR
+4122206,massa,doc/15012,2015,1840,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Rio Branco do Sul,PR
+4125506,inundacao,doc/15013,2015,2260,binario|ordinal,enxurrada|inundacao,usada,São José dos Pinhais,PR
+4125506,massa,doc/15013,2015,1719,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,São José dos Pinhais,PR
+4127502,inundacao,doc/22834,2022,88,binario|ordinal,enxurrada|inundacao,usada,Tibagi,PR
+4127502,massa,doc/22834,2022,11220,ordinal,movimento_massa,usada,Tibagi,PR
+4127700,inundacao,doc/25483,2025,3,ordinal,inundacao,usada,Toledo,PR
+4127700,massa,doc/25483,2025,3,ordinal,movimento_massa,usada,Toledo,PR
+4128203,inundacao,doc/15014,2015,611,binario|ordinal,enxurrada|inundacao,usada,União da Vitória,PR
+4128203,massa,doc/15014,2015,1275,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,União da Vitória,PR
+3300100,inundacao,doc/15036,2015,254,binario|ordinal,enxurrada|inundacao,usada,Angra dos Reis,RJ
+3300100,massa,doc/15036,2015,2476,binario|ordinal,corrida_massa|movimento_massa,usada,Angra dos Reis,RJ
+3300159,inundacao,doc/15037,2015,26,binario|ordinal,enxurrada|inundacao,usada,Aperibé,RJ
+3300159,massa,doc/15037,2015,284,ordinal,movimento_massa,usada,Aperibé,RJ
+3300209,inundacao,doc/20190,2018-09,2124,binario|ordinal,enxurrada|inundacao,usada,Araruama,RJ
+3300209,massa,doc/20190,2018-09,1639,ordinal,movimento_massa,usada,Araruama,RJ
+3300225,inundacao,doc/15038,2015,37,binario|ordinal,enxurrada|inundacao,usada,Areal,RJ
+3300225,massa,doc/15038,2015,3,ordinal,movimento_massa,usada,Areal,RJ
+3300233,inundacao,doc/20048,2018-08,134,ordinal,inundacao,usada,Armação dos Búzios,RJ
+3300233,massa,doc/20048,2018-08,1083,ordinal,movimento_massa,usada,Armação dos Búzios,RJ
+3300258,inundacao,doc/20189,2018-09,24,ordinal,inundacao,usada,Arraial do Cabo,RJ
+3300258,massa,doc/20189,2018-09,819,ordinal,movimento_massa,usada,Arraial do Cabo,RJ
+3300308,inundacao,doc/15039,2015,450,binario|ordinal,enxurrada|inundacao,usada,Barra do Piraí,RJ
+3300308,massa,doc/15039,2015,2778,ordinal,movimento_massa,usada,Barra do Piraí,RJ
+3300407,inundacao,doc/15040,2015,2177,binario|ordinal,enxurrada|inundacao,usada,Barra Mansa,RJ
+3300407,massa,doc/15040,2015,2437,ordinal,movimento_massa,usada,Barra Mansa,RJ
+3300456,inundacao,doc/15042,2015,213,ordinal,inundacao,usada,Belford Roxo,RJ
+3300456,massa,doc/15042,2015,122,ordinal,movimento_massa,usada,Belford Roxo,RJ
+3300506,inundacao,doc/15043,2015,1571,binario|ordinal,enxurrada|inundacao,usada,Bom Jardim,RJ
+3300506,massa,doc/15043,2015,1303,binario|ordinal,corrida_massa|movimento_massa,usada,Bom Jardim,RJ
+3300605,inundacao,doc/15044,2015,11794,binario|ordinal,enxurrada|inundacao,usada,Bom Jesus do Itabapoana,RJ
+3300605,massa,doc/15044,2015,1825,binario|ordinal,corrida_massa|movimento_massa,usada,Bom Jesus do Itabapoana,RJ
+3300704,inundacao,doc/20809,2019-02,149,ordinal,inundacao,usada,Cabo Frio,RJ
+3300704,massa,doc/20809,2019-02,1478,ordinal,movimento_massa,usada,Cabo Frio,RJ
+3300803,inundacao,doc/15064,2015,4807,binario|ordinal,enxurrada|inundacao,usada,Cachoeiras de Macacu,RJ
+3300803,massa,doc/15064,2015,2572,binario|ordinal,corrida_massa|movimento_massa,usada,Cachoeiras de Macacu,RJ
+3300902,inundacao,doc/21221,2019-07,2367,binario|ordinal,enxurrada|inundacao,usada,Cambuci,RJ
+3300902,massa,doc/21221,2019-07,18339,binario|ordinal,corrida_massa|movimento_massa,usada,Cambuci,RJ
+3300936,inundacao,doc/20810,2019-02,342,ordinal,inundacao,usada,Carapebus,RJ
+3300936,massa,doc/20810,2019-02,779,ordinal,movimento_massa,usada,Carapebus,RJ
+3300951,inundacao,doc/18305,2017-10,149,binario|ordinal,enxurrada|inundacao,usada,Comendador Levy Gasparian,RJ
+3300951,massa,doc/18305,2017-10,616,binario|ordinal,corrida_massa|movimento_massa,usada,Comendador Levy Gasparian,RJ
+3301009,inundacao,doc/15687,2015,1067,binario|ordinal,enxurrada|inundacao,usada,Campos dos Goytacazes,RJ
+3301009,massa,doc/15687,2015,6132,binario|ordinal,corrida_massa|movimento_massa,usada,Campos dos Goytacazes,RJ
+3301108,inundacao,doc/18068,2017,3248,binario|ordinal,enxurrada|inundacao,usada,Cantagalo,RJ
+3301108,massa,doc/18068,2017,1582,ordinal,movimento_massa,usada,Cantagalo,RJ
+3301157,inundacao,doc/15066,2015,15,binario|ordinal,enxurrada|inundacao,usada,Cardoso Moreira,RJ
+3301157,massa,doc/15066,2015,1634,binario|ordinal,corrida_massa|movimento_massa,usada,Cardoso Moreira,RJ
+3301207,inundacao,doc/20050,2018-08,1939,binario|ordinal,enxurrada|inundacao,usada,Carmo,RJ
+3301207,massa,doc/20050,2018-08,7497,binario|ordinal,corrida_massa|movimento_massa,usada,Carmo,RJ
+3301306,inundacao,doc/20811,2019-01,1130,binario|ordinal,enxurrada|inundacao,usada,Casimiro de Abreu,RJ
+3301306,massa,doc/20811,2019-01,11177,binario|ordinal,corrida_massa|movimento_massa,usada,Casimiro de Abreu,RJ
+3301405,inundacao,doc/19801,2018-08,1065,binario|ordinal,enxurrada|inundacao,usada,Conceição de Macabu,RJ
+3301405,massa,doc/19801,2018-08,7298,binario|ordinal,corrida_massa|movimento_massa,usada,Conceição de Macabu,RJ
+3301504,inundacao,doc/18080,2017,25,binario|ordinal,enxurrada|inundacao,usada,Cordeiro,RJ
+3301504,massa,doc/18080,2017,241,ordinal,movimento_massa,usada,Cordeiro,RJ
+3301603,inundacao,doc/18075,2017,294,binario|ordinal,enxurrada|inundacao,usada,Duas Barras,RJ
+3301603,massa,doc/18075,2017,767,ordinal,movimento_massa,usada,Duas Barras,RJ
+3301702,inundacao,doc/15688,2016,2836,binario|ordinal,enxurrada|inundacao,usada,Duque de Caxias,RJ
+3301702,massa,doc/15688,2016,1041,binario|ordinal,corrida_massa|movimento_massa,usada,Duque de Caxias,RJ
+3301801,inundacao,doc/15067,2015,203,binario|ordinal,enxurrada|inundacao,usada,Engenheiro Paulo de Frontin,RJ
+3301801,massa,doc/15067,2015,774,ordinal,movimento_massa,usada,Engenheiro Paulo de Frontin,RJ
+3301850,inundacao,doc/15068,2015,59,binario|ordinal,enxurrada|inundacao,usada,Guapimirim,RJ
+3301850,massa,doc/15068,2015,747,binario|ordinal,corrida_massa|movimento_massa,usada,Guapimirim,RJ
+3301876,inundacao,doc/20812,2019-02,17,binario|ordinal,enxurrada|inundacao,usada,Iguaba Grande,RJ
+3301876,massa,doc/20812,2019-02,107,ordinal,movimento_massa,usada,Iguaba Grande,RJ
+3301900,inundacao,doc/15069,2015,1562,binario|ordinal,enxurrada|inundacao,usada,Itaboraí,RJ
+3301900,massa,doc/15069,2015,1009,binario|ordinal,corrida_massa|movimento_massa,usada,Itaboraí,RJ
+3302007,inundacao,doc/19033,2018-03,75,binario|ordinal,enxurrada|inundacao,usada,Itaguaí,RJ
+3302007,massa,doc/19033,2018-03,720,ordinal,movimento_massa,usada,Itaguaí,RJ
+3302056,inundacao,doc/21625,2020-02,467,binario|ordinal,enxurrada|inundacao,usada,Italva,RJ
+3302056,massa,doc/21625,2020-02,7862,binario|ordinal,corrida_massa|movimento_massa,usada,Italva,RJ
+3302106,inundacao,doc/19215,2018-04,171,binario|ordinal,enxurrada|inundacao,usada,Itaocara,RJ
+3302106,massa,doc/19215,2018-04,731,binario|ordinal,corrida_massa|movimento_massa,usada,Itaocara,RJ
+3302205,inundacao,doc/15070,2015,1555,binario|ordinal,enxurrada|inundacao,usada,Itaperuna,RJ
+3302205,massa,doc/15070,2015,3281,binario|ordinal,corrida_massa|movimento_massa,usada,Itaperuna,RJ
+3302254,inundacao,doc/15816,2016,131,binario|ordinal,enxurrada|inundacao,usada,Itatiaia,RJ
+3302254,massa,doc/15816,2016,1146,binario|ordinal,corrida_massa|movimento_massa,usada,Itatiaia,RJ
+3302270,inundacao,doc/19034,2018-02,181,binario|ordinal,enxurrada|inundacao,usada,Japeri,RJ
+3302270,massa,doc/19034,2018-02,341,ordinal,movimento_massa,usada,Japeri,RJ
+3302304,inundacao,doc/15071,2015,866,binario|ordinal,enxurrada|inundacao,usada,Laje do Muriaé,RJ
+3302304,massa,doc/15071,2015,1591,binario|ordinal,corrida_massa|movimento_massa,usada,Laje do Muriaé,RJ
+3302403,inundacao,doc/15072,2015,642,binario|ordinal,enxurrada|inundacao,usada,Macaé,RJ
+3302403,massa,doc/15072,2015,4308,binario|ordinal,corrida_massa|movimento_massa,usada,Macaé,RJ
+3302452,inundacao,doc/18079,2017,83,binario|ordinal,enxurrada|inundacao,usada,Macuco,RJ
+3302452,massa,doc/18079,2017,171,ordinal,movimento_massa,usada,Macuco,RJ
+3302502,inundacao,doc/15073,2015,3213,binario|ordinal,enxurrada|inundacao,usada,Magé,RJ
+3302502,massa,doc/15073,2015,998,binario|ordinal,corrida_massa|movimento_massa,usada,Magé,RJ
+3302601,inundacao,doc/15074,2015,733,binario|ordinal,enxurrada|inundacao,usada,Mangaratiba,RJ
+3302601,massa,doc/15074,2015,2016,binario|ordinal,corrida_massa|movimento_massa,usada,Mangaratiba,RJ
+3302700,inundacao,doc/18466,2017-11,221,binario|ordinal,enxurrada|inundacao,usada,Maricá,RJ
+3302700,massa,doc/18466,2017-11,3,ordinal,movimento_massa,usada,Maricá,RJ
+3302809,inundacao,doc/15075,2015,206,binario|ordinal,enxurrada|inundacao,usada,Mendes,RJ
+3302809,massa,doc/15075,2015,511,ordinal,movimento_massa,usada,Mendes,RJ
+3302858,inundacao,doc/15076,2015,129,binario|ordinal,enxurrada|inundacao,usada,Mesquita,RJ
+3302858,massa,doc/15076,2015,148,binario|ordinal,corrida_massa|movimento_massa,usada,Mesquita,RJ
+3302908,inundacao,doc/17408,2017,138,binario|ordinal,enxurrada|inundacao,usada,Miguel Pereira,RJ
+3302908,massa,doc/17408,2017,9023,binario|ordinal,corrida_massa|movimento_massa,usada,Miguel Pereira,RJ
+3303005,inundacao,doc/15077,2015,1599,binario|ordinal,enxurrada|inundacao,usada,Miracema,RJ
+3303005,massa,doc/15077,2015,936,binario|ordinal,corrida_massa|movimento_massa,usada,Miracema,RJ
+3303104,inundacao,doc/21627,2020-02,828,binario|ordinal,enxurrada|inundacao,usada,Natividade,RJ
+3303104,massa,doc/21627,2020-02,6970,binario|ordinal,corrida_massa|movimento_massa,usada,Natividade,RJ
+3303203,inundacao,doc/15078,2015,319,binario|ordinal,enxurrada|inundacao,usada,Nilópolis,RJ
+3303203,massa,doc/15078,2015,36,ordinal,movimento_massa,usada,Nilópolis,RJ
+3303302,inundacao,doc/15079,2015,320,binario|ordinal,enxurrada|inundacao,usada,Niterói,RJ
+3303302,massa,doc/15079,2015,305,ordinal,movimento_massa,usada,Niterói,RJ
+3303401,inundacao,doc/15080,2015,609,binario|ordinal,enxurrada|inundacao,usada,Nova Friburgo,RJ
+3303401,massa,doc/15080,2015,3679,binario|ordinal,corrida_massa|movimento_massa,usada,Nova Friburgo,RJ
+3303500,inundacao,doc/15081,2015,3545,ordinal,inundacao,usada,Nova Iguaçu,RJ
+3303500,massa,doc/15081,2015,963,binario|ordinal,corrida_massa|movimento_massa,usada,Nova Iguaçu,RJ
+3303609,inundacao,doc/15082,2015,1540,binario|ordinal,enxurrada|inundacao,usada,Paracambi,RJ
+3303609,massa,doc/15082,2015,699,ordinal,movimento_massa,usada,Paracambi,RJ
+3303708,inundacao,doc/17782,2017-06,1278,binario|ordinal,enxurrada|inundacao,usada,Paraíba do Sul,RJ
+3303708,massa,doc/17782,2017-06,14281,binario|ordinal,corrida_massa|movimento_massa,usada,Paraíba do Sul,RJ
+3303807,inundacao,doc/15083,2015,693,binario|ordinal,enxurrada|inundacao,usada,Paraty,RJ
+3303807,massa,doc/15083,2015,5652,binario|ordinal,corrida_massa|movimento_massa,usada,Paraty,RJ
+3303856,inundacao,doc/20624,2017-04,539,binario|ordinal,enxurrada|inundacao,usada,Paty do Alferes,RJ
+3303856,massa,doc/20624,2017-04,6913,ordinal,movimento_massa,usada,Paty do Alferes,RJ
+3303906,inundacao,doc/15692,2016,669,binario|ordinal,enxurrada|inundacao,usada,Petrópolis,RJ
+3303906,massa,doc/15692,2016,1217,binario|ordinal,corrida_massa|movimento_massa,usada,Petrópolis,RJ
+3303955,inundacao,doc/17589,2017,152,ordinal,inundacao,usada,Pinheiral,RJ
+3303955,massa,doc/17589,2017,446,ordinal,movimento_massa,usada,Pinheiral,RJ
+3304003,inundacao,doc/15084,2015,266,binario|ordinal,enxurrada|inundacao,usada,Piraí,RJ
+3304003,massa,doc/15084,2015,2232,binario|ordinal,corrida_massa|movimento_massa,usada,Piraí,RJ
+3304102,inundacao,doc/15085,2015,1624,binario|ordinal,enxurrada|inundacao,usada,Porciúncula,RJ
+3304102,massa,doc/15085,2015,3,ordinal,movimento_massa,usada,Porciúncula,RJ
+3304110,inundacao,doc/17737,2017-05,11,binario|ordinal,enxurrada|inundacao,usada,Porto Real,RJ
+3304110,massa,doc/17737,2017-05,544,ordinal,movimento_massa,usada,Porto Real,RJ
+3304128,inundacao,doc/17591,2017,457,binario|ordinal,enxurrada|inundacao,usada,Quatis,RJ
+3304128,massa,doc/17591,2017,2376,binario|ordinal,corrida_massa|movimento_massa,usada,Quatis,RJ
+3304144,inundacao,doc/18988,2018-01,84,ordinal,inundacao,usada,Queimados,RJ
+3304144,massa,doc/18988,2018-01,264,ordinal,movimento_massa,usada,Queimados,RJ
+3304151,inundacao,doc/21675,2020-04,1847,ordinal,inundacao,usada,Quissamã,RJ
+3304151,massa,doc/21675,2020-04,5851,ordinal,movimento_massa,usada,Quissamã,RJ
+3304201,inundacao,doc/15818,2016,1033,binario|ordinal|sem_classe,enxurrada|inundacao,usada,Resende,RJ
+3304201,massa,doc/15818,2016,14181,binario|ordinal,corrida_massa|movimento_massa,usada,Resende,RJ
+3304300,inundacao,doc/15086,2015,4,binario|ordinal,enxurrada|inundacao,usada,Rio Bonito,RJ
+3304300,massa,doc/15086,2015,3441,binario|ordinal,corrida_massa|movimento_massa,usada,Rio Bonito,RJ
+3304409,inundacao,doc/21434,2019-10,647,binario|ordinal,enxurrada|inundacao,usada,Rio Claro,RJ
+3304409,massa,doc/21434,2019-10,19224,binario|ordinal,corrida_massa|movimento_massa,usada,Rio Claro,RJ
+3304508,inundacao,doc/17738,2017-05,120,binario|ordinal,enxurrada|inundacao,usada,Rio das Flores,RJ
+3304508,massa,doc/17738,2017-05,11845,ordinal,movimento_massa,usada,Rio das Flores,RJ
+3304524,inundacao,doc/21703,2020-06,880,binario|ordinal,enxurrada|inundacao,usada,Rio das Ostras,RJ
+3304524,massa,doc/21703,2020-06,1475,binario|ordinal,corrida_massa|movimento_massa,usada,Rio das Ostras,RJ
+3304557,inundacao,doc/20329,2018-10,3814,binario|ordinal,enxurrada|inundacao,usada,Rio de Janeiro,RJ
+3304557,massa,doc/20329,2018-10,2562,binario|ordinal,corrida_massa|movimento_massa,usada,Rio de Janeiro,RJ
+3304607,inundacao,doc/15088,2015,1815,binario|ordinal,enxurrada|inundacao,usada,Santa Maria Madalena,RJ
+3304607,massa,doc/15088,2015,1930,binario|ordinal,corrida_massa|movimento_massa,usada,Santa Maria Madalena,RJ
+3304706,inundacao,doc/15089,2015,1284,binario|ordinal,enxurrada|inundacao,usada,Santo Antônio de Pádua,RJ
+3304706,massa,doc/15089,2015,4520,binario|ordinal,corrida_massa|movimento_massa,usada,Santo Antônio de Pádua,RJ
+3304755,inundacao,doc/15090,2015,400,ordinal,inundacao,usada,São Francisco de Itabapoana,RJ
+3304755,massa,doc/15090,2015,1578,ordinal,movimento_massa,usada,São Francisco de Itabapoana,RJ
+3304805,inundacao,doc/21673,2020-04,1662,binario|ordinal,enxurrada|inundacao,usada,São Fidélis,RJ
+3304805,massa,doc/21673,2020-04,16902,binario|ordinal,corrida_massa|movimento_massa,usada,São Fidélis,RJ
+3304904,inundacao,doc/15091,2015,766,ordinal,inundacao,usada,São Gonçalo,RJ
+3304904,massa,doc/15091,2015,588,ordinal,movimento_massa,usada,São Gonçalo,RJ
+3305000,inundacao,doc/21676,2020-04,461,ordinal,inundacao,usada,São João da Barra,RJ
+3305000,massa,doc/21676,2020-04,332,ordinal,movimento_massa,usada,São João da Barra,RJ
+3305109,inundacao,doc/15092,2015,284,ordinal,inundacao,usada,São João de Meriti,RJ
+3305109,massa,doc/15092,2015,166,ordinal,movimento_massa,usada,São João de Meriti,RJ
+3305133,inundacao,doc/21461,2019-10,604,binario|ordinal,enxurrada|inundacao,usada,São José de Ubá,RJ
+3305133,massa,doc/21461,2019-10,4967,binario|ordinal,corrida_massa|movimento_massa,usada,São José de Ubá,RJ
+3305158,inundacao,doc/15093,2015,715,binario|ordinal,enxurrada|inundacao,usada,São José do Vale do Rio Preto,RJ
+3305158,massa,doc/15093,2015,20,binario|ordinal,corrida_massa|movimento_massa,usada,São José do Vale do Rio Preto,RJ
+3305208,inundacao,doc/21435,2019-10,316,binario|ordinal,enxurrada|inundacao,usada,São Pedro da Aldeia,RJ
+3305208,massa,doc/21435,2019-10,6141,ordinal,movimento_massa,usada,São Pedro da Aldeia,RJ
+3305307,inundacao,doc/17780,2017-06,1084,binario|ordinal,enxurrada|inundacao,usada,São Sebastião do Alto,RJ
+3305307,massa,doc/17780,2017-06,4029,binario|ordinal,corrida_massa|movimento_massa,usada,São Sebastião do Alto,RJ
+3305406,inundacao,doc/15087,2015,1405,binario|ordinal,enxurrada|inundacao,usada,Sapucaia,RJ
+3305406,massa,doc/15087,2015,1644,binario|ordinal,corrida_massa|movimento_massa,usada,Sapucaia,RJ
+3305505,inundacao,doc/21438,2019-10,368,binario|ordinal,enxurrada|inundacao,usada,Saquarema,RJ
+3305505,massa,doc/21438,2019-10,22,binario|ordinal,corrida_massa|movimento_massa,usada,Saquarema,RJ
+3305554,inundacao,doc/19212,2018-03,345,binario|ordinal,enxurrada|inundacao,usada,Seropédica,RJ
+3305554,massa,doc/19212,2018-03,493,ordinal,movimento_massa,usada,Seropédica,RJ
+3305604,inundacao,doc/21436,2019-10,1799,binario|ordinal,enxurrada|inundacao,usada,Silva Jardim,RJ
+3305604,massa,doc/21436,2019-10,14525,binario|ordinal,corrida_massa|movimento_massa,usada,Silva Jardim,RJ
+3305703,inundacao,doc/15094,2015,30,binario|ordinal,enxurrada|inundacao,usada,Sumidouro,RJ
+3305703,massa,doc/15094,2015,1479,binario|ordinal,corrida_massa|movimento_massa,usada,Sumidouro,RJ
+3305752,inundacao,doc/21437,2019-10,457,binario|ordinal,enxurrada|inundacao,usada,Tanguá,RJ
+3305752,massa,doc/21437,2019-10,3401,binario|ordinal,corrida_massa|movimento_massa,usada,Tanguá,RJ
+3305802,inundacao,doc/15095,2015,276,binario|ordinal,enxurrada|inundacao,usada,Teresópolis,RJ
+3305802,massa,doc/15095,2015,1430,binario|ordinal,corrida_massa|movimento_massa,usada,Teresópolis,RJ
+3305901,inundacao,doc/21648,2020,492,binario|ordinal,enxurrada|inundacao,usada,Trajano de Moraes,RJ
+3305901,massa,doc/21648,2020,13419,binario|ordinal,corrida_massa|movimento_massa,usada,Trajano de Moraes,RJ
+3306008,inundacao,doc/18067,2017,426,binario|ordinal,enxurrada|inundacao,usada,Três Rios,RJ
+3306008,massa,doc/18067,2017,1723,ordinal,movimento_massa,usada,Três Rios,RJ
+3306107,inundacao,doc/15096,2015,1401,binario|ordinal,enxurrada|inundacao,usada,Valença,RJ
+3306107,massa,doc/15096,2015,4915,binario|ordinal,corrida_massa|movimento_massa,usada,Valença,RJ
+3306156,inundacao,doc/18391,2017-11,957,ordinal,inundacao,usada,Varre-Sai,RJ
+3306156,massa,doc/18391,2017-11,1047,ordinal,movimento_massa,usada,Varre-Sai,RJ
+3306206,inundacao,doc/18017,2017,35,binario|ordinal,enxurrada|inundacao,usada,Vassouras,RJ
+3306206,massa,doc/18017,2017,14999,binario|ordinal,corrida_massa|movimento_massa,usada,Vassouras,RJ
+3306305,inundacao,doc/17590,2017,297,binario|ordinal,enxurrada|inundacao,usada,Volta Redonda,RJ
+3306305,massa,doc/17590,2017,913,ordinal,movimento_massa,usada,Volta Redonda,RJ
+2403251,inundacao,doc/25402,2025,282,ordinal,inundacao,usada,Parnamirim,RN
+2403251,massa,doc/25402,2025,3,ordinal,movimento_massa,usada,Parnamirim,RN
+2408003,inundacao,doc/15098,2014,353,ordinal,inundacao,usada,Mossoró,RN
+2408003,massa,doc/15098,2014,2,ordinal,movimento_massa,usada,Mossoró,RN
+2408102,inundacao,doc/22384,2021-10,82,ordinal,inundacao,usada,Natal,RN
+2408102,massa,doc/22384,2021-10,1,ordinal,movimento_massa,usada,Natal,RN
+2412203,inundacao,doc/25512,2025-04,483,ordinal,inundacao,usada,São José de Mipibu,RN
+2412203,massa,doc/25512,2025-04,3,ordinal,movimento_massa,usada,São José de Mipibu,RN
+1100106,inundacao,doc/24997,2024,1790,ordinal,inundacao,usada,Guajará-Mirim,RO
+1100106,massa,doc/24997,2024,3,ordinal,movimento_massa,usada,Guajará-Mirim,RO
+1100122,inundacao,doc/23822,2023-06,940,ordinal,inundacao,usada,Ji-Paraná,RO
+1100122,massa,doc/23822,2023-06,3,ordinal,movimento_massa,usada,Ji-Paraná,RO
+1100155,inundacao,doc/23824,2023-06,3,ordinal,inundacao,usada,Ouro Preto do Oeste,RO
+1100155,massa,doc/23824,2023-06,2879,ordinal,movimento_massa,usada,Ouro Preto do Oeste,RO
+1100205,inundacao,doc/15108,2015,2,ordinal,inundacao,usada,Porto Velho,RO
+1100205,massa,doc/15108,2015,3,ordinal,movimento_massa,usada,Porto Velho,RO
+1101492,inundacao,doc/21476,2019-07,3,ordinal,inundacao,usada,São Francisco do Guaporé,RO
+1101492,massa,doc/21476,2019-07,2797,ordinal,movimento_massa,usada,São Francisco do Guaporé,RO
+1400100,inundacao,doc/15109,2015,6,binario|ordinal,enxurrada|inundacao,usada,Boa Vista,RR
+1400100,massa,doc/15109,2015,4,binario|ordinal,corrida_massa|movimento_massa,usada,Boa Vista,RR
+4300406,inundacao,doc/22407,2021-11,3,ordinal,inundacao,usada,Alegrete,RS
+4300406,massa,doc/22407,2021-11,8232,ordinal,movimento_massa,usada,Alegrete,RS
+4300570,inundacao,doc/15099,2014,38,binario|ordinal,enxurrada|inundacao,usada,Alto Feliz,RS
+4300570,massa,doc/15099,2014,189,binario|ordinal,corrida_massa|movimento_massa,usada,Alto Feliz,RS
+4300604,inundacao,doc/24633,2024,293,ordinal,inundacao,usada,Alvorada,RS
+4300604,massa,doc/24633,2024,154,ordinal,movimento_massa,usada,Alvorada,RS
+4302105,inundacao,doc/22182,2021-03,327,binario|ordinal,enxurrada|inundacao,usada,Bento Gonçalves,RS
+4302105,massa,doc/22182,2021-03,1614,binario|ordinal,corrida_massa|movimento_massa,usada,Bento Gonçalves,RS
+4303103,inundacao,doc/23400,2023-01,91,ordinal,inundacao,usada,Cachoeirinha,RS
+4303103,massa,doc/23400,2023-01,1,ordinal,movimento_massa,usada,Cachoeirinha,RS
+4304606,inundacao,doc/25739,2025-11,3,ordinal,inundacao,usada,Canoas,RS
+4304606,massa,doc/25739,2025-11,1,ordinal,movimento_massa,usada,Canoas,RS
+4304663,inundacao,doc/15100,2014,314,ordinal,inundacao,usada,Capão do Leão,RS
+4304663,massa,doc/15100,2014,100,ordinal,movimento_massa,usada,Capão do Leão,RS
+4305108,inundacao,doc/18173,2017-10,92,binario|ordinal,enxurrada|inundacao,usada,Caxias do Sul,RS
+4305108,massa,doc/18173,2017-10,51,binario|ordinal,corrida_massa|movimento_massa,usada,Caxias do Sul,RS
+4306601,inundacao,doc/15101,2014,3882,ordinal,inundacao,usada,Dom Pedrito,RS
+4306601,massa,doc/15101,2014,487,ordinal,movimento_massa,usada,Dom Pedrito,RS
+4306767,inundacao,doc/25882,2026-01,3,ordinal,inundacao,usada,Eldorado do Sul,RS
+4306767,massa,doc/25882,2026-01,2,ordinal,movimento_massa,usada,Eldorado do Sul,RS
+4306809,inundacao,doc/22294,2021-07,152,binario|ordinal,enxurrada|inundacao,usada,Encantado,RS
+4306809,massa,doc/22294,2021-07,966,ordinal,movimento_massa,usada,Encantado,RS
+4307807,inundacao,doc/15103,2014,149,ordinal,inundacao,usada,Estrela,RS
+4307807,massa,doc/15103,2014,25,ordinal,movimento_massa,usada,Estrela,RS
+4307906,inundacao,doc/24856,2024,385,binario|ordinal,enxurrada|inundacao,usada,Farroupilha,RS
+4307906,massa,doc/24856,2024,11,binario|ordinal,corrida_massa|movimento_massa,usada,Farroupilha,RS
+4309100,inundacao,doc/24827,2024-05,261,binario|ordinal,enxurrada|inundacao,usada,Gramado,RS
+4309100,massa,doc/24827,2024-05,41,binario|ordinal,corrida_massa|movimento_massa,usada,Gramado,RS
+4309209,inundacao,doc/22941,2022-11,628,binario|ordinal,enxurrada|inundacao,usada,Gravataí,RS
+4309209,massa,doc/22941,2022-11,477,ordinal,movimento_massa,usada,Gravataí,RS
+4310108,inundacao,doc/15104,2014,65,binario|ordinal,enxurrada|inundacao,usada,Igrejinha,RS
+4310108,massa,doc/15104,2014,356,binario|ordinal,corrida_massa|movimento_massa,usada,Igrejinha,RS
+4311403,inundacao,doc/22295,2021-07,200,binario|ordinal,enxurrada|inundacao,usada,Lajeado,RS
+4311403,massa,doc/22295,2021-07,337,ordinal,movimento_massa,usada,Lajeado,RS
+4311734,inundacao,doc/24927,2024-08,392,ordinal,inundacao,usada,Mampituba,RS
+4311734,massa,doc/24927,2024-08,47,binario|ordinal,corrida_massa|movimento_massa,usada,Mampituba,RS
+4313201,inundacao,doc/24857,2024,192,binario|ordinal,enxurrada|inundacao,usada,Nova Petrópolis,RS
+4313201,massa,doc/24857,2024,15,binario|ordinal,corrida_massa|movimento_massa,usada,Nova Petrópolis,RS
+4313409,inundacao,doc/15105,2014,125,binario|ordinal,enxurrada|inundacao,usada,Novo Hamburgo,RS
+4313409,massa,doc/15105,2014,109,ordinal,movimento_massa,usada,Novo Hamburgo,RS
+4314902,inundacao,doc/15106,2015,2221,ordinal,inundacao,usada,Porto Alegre,RS
+4314902,massa,doc/15106,2015,368,ordinal,movimento_massa,usada,Porto Alegre,RS
+4316907,inundacao,doc/24928,2024-08,1496,binario|ordinal,enxurrada|inundacao,usada,Santa Maria,RS
+4316907,massa,doc/24928,2024-08,3,ordinal,movimento_massa,usada,Santa Maria,RS
+4318804,inundacao,doc/15107,2014,1159,ordinal,inundacao,usada,São Lourenço do Sul,RS
+4318804,massa,doc/15107,2014,620,ordinal,movimento_massa,usada,São Lourenço do Sul,RS
+4321501,inundacao,doc/24926,2024-08,173,ordinal,inundacao,usada,Torres,RS
+4321501,massa,doc/24926,2024-08,669,ordinal,movimento_massa,usada,Torres,RS
+4322400,inundacao,doc/22452,2021-11,4227,ordinal,inundacao,usada,Uruguaiana,RS
+4322400,massa,doc/22452,2021-11,43,ordinal,movimento_massa,usada,Uruguaiana,RS
+4323002,inundacao,doc/24860,2024,1909,ordinal,inundacao,usada,Viamão,RS
+4323002,massa,doc/24860,2024,4,binario|ordinal,corrida_massa|movimento_massa,usada,Viamão,RS
+4200101,inundacao,doc/21329,2019-06,341,ordinal,inundacao,usada,Abelardo Luz,SC
+4200101,massa,doc/21329,2019-06,2915,ordinal,movimento_massa,usada,Abelardo Luz,SC
+4200200,inundacao,doc/25960,2026-03,298,ordinal,inundacao,usada,Agrolândia,SC
+4200200,massa,doc/25960,2026-03,1321,ordinal,movimento_massa,usada,Agrolândia,SC
+4200606,inundacao,doc/18237,2017-04,38,binario|ordinal,enxurrada|inundacao,usada,Águas Mornas,SC
+4200606,massa,doc/18237,2017-04,17,binario|ordinal,corrida_massa|movimento_massa,usada,Águas Mornas,SC
+4200705,inundacao,doc/15110,2015,884,binario|ordinal,enxurrada|inundacao,usada,Alfredo Wagner,SC
+4200705,massa,doc/15110,2015,1446,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Alfredo Wagner,SC
+4200804,inundacao,doc/20605,2018-11,31,binario|ordinal,enxurrada|inundacao,usada,Anchieta,SC
+4200804,massa,doc/20605,2018-11,3,ordinal,movimento_massa,usada,Anchieta,SC
+4201109,inundacao,doc/15111,2015,383,binario|ordinal,enxurrada|inundacao,usada,Anitápolis,SC
+4201109,massa,doc/15111,2015,1770,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Anitápolis,SC
+4201208,inundacao,doc/15112,2015,558,binario|ordinal,enxurrada|inundacao,usada,Antônio Carlos,SC
+4201208,massa,doc/15112,2015,774,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Antônio Carlos,SC
+4201257,inundacao,doc/18238,2016-11,99,binario|ordinal,enxurrada|inundacao,usada,Apiúna,SC
+4201257,massa,doc/18238,2016-11,7,binario|ordinal,corrida_massa|movimento_massa,usada,Apiúna,SC
+4201307,inundacao,doc/25885,2026-01,1122,ordinal,inundacao,usada,Araquari,SC
+4201307,massa,doc/25885,2026-01,685,ordinal,movimento_massa,usada,Araquari,SC
+4201406,inundacao,doc/15113,2015,400,ordinal,inundacao,usada,Araranguá,SC
+4201406,massa,doc/15113,2015,40,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Araranguá,SC
+4201505,inundacao,doc/26106,2026-08,216,binario|ordinal,enxurrada|inundacao,usada,Armazém,SC
+4201505,massa,doc/26106,2026-08,1814,ordinal,movimento_massa,usada,Armazém,SC
+4201653,inundacao,doc/21331,2019-05,319,binario|ordinal,enxurrada|inundacao,usada,Arvoredo,SC
+4201653,massa,doc/21331,2019-05,1034,ordinal,movimento_massa,usada,Arvoredo,SC
+4201703,inundacao,doc/25961,2026-03,207,binario|ordinal,enxurrada|inundacao,usada,Ascurra,SC
+4201703,massa,doc/25961,2026-03,3,ordinal,movimento_massa,usada,Ascurra,SC
+4201802,inundacao,doc/25962,2026-03,272,ordinal,inundacao,usada,Atalanta,SC
+4201802,massa,doc/25962,2026-03,586,ordinal,movimento_massa,usada,Atalanta,SC
+4201950,inundacao,doc/25888,2026-01,3,ordinal,inundacao,usada,Balneário Arroio do Silva,SC
+4201950,massa,doc/25888,2026-01,2,ordinal,movimento_massa,usada,Balneário Arroio do Silva,SC
+4202008,inundacao,doc/15114,2015,331,binario|ordinal,enxurrada|inundacao,usada,Balneário Camboriú,SC
+4202008,massa,doc/15114,2015,169,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Balneário Camboriú,SC
+4202057,inundacao,doc/25886,2026-01,109,ordinal,inundacao,usada,Balneário Barra do Sul,SC
+4202057,massa,doc/25886,2026-01,13,ordinal,movimento_massa,usada,Balneário Barra do Sul,SC
+4202073,inundacao,doc/25887,2026-01,236,ordinal,inundacao,usada,Balneário Gaivota,SC
+4202073,massa,doc/25887,2026-01,3,ordinal,movimento_massa,usada,Balneário Gaivota,SC
+4202099,inundacao,doc/20606,2018-11,104,binario|ordinal,enxurrada|inundacao,usada,Barra Bonita,SC
+4202099,massa,doc/20606,2018-11,1075,ordinal,movimento_massa,usada,Barra Bonita,SC
+4202107,inundacao,doc/15698,2015,2181,ordinal,inundacao,usada,Barra Velha,SC
+4202107,massa,doc/15698,2015,162,ordinal,movimento_massa,usada,Barra Velha,SC
+4202206,inundacao,doc/17624,2017,41,binario|ordinal,enxurrada|inundacao,usada,Benedito Novo,SC
+4202206,massa,doc/17624,2017,9,binario|ordinal,corrida_massa|movimento_massa,usada,Benedito Novo,SC
+4202404,inundacao,doc/15115,2015,778,binario|ordinal,enxurrada|inundacao,usada,Blumenau,SC
+4202404,massa,doc/15115,2015,2006,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Blumenau,SC
+4202503,inundacao,doc/26055,2026-06,62,binario|ordinal,enxurrada|inundacao,usada,Bom Jardim da Serra,SC
+4202503,massa,doc/26055,2026-06,5936,ordinal,movimento_massa,usada,Bom Jardim da Serra,SC
+4202537,inundacao,doc/21335,2019-05,260,ordinal,inundacao,usada,Bom Jesus,SC
+4202537,massa,doc/21335,2019-05,262,ordinal,movimento_massa,usada,Bom Jesus,SC
+4202701,inundacao,doc/15116,2015,331,binario|ordinal,enxurrada|inundacao,usada,Botuverá,SC
+4202701,massa,doc/15116,2015,377,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Botuverá,SC
+4202800,inundacao,doc/17795,2016-06,6,binario|ordinal,enxurrada|inundacao,usada,Braço do Norte,SC
+4202800,massa,doc/17795,2016-06,4,binario|ordinal,corrida_massa|movimento_massa,usada,Braço do Norte,SC
+4202875,inundacao,doc/20654,2018-11-07,288,ordinal,inundacao,usada,Brunópolis,SC
+4202875,massa,doc/20654,2018-11-07,1994,ordinal,movimento_massa,usada,Brunópolis,SC
+4202909,inundacao,doc/15117,2015,1458,binario|ordinal,enxurrada|inundacao,usada,Brusque,SC
+4202909,massa,doc/15117,2015,455,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Brusque,SC
+4203006,inundacao,doc/21336,2019-05,1244,binario|ordinal,enxurrada|inundacao,usada,Caçador,SC
+4203006,massa,doc/21336,2019-05,7549,ordinal,movimento_massa,usada,Caçador,SC
+4203154,inundacao,doc/21337,2019-05,717,binario|ordinal,enxurrada|inundacao,usada,Calmon,SC
+4203154,massa,doc/21337,2019-05,4135,ordinal,movimento_massa,usada,Calmon,SC
+4203204,inundacao,doc/15118,2015,656,binario|ordinal,enxurrada|inundacao,usada,Camboriú,SC
+4203204,massa,doc/15118,2015,508,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Camboriú,SC
+4203402,inundacao,doc/23416,2023-01,647,binario|ordinal,enxurrada|inundacao,usada,Campo Belo do Sul,SC
+4203402,massa,doc/23416,2023-01,3105,ordinal,movimento_massa,usada,Campo Belo do Sul,SC
+4203808,inundacao,doc/20655,2018-11-15,2221,binario|ordinal,enxurrada|inundacao,usada,Canoinhas,SC
+4203808,massa,doc/20655,2018-11-15,3739,ordinal,movimento_massa,usada,Canoinhas,SC
+4203956,inundacao,doc/22027,2021-01,121,ordinal,inundacao,usada,Capivari de Baixo,SC
+4203956,massa,doc/22027,2021-01,52,ordinal,movimento_massa,usada,Capivari de Baixo,SC
+4204004,inundacao,doc/21342,2019-06,1070,binario|ordinal,enxurrada|inundacao,usada,Catanduvas,SC
+4204004,massa,doc/21342,2019-06,1785,ordinal,movimento_massa,usada,Catanduvas,SC
+4204103,inundacao,doc/21345,2019-05,109,ordinal,inundacao,usada,Caxambu do Sul,SC
+4204103,massa,doc/21345,2019-05,1003,ordinal,movimento_massa,usada,Caxambu do Sul,SC
+4204202,inundacao,doc/21344,2019-06,1083,binario|ordinal,enxurrada|inundacao,usada,Chapecó,SC
+4204202,massa,doc/21344,2019-06,4012,ordinal,movimento_massa,usada,Chapecó,SC
+4204251,inundacao,doc/25703,2025-09,277,ordinal,inundacao,usada,Cocal do Sul,SC
+4204251,massa,doc/25703,2025-09,3,ordinal,movimento_massa,usada,Cocal do Sul,SC
+4204301,inundacao,doc/21346,2019-06,353,binario|ordinal,enxurrada|inundacao,usada,Concórdia,SC
+4204301,massa,doc/21346,2019-06,9478,ordinal,movimento_massa,usada,Concórdia,SC
+4204350,inundacao,doc/21347,2019-05,193,binario|ordinal,enxurrada|inundacao,usada,Cordilheira Alta,SC
+4204350,massa,doc/21347,2019-05,1017,ordinal,movimento_massa,usada,Cordilheira Alta,SC
+4204608,inundacao,doc/15120,2015,924,ordinal,inundacao,usada,Criciúma,SC
+4204608,massa,doc/15120,2015,83,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Criciúma,SC
+4205191,inundacao,doc/25963,2026-03,328,ordinal,inundacao,usada,Ermo,SC
+4205191,massa,doc/25963,2026-03,110,ordinal,movimento_massa,usada,Ermo,SC
+4205357,inundacao,doc/20659,2018-11-13,3,ordinal,inundacao,usada,Flor do Sertão,SC
+4205357,massa,doc/20659,2018-11-13,3,ordinal,movimento_massa,usada,Flor do Sertão,SC
+4205407,inundacao,doc/15122,2015,693,binario|ordinal,enxurrada|inundacao,usada,Florianópolis,SC
+4205407,massa,doc/15122,2015,904,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Florianópolis,SC
+4205456,inundacao,doc/17216,2016,3,ordinal,inundacao,usada,Forquilhinha,SC
+4205456,massa,doc/17216,2016,2,ordinal,movimento_massa,usada,Forquilhinha,SC
+4205555,inundacao,doc/20660,2018-11-15,66,ordinal,inundacao,usada,Frei Rogério,SC
+4205555,massa,doc/20660,2018-11-15,955,ordinal,movimento_massa,usada,Frei Rogério,SC
+4205704,inundacao,doc/26111,2026-08,325,binario|ordinal,enxurrada|inundacao,usada,Garopaba,SC
+4205704,massa,doc/26111,2026-08,4,binario|ordinal,corrida_massa|movimento_massa,usada,Garopaba,SC
+4205803,inundacao,doc/15123,2015,1056,binario|ordinal,enxurrada|inundacao,usada,Garuva,SC
+4205803,massa,doc/15123,2015,1107,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Garuva,SC
+4205902,inundacao,doc/15124,2015,2393,binario|ordinal,enxurrada|inundacao,usada,Gaspar,SC
+4205902,massa,doc/15124,2015,750,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Gaspar,SC
+4206108,inundacao,doc/26056,2026-06,461,binario|ordinal,enxurrada|inundacao,usada,Grão-Pará,SC
+4206108,massa,doc/26056,2026-06,2273,binario|ordinal,corrida_massa|movimento_massa,usada,Grão-Pará,SC
+4206207,inundacao,doc/26110,2026-08,302,binario|ordinal,enxurrada|inundacao,usada,Gravatal,SC
+4206207,massa,doc/26110,2026-08,1220,binario|ordinal,corrida_massa|movimento_massa,usada,Gravatal,SC
+4206306,inundacao,doc/26057,2026-06,380,binario|ordinal,enxurrada|inundacao,usada,Guabiruba,SC
+4206306,massa,doc/26057,2026-06,4,binario|ordinal,corrida_massa|movimento_massa,usada,Guabiruba,SC
+4206405,inundacao,doc/20661,2018-11-14,408,binario|ordinal,enxurrada|inundacao,usada,Guaraciaba,SC
+4206405,massa,doc/20661,2018-11-14,3009,ordinal,movimento_massa,usada,Guaraciaba,SC
+4206504,inundacao,doc/26061,2026-06,1261,binario|ordinal,enxurrada|inundacao,usada,Guaramirim,SC
+4206504,massa,doc/26061,2026-06,3,ordinal,movimento_massa,usada,Guaramirim,SC
+4206652,inundacao,doc/21348,2019-05,603,ordinal,inundacao,usada,Guatambú,SC
+4206652,massa,doc/21348,2019-05,1266,ordinal,movimento_massa,usada,Guatambú,SC
+4206900,inundacao,doc/25891,2026-01,821,binario|ordinal,enxurrada|inundacao,usada,Ibirama,SC
+4206900,massa,doc/25891,2026-01,16,binario|ordinal,corrida_massa|movimento_massa,usada,Ibirama,SC
+4207007,inundacao,doc/24900,2024-07,336,ordinal,inundacao,usada,Içara,SC
+4207007,massa,doc/24900,2024-07,348,ordinal,movimento_massa,usada,Içara,SC
+4207106,inundacao,doc/15132,2015,1370,binario|ordinal,enxurrada|inundacao,usada,Ilhota,SC
+4207106,massa,doc/15132,2015,595,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Ilhota,SC
+4207205,inundacao,doc/26058,2026-06,747,binario|ordinal,enxurrada|inundacao,usada,Imaruí,SC
+4207205,massa,doc/26058,2026-06,4448,binario|ordinal,corrida_massa|movimento_massa,usada,Imaruí,SC
+4207304,inundacao,doc/26064,2026-06,484,ordinal,inundacao,usada,Imbituba,SC
+4207304,massa,doc/26064,2026-06,3,ordinal,movimento_massa,usada,Imbituba,SC
+4207502,inundacao,doc/26063,2026,594,binario|ordinal,enxurrada|inundacao,usada,Indaial,SC
+4207502,massa,doc/26063,2026,12,binario|ordinal,corrida_massa|movimento_massa,usada,Indaial,SC
+4207684,inundacao,doc/21349,2019-05,300,binario|ordinal,enxurrada|inundacao,usada,Ipuaçu,SC
+4207684,massa,doc/21349,2019-05,1295,ordinal,movimento_massa,usada,Ipuaçu,SC
+4207908,inundacao,doc/20662,2018-11-22,668,binario|ordinal,enxurrada|inundacao,usada,Irineópolis,SC
+4207908,massa,doc/20662,2018-11-22,2667,ordinal,movimento_massa,usada,Irineópolis,SC
+4208203,inundacao,doc/15133,2015,2835,binario|ordinal,enxurrada|inundacao,usada,Itajaí,SC
+4208203,massa,doc/15133,2015,396,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Itajaí,SC
+4208302,inundacao,doc/15134,2015,233,binario|ordinal,enxurrada|inundacao,usada,Itapema,SC
+4208302,massa,doc/15134,2015,201,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Itapema,SC
+4208450,inundacao,doc/25890,2026-01,365,ordinal,inundacao,usada,Itapoá,SC
+4208450,massa,doc/25890,2026-01,474,ordinal,movimento_massa,usada,Itapoá,SC
+4208500,inundacao,doc/15135,2015,452,binario|ordinal,enxurrada|inundacao,usada,Ituporanga,SC
+4208500,massa,doc/15135,2015,485,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Ituporanga,SC
+4208609,inundacao,doc/20670,2018-11,971,binario|ordinal,enxurrada|inundacao,usada,Jaborá,SC
+4208609,massa,doc/20670,2018-11,2139,ordinal,movimento_massa,usada,Jaborá,SC
+4208708,inundacao,doc/15136,2015,818,binario|ordinal,enxurrada|inundacao,usada,Jacinto Machado,SC
+4208708,massa,doc/15136,2015,796,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Jacinto Machado,SC
+4208807,inundacao,doc/25449,2025-02,301,ordinal,inundacao,usada,Jaguaruna,SC
+4208807,massa,doc/25449,2025-02,3,ordinal,movimento_massa,usada,Jaguaruna,SC
+4208906,inundacao,doc/15137,2015,1449,binario|ordinal,enxurrada|inundacao,usada,Jaraguá do Sul,SC
+4208906,massa,doc/15137,2015,2268,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Jaraguá do Sul,SC
+4209003,inundacao,doc/20672,2018-11,1251,binario|ordinal,enxurrada|inundacao,usada,Joaçaba,SC
+4209003,massa,doc/20672,2018-11,2442,ordinal,movimento_massa,usada,Joaçaba,SC
+4209102,inundacao,doc/15138,2015,2232,binario|ordinal,enxurrada|inundacao,usada,Joinville,SC
+4209102,massa,doc/15138,2015,2374,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Joinville,SC
+4209151,inundacao,doc/15139,2015,345,binario|ordinal,enxurrada|inundacao,usada,José Boiteux,SC
+4209151,massa,doc/15139,2015,1042,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,José Boiteux,SC
+4209300,inundacao,doc/15140,2015,2293,binario|ordinal,enxurrada|inundacao,usada,Lages,SC
+4209300,massa,doc/15140,2015,3408,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Lages,SC
+4209409,inundacao,doc/24784,2024-04,567,ordinal,inundacao,usada,Laguna,SC
+4209409,massa,doc/24784,2024-04,436,ordinal,movimento_massa,usada,Laguna,SC
+4209458,inundacao,doc/21350,2019-06,54,ordinal,inundacao,usada,Lajeado Grande,SC
+4209458,massa,doc/21350,2019-06,426,ordinal,movimento_massa,usada,Lajeado Grande,SC
+4209607,inundacao,doc/23799,2023-05,160,binario|ordinal,enxurrada|inundacao,usada,Lauro Müller,SC
+4209607,massa,doc/23799,2023-05,44,binario|ordinal,corrida_massa|movimento_massa,usada,Lauro Müller,SC
+4209706,inundacao,doc/21351,2019-05,1032,binario|ordinal,enxurrada|inundacao,usada,Lebon Régis,SC
+4209706,massa,doc/21351,2019-05,6033,ordinal,movimento_massa,usada,Lebon Régis,SC
+4210001,inundacao,doc/15141,2015,1717,binario|ordinal,enxurrada|inundacao,usada,Luiz Alves,SC
+4210001,massa,doc/15141,2015,1566,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Luiz Alves,SC
+4210035,inundacao,doc/20669,2018-11,866,binario|ordinal,enxurrada|inundacao,usada,Luzerna,SC
+4210035,massa,doc/20669,2018-11,1290,ordinal,movimento_massa,usada,Luzerna,SC
+4210100,inundacao,doc/15142,2015,1767,ordinal,inundacao,usada,Mafra,SC
+4210100,massa,doc/15142,2015,1423,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Mafra,SC
+4210407,inundacao,doc/17794,2016-06,3,ordinal,inundacao,usada,Maracajá,SC
+4210407,massa,doc/17794,2016-06,3,ordinal,movimento_massa,usada,Maracajá,SC
+4210605,inundacao,doc/26109,2026-08,840,binario|ordinal,enxurrada|inundacao,usada,Massaranduba,SC
+4210605,massa,doc/26109,2026-08,2495,binario|ordinal,corrida_massa|movimento_massa,usada,Massaranduba,SC
+4210803,inundacao,doc/17409,2017,4,binario|ordinal,enxurrada|inundacao,usada,Meleiro,SC
+4210803,massa,doc/17409,2017,3,ordinal,movimento_massa,usada,Meleiro,SC
+4210852,inundacao,doc/26062,2026-06,452,binario|ordinal,enxurrada|inundacao,usada,Mirim Doce,SC
+4210852,massa,doc/26062,2026-06,1662,binario|ordinal,corrida_massa|movimento_massa,usada,Mirim Doce,SC
+4211207,inundacao,doc/25736,2025-11,57,ordinal,inundacao,usada,Morro da Fumaça,SC
+4211207,massa,doc/25736,2025-11,3,ordinal,movimento_massa,usada,Morro da Fumaça,SC
+4211256,inundacao,doc/26068,2026-06,248,binario|ordinal,enxurrada|inundacao,usada,Morro Grande,SC
+4211256,massa,doc/26068,2026-06,1216,binario|ordinal,corrida_massa|movimento_massa,usada,Morro Grande,SC
+4211306,inundacao,doc/15143,2015,1427,binario|ordinal,enxurrada|inundacao,usada,Navegantes,SC
+4211306,massa,doc/15143,2015,242,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Navegantes,SC
+4211454,inundacao,doc/21352,2019-06,206,binario|ordinal,enxurrada|inundacao,usada,Nova Itaberaba,SC
+4211454,massa,doc/21352,2019-06,1486,ordinal,movimento_massa,usada,Nova Itaberaba,SC
+4211504,inundacao,doc/15144,2015,418,binario|ordinal,enxurrada|inundacao,usada,Nova Trento,SC
+4211504,massa,doc/15144,2015,677,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Nova Trento,SC
+4211603,inundacao,doc/15146,2015,2789,binario|ordinal,enxurrada|inundacao,usada,Nova Veneza,SC
+4211603,massa,doc/15146,2015,363,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Nova Veneza,SC
+4211702,inundacao,doc/23823,2023-06,412,binario|ordinal,enxurrada|inundacao,usada,Orleans,SC
+4211702,massa,doc/23823,2023-06,97,binario|ordinal,corrida_massa|movimento_massa,usada,Orleans,SC
+4211876,inundacao,doc/21353,2019-05,158,binario|ordinal,enxurrada|inundacao,usada,Paial,SC
+4211876,massa,doc/21353,2019-05,956,ordinal,movimento_massa,usada,Paial,SC
+4211900,inundacao,doc/15148,2015,989,binario|ordinal,enxurrada|inundacao,usada,Palhoça,SC
+4211900,massa,doc/15148,2015,662,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Palhoça,SC
+4212254,inundacao,doc/25889,2026-01,399,ordinal,inundacao,usada,Passo de Torres,SC
+4212254,massa,doc/25889,2026-01,3,ordinal,movimento_massa,usada,Passo de Torres,SC
+4212304,inundacao,doc/26112,2026-08,674,binario|ordinal,enxurrada|inundacao,usada,Paulo Lopes,SC
+4212304,massa,doc/26112,2026-08,3440,binario|ordinal,corrida_massa|movimento_massa,usada,Paulo Lopes,SC
+4212403,inundacao,doc/25964,2026-03,220,binario|ordinal,enxurrada|inundacao,usada,Pedras Grandes,SC
+4212403,massa,doc/25964,2026-03,1093,ordinal,movimento_massa,usada,Pedras Grandes,SC
+4212502,inundacao,doc/15695,2015,646,ordinal,inundacao,usada,Penha,SC
+4212502,massa,doc/15695,2015,124,ordinal,movimento_massa,usada,Penha,SC
+4212650,inundacao,doc/26067,2026-06,155,binario|ordinal,enxurrada|inundacao,usada,Pescaria Brava,SC
+4212650,massa,doc/26067,2026-06,400,ordinal,movimento_massa,usada,Pescaria Brava,SC
+4212700,inundacao,doc/25966,2026,408,ordinal,inundacao,usada,Petrolândia,SC
+4212700,massa,doc/25966,2026,2189,ordinal,movimento_massa,usada,Petrolândia,SC
+4212809,inundacao,doc/15699,2015,1886,ordinal,inundacao,usada,Balneário Piçarras,SC
+4212809,massa,doc/15699,2015,111,ordinal,movimento_massa,usada,Balneário Piçarras,SC
+4213153,inundacao,doc/21354,2019-06,37,binario|ordinal,enxurrada|inundacao,usada,Planalto Alegre,SC
+4213153,massa,doc/21354,2019-06,659,ordinal,movimento_massa,usada,Planalto Alegre,SC
+4213203,inundacao,doc/26066,2026,427,binario|ordinal,enxurrada|inundacao,usada,Pomerode,SC
+4213203,massa,doc/26066,2026,1772,binario|ordinal,corrida_massa|movimento_massa,usada,Pomerode,SC
+4213302,inundacao,doc/15147,2015,1440,binario|ordinal,enxurrada|inundacao,usada,Ponte Alta,SC
+4213302,massa,doc/15147,2015,1637,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Ponte Alta,SC
+4213351,inundacao,doc/20665,2018-11,867,binario|ordinal,enxurrada|inundacao,usada,Ponte Alta do Norte,SC
+4213351,massa,doc/20665,2018-11,2656,binario|ordinal,corrida_massa|movimento_massa,usada,Ponte Alta do Norte,SC
+4213500,inundacao,doc/15697,2015,652,ordinal,inundacao,usada,Porto Belo,SC
+4213500,massa,doc/15697,2015,213,ordinal,movimento_massa,usada,Porto Belo,SC
+4213807,inundacao,doc/26113,2026-08,459,binario|ordinal,enxurrada|inundacao,usada,Praia Grande,SC
+4213807,massa,doc/26113,2026-08,1023,binario|ordinal,corrida_massa|movimento_massa,usada,Praia Grande,SC
+4213906,inundacao,doc/20673,2018-11,574,binario|ordinal,enxurrada|inundacao,usada,Presidente Castello Branco,SC
+4213906,massa,doc/20673,2018-11,848,ordinal,movimento_massa,usada,Presidente Castello Branco,SC
+4214003,inundacao,doc/15149,2015,268,binario|ordinal,enxurrada|inundacao,usada,Presidente Getúlio,SC
+4214003,massa,doc/15149,2015,519,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Presidente Getúlio,SC
+4214102,inundacao,doc/26069,2006-06,77,binario|ordinal,enxurrada|inundacao,usada,Presidente Nereu,SC
+4214102,massa,doc/26069,2006-06,15,binario|ordinal,corrida_massa|movimento_massa,usada,Presidente Nereu,SC
+4214508,inundacao,doc/15150,2015,894,binario|ordinal,enxurrada|inundacao,usada,Rio do Campo,SC
+4214508,massa,doc/15150,2015,834,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Rio do Campo,SC
+4214607,inundacao,doc/26070,2026-06,580,ordinal,inundacao,usada,Rio do Oeste,SC
+4214607,massa,doc/26070,2026-06,1468,ordinal,movimento_massa,usada,Rio do Oeste,SC
+4214904,inundacao,doc/15151,2015,759,binario|ordinal,enxurrada|inundacao,usada,Rio Fortuna,SC
+4214904,massa,doc/15151,2015,869,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Rio Fortuna,SC
+4215000,inundacao,doc/15152,2015,861,ordinal,inundacao,usada,Rio Negrinho,SC
+4215000,massa,doc/15152,2015,1646,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Rio Negrinho,SC
+4215109,inundacao,doc/15153,2015,454,binario|ordinal,enxurrada|inundacao,usada,Rodeio,SC
+4215109,massa,doc/15153,2015,414,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Rodeio,SC
+4215208,inundacao,doc/20666,2018-11,4,binario|ordinal,enxurrada|inundacao,usada,Romelândia,SC
+4215208,massa,doc/20666,2018-11,3,ordinal,movimento_massa,usada,Romelândia,SC
+4215455,inundacao,doc/24828,2024-05,235,ordinal,inundacao,usada,Sangão,SC
+4215455,massa,doc/24828,2024-05,363,ordinal,movimento_massa,usada,Sangão,SC
+4215505,inundacao,doc/21355,2019-05,1085,binario|ordinal,enxurrada|inundacao,usada,Santa Cecília,SC
+4215505,massa,doc/21355,2019-05,7325,binario|ordinal,corrida_massa|movimento_massa,usada,Santa Cecília,SC
+4215604,inundacao,doc/26072,2026-06,17,binario|ordinal,enxurrada|inundacao,usada,Santa Rosa de Lima,SC
+4215604,massa,doc/26072,2026-06,6,binario|ordinal,corrida_massa|movimento_massa,usada,Santa Rosa de Lima,SC
+4215653,inundacao,doc/25969,2026,410,ordinal,inundacao,usada,Santa Rosa do Sul,SC
+4215653,massa,doc/25969,2026,353,ordinal,movimento_massa,usada,Santa Rosa do Sul,SC
+4215703,inundacao,doc/18014,2017,37,binario|ordinal,enxurrada|inundacao,usada,Santo Amaro da Imperatriz,SC
+4215703,massa,doc/18014,2017,35,binario|ordinal,corrida_massa|movimento_massa,usada,Santo Amaro da Imperatriz,SC
+4215901,inundacao,doc/26114,2026-08,685,binario|ordinal,enxurrada|inundacao,usada,São Bonifácio,SC
+4215901,massa,doc/26114,2026-08,4323,binario|ordinal,corrida_massa|movimento_massa,usada,São Bonifácio,SC
+4216057,inundacao,doc/20667,2018-11,338,binario|ordinal,enxurrada|inundacao,usada,São Cristóvão do Sul,SC
+4216057,massa,doc/20667,2018-11,2363,binario|ordinal,corrida_massa|movimento_massa,usada,São Cristóvão do Sul,SC
+4216206,inundacao,doc/25893,2026-01,1004,ordinal,inundacao,usada,São Francisco do Sul,SC
+4216206,massa,doc/25893,2026-01,1160,ordinal,movimento_massa,usada,São Francisco do Sul,SC
+4216305,inundacao,doc/15694,2015,5279,binario|ordinal,enxurrada|inundacao,usada,São João Batista,SC
+4216305,massa,doc/15694,2015,1048,binario|ordinal,corrida_massa|movimento_massa,usada,São João Batista,SC
+4216354,inundacao,doc/25894,2026-01,1290,ordinal,inundacao,usada,São João do Itaperiú,SC
+4216354,massa,doc/25894,2026-01,663,ordinal,movimento_massa,usada,São João do Itaperiú,SC
+4216404,inundacao,doc/26115,2026-08,593,ordinal,inundacao,usada,São João do Sul,SC
+4216404,massa,doc/26115,2026-08,43,ordinal,movimento_massa,usada,São João do Sul,SC
+4216602,inundacao,doc/15154,2015,479,binario|ordinal,enxurrada|inundacao,usada,São José,SC
+4216602,massa,doc/15154,2015,272,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,São José,SC
+4217006,inundacao,doc/25970,2026,198,binario|ordinal,enxurrada|inundacao,usada,São Ludgero,SC
+4217006,massa,doc/25970,2026,472,ordinal,movimento_massa,usada,São Ludgero,SC
+4217105,inundacao,doc/26107,2026-08,455,binario|ordinal,enxurrada|inundacao,usada,São Martinho,SC
+4217105,massa,doc/26107,2026-08,2448,binario|ordinal,corrida_massa|movimento_massa,usada,São Martinho,SC
+4217204,inundacao,doc/20674,2018-11,492,binario|ordinal,enxurrada|inundacao,usada,São Miguel do Oeste,SC
+4217204,massa,doc/20674,2018-11,2386,ordinal,movimento_massa,usada,São Miguel do Oeste,SC
+4217402,inundacao,doc/26071,2026-06,312,binario|ordinal,enxurrada|inundacao,usada,Schroeder,SC
+4217402,massa,doc/26071,2026-06,9,binario|ordinal,corrida_massa|movimento_massa,usada,Schroeder,SC
+4217501,inundacao,doc/21356,2019-06,706,binario|ordinal,enxurrada|inundacao,usada,Seara,SC
+4217501,massa,doc/21356,2019-06,3910,ordinal,movimento_massa,usada,Seara,SC
+4217600,inundacao,doc/25737,2025-11,248,binario|ordinal,enxurrada|inundacao,usada,Siderópolis,SC
+4217600,massa,doc/25737,2025-11,805,binario|ordinal,corrida_massa|movimento_massa,usada,Siderópolis,SC
+4217709,inundacao,doc/25968,2026,366,binario|ordinal,enxurrada|inundacao,usada,Sombrio,SC
+4217709,massa,doc/25968,2026,3,ordinal,movimento_massa,usada,Sombrio,SC
+4217808,inundacao,doc/15155,2015,1035,binario|ordinal,enxurrada|inundacao,usada,Taió,SC
+4217808,massa,doc/15155,2015,849,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Taió,SC
+4218004,inundacao,doc/15693,2015,2312,binario|ordinal,enxurrada|inundacao,usada,Tijucas,SC
+4218004,massa,doc/15693,2015,621,binario|ordinal,corrida_massa|movimento_massa,usada,Tijucas,SC
+4218103,inundacao,doc/15156,2015,491,binario|ordinal,enxurrada|inundacao,usada,Timbé do Sul,SC
+4218103,massa,doc/15156,2015,664,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Timbé do Sul,SC
+4218202,inundacao,doc/15157,2015,208,binario|ordinal,enxurrada|inundacao,usada,Timbó,SC
+4218202,massa,doc/15157,2015,277,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Timbó,SC
+4218301,inundacao,doc/20671,2018-11,488,ordinal,inundacao,usada,Três Barras,SC
+4218301,massa,doc/20671,2018-11,881,ordinal,movimento_massa,usada,Três Barras,SC
+4218350,inundacao,doc/25738,2025-11,520,ordinal,inundacao,usada,Treviso,SC
+4218350,massa,doc/25738,2025-11,456,binario|ordinal,corrida_massa|movimento_massa,usada,Treviso,SC
+4218400,inundacao,doc/25971,2026-03,183,binario|ordinal,enxurrada|inundacao,usada,Treze de Maio,SC
+4218400,massa,doc/25971,2026-03,454,ordinal,movimento_massa,usada,Treze de Maio,SC
+4218608,inundacao,doc/26108,2026-08,3,ordinal,inundacao,usada,Trombudo Central,SC
+4218608,massa,doc/26108,2026-08,704,ordinal,movimento_massa,usada,Trombudo Central,SC
+4218707,inundacao,doc/17625,2017,33,binario|ordinal,enxurrada|inundacao,usada,Tubarão,SC
+4218707,massa,doc/17625,2017,3,ordinal,movimento_massa,usada,Tubarão,SC
+4218806,inundacao,doc/17623,2017,400,binario|ordinal,enxurrada|inundacao,usada,Turvo,SC
+4218806,massa,doc/17623,2017,3,ordinal,movimento_massa,usada,Turvo,SC
+4218905,inundacao,doc/15158,2015,1587,binario|ordinal,enxurrada|inundacao,usada,Urubici,SC
+4218905,massa,doc/15158,2015,3118,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Urubici,SC
+4218954,inundacao,doc/22598,2022-01,221,binario|ordinal,enxurrada|inundacao,usada,Urupema,SC
+4218954,massa,doc/22598,2022-01,1949,ordinal,movimento_massa,usada,Urupema,SC
+4219002,inundacao,doc/25734,2025-11,740,binario|ordinal,enxurrada|inundacao,usada,Urussanga,SC
+4219002,massa,doc/25734,2025-11,3,ordinal,movimento_massa,usada,Urussanga,SC
+4219200,inundacao,doc/15159,2015,268,binario|ordinal,enxurrada|inundacao,usada,Vidal Ramos,SC
+4219200,massa,doc/15159,2015,955,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Vidal Ramos,SC
+4219507,inundacao,doc/21357,2019-06,626,binario|ordinal,enxurrada|inundacao,usada,Xanxerê,SC
+4219507,massa,doc/21357,2019-06,1942,binario|ordinal,corrida_massa|movimento_massa,usada,Xanxerê,SC
+2800308,inundacao,doc/22663,2022-02,398,ordinal,inundacao,usada,Aracaju,SE
+2800308,massa,doc/22663,2022-02,461,ordinal,movimento_massa,usada,Aracaju,SE
+2800605,inundacao,doc/22664,2022-02,96,ordinal,inundacao,usada,Barra dos Coqueiros,SE
+2800605,massa,doc/22664,2022-02,1,ordinal,movimento_massa,usada,Barra dos Coqueiros,SE
+2804805,inundacao,doc/22665,2022-02,162,ordinal,inundacao,usada,Nossa Senhora do Socorro,SE
+2804805,massa,doc/22665,2022-02,488,ordinal,movimento_massa,usada,Nossa Senhora do Socorro,SE
+2806701,inundacao,doc/22662,2022-02,408,ordinal,inundacao,usada,São Cristóvão,SE
+2806701,massa,doc/22662,2022-02,1613,ordinal,movimento_massa,usada,São Cristóvão,SE
+1700350,inundacao,doc/22903,2022-09,643,ordinal,inundacao,usada,Aliança do Tocantins,TO
+1700350,massa,doc/22903,2022-09,1445,ordinal,movimento_massa,usada,Aliança do Tocantins,TO
+1702109,inundacao,doc/21661,2020-04,4,binario|ordinal,enxurrada|inundacao,usada,Araguaína,TO
+1702109,massa,doc/21661,2020-04,3,ordinal,movimento_massa,usada,Araguaína,TO
+1703107,inundacao,doc/21766,2020,11,binario,enxurrada,usada,Barrolândia,TO
+1703107,massa,doc/21766,2020,1707,ordinal,movimento_massa,usada,Barrolândia,TO
+1707652,inundacao,doc/22695,2022-04,1560,binario|ordinal,enxurrada|inundacao,usada,Figueirópolis,TO
+1707652,massa,doc/22695,2022-04,855,ordinal,movimento_massa,usada,Figueirópolis,TO
+1708205,inundacao,doc/23755,2023-04,3,ordinal,inundacao,usada,Formoso do Araguaia,TO
+1708205,massa,doc/23755,2023-04,3,ordinal,movimento_massa,usada,Formoso do Araguaia,TO
+1709500,inundacao,doc/23524,2023-02,2404,binario|ordinal,enxurrada|inundacao,usada,Gurupi,TO
+1709500,massa,doc/23524,2023-02,3788,ordinal,movimento_massa,usada,Gurupi,TO
+1711902,inundacao,doc/22081,2021-02,6322,ordinal,inundacao,usada,Lagoa da Confusão,TO
+1711902,massa,doc/22081,2021-02,329,ordinal,movimento_massa,usada,Lagoa da Confusão,TO
+1713205,inundacao,doc/21976,2020-09,169,ordinal,inundacao,usada,Miracema do Tocantins,TO
+1713205,massa,doc/21976,2020-09,5713,ordinal,movimento_massa,usada,Miracema do Tocantins,TO
+1716604,inundacao,doc/21660,2020-04,3,ordinal,inundacao,usada,Peixe,TO
+1716604,massa,doc/21660,2020-04,4,ordinal,movimento_massa,usada,Peixe,TO
+1718204,massa,doc/21744,2020-06,3,ordinal,movimento_massa,usada,Porto Nacional,TO
+1719004,massa,doc/22026,2020-11,1647,ordinal,movimento_massa,usada,Santa Tereza do Tocantins,TO
+1721000,inundacao,doc/21792,2020-10,114,binario,enxurrada,usada,Palmas,TO
+1721000,massa,doc/21792,2020-10,4495,ordinal,movimento_massa,usada,Palmas,TO
+1722107,inundacao,doc/22633,2022-02,510,binario|ordinal,enxurrada|inundacao,usada,Xambioá,TO
+1722107,massa,doc/22633,2022-02,3299,ordinal,movimento_massa,usada,Xambioá,TO
+2905404,inundacao,doc/22831,2022,301,ordinal,inundacao,usada,Cairu,BA
+2905404,massa,doc/22831,2022,414,ordinal,movimento_massa,usada,Cairu,BA
+2905602,inundacao,doc/14875,2014,879,binario|ordinal,enxurrada|inundacao,usada,Camacan,BA
+2905602,massa,doc/14875,2014,863,ordinal,movimento_massa,usada,Camacan,BA
+2906501,inundacao,doc/14876,2015,506,ordinal,inundacao,usada,Candeias,BA
+2906501,massa,doc/14876,2015,850,ordinal,movimento_massa,usada,Candeias,BA
+2910727,inundacao,doc/25534,2025-05,368,binario|ordinal,enxurrada|inundacao,usada,Eunápolis,BA
+2910727,massa,doc/25534,2025-05,1921,ordinal,movimento_massa,usada,Eunápolis,BA
+2910800,inundacao,doc/24902,2024-07,492,ordinal,inundacao,usada,Feira de Santana,BA
+2910800,massa,doc/24902,2024-07,5183,ordinal,movimento_massa,usada,Feira de Santana,BA
+2915601,inundacao,doc/23800,2023-05,3549,binario|ordinal,enxurrada|inundacao,usada,Itamaraju,BA
+2915601,massa,doc/23800,2023-05,14651,binario|ordinal,corrida_massa|movimento_massa,usada,Itamaraju,BA
+2917508,inundacao,doc/25595,2025,1051,binario|ordinal,enxurrada|inundacao,usada,Jacobina,BA
+2917508,massa,doc/25595,2025,3426,binario|ordinal,corrida_massa|movimento_massa,usada,Jacobina,BA
+2918001,inundacao,doc/24209,2023-09,942,binario|ordinal,enxurrada|inundacao,usada,Jequié,BA
+2918001,massa,doc/24209,2023-09,90,binario|ordinal,corrida_massa|movimento_massa,usada,Jequié,BA
+2919009,inundacao,doc/22487,2019-09,999,ordinal,inundacao,usada,Lajedinho,BA
+2919009,massa,doc/22487,2019-09,3369,ordinal,movimento_massa,usada,Lajedinho,BA
+2919207,inundacao,doc/14877,2015,153,ordinal,inundacao,usada,Lauro de Freitas,BA
+2919207,massa,doc/14877,2015,685,ordinal,movimento_massa,usada,Lauro de Freitas,BA
+2923001,inundacao,doc/14878,2014,586,ordinal,inundacao,usada,Nova Viçosa,BA
+2923001,massa,doc/14878,2014,438,ordinal,movimento_massa,usada,Nova Viçosa,BA
+2927408,inundacao,doc/14879,2015,3411,ordinal,inundacao,usada,Salvador,BA
+2927408,massa,doc/14879,2015,8973,ordinal,movimento_massa,usada,Salvador,BA
+2927507,inundacao,doc/25740,2025-11,252,ordinal,inundacao,usada,Santa Bárbara,BA
+2927507,massa,doc/25740,2025-11,139,ordinal,movimento_massa,usada,Santa Bárbara,BA
+2928604,inundacao,doc/24211,2023-09,723,ordinal,inundacao,usada,Santo Amaro,BA
+2928604,massa,doc/24211,2023-09,2602,ordinal,movimento_massa,usada,Santo Amaro,BA
+2929503,inundacao,doc/26093,2026-06,1308,ordinal,inundacao,usada,São Sebastião do Passé,BA
+2929503,massa,doc/26093,2026-06,2425,ordinal,movimento_massa,usada,São Sebastião do Passé,BA
+2930105,inundacao,doc/14880,2014,128,ordinal,inundacao,usada,Senhor do Bonfim,BA
+2930105,massa,doc/14880,2014,728,binario|ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Senhor do Bonfim,BA
+2931103,inundacao,doc/24785,2024-04,243,binario|ordinal,enxurrada|inundacao,usada,Tanquinho,BA
+2931103,massa,doc/24785,2024-04,319,ordinal,movimento_massa,usada,Tanquinho,BA
+3101508,inundacao,doc/14914,2014,378,binario|ordinal,enxurrada|inundacao,usada,Além Paraíba,MG
+3101508,massa,doc/14914,2014,2055,binario|ordinal,corrida_massa|movimento_massa,usada,Além Paraíba,MG
+3102050,inundacao,doc/22450,2021-11,128,binario|ordinal,enxurrada|inundacao,usada,Alto Caparaó,MG
+3102050,massa,doc/22450,2021-11,859,binario|ordinal,corrida_massa|movimento_massa,usada,Alto Caparaó,MG
+3105608,inundacao,doc/14915,2014,367,binario|ordinal,enxurrada|inundacao,usada,Barbacena,MG
+3105608,massa,doc/14915,2014,2768,ordinal,movimento_massa,usada,Barbacena,MG
+3106200,inundacao,doc/14916,2015,678,binario|ordinal,enxurrada|inundacao,usada,Belo Horizonte,MG
+3106200,massa,doc/14916,2015,583,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Belo Horizonte,MG
+3106705,inundacao,doc/14917,2015,1090,binario|ordinal,enxurrada|inundacao,usada,Betim,MG
+3106705,massa,doc/14917,2015,543,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Betim,MG
+3106903,inundacao,doc/22731,2022-05,352,binario|ordinal,enxurrada|inundacao,usada,Bicas,MG
+3106903,massa,doc/22731,2022-05,3025,ordinal,movimento_massa,usada,Bicas,MG
+3109006,inundacao,doc/23395,2023-01,872,binario|ordinal,enxurrada|inundacao,usada,Brumadinho,MG
+3109006,massa,doc/23395,2023-01,13677,binario|ordinal,corrida_massa|movimento_massa,usada,Brumadinho,MG
+3110004,inundacao,doc/25485,2025,676,binario|ordinal,enxurrada|inundacao,usada,Caeté,MG
+3110004,massa,doc/25485,2025,7031,binario|ordinal,corrida_massa|movimento_massa,usada,Caeté,MG
+3110509,inundacao,doc/24974,2024,1537,binario|ordinal,enxurrada|inundacao,usada,Camanducaia,MG
+3110509,massa,doc/24974,2024,3862,binario|ordinal,corrida_massa|movimento_massa,usada,Camanducaia,MG
+3112109,inundacao,doc/22383,2021-10,208,binario|ordinal,enxurrada|inundacao,usada,Caparaó,MG
+3112109,massa,doc/22383,2021-10,893,binario|ordinal,corrida_massa|movimento_massa,usada,Caparaó,MG
+3113008,inundacao,doc/14918,2014,777,binario|ordinal,enxurrada|inundacao,usada,Caraí,MG
+3113008,massa,doc/14918,2014,5533,binario|ordinal,corrida_massa|movimento_massa,usada,Caraí,MG
+3113305,inundacao,doc/14919,2014,341,binario|ordinal,enxurrada|inundacao,usada,Carangola,MG
+3113305,massa,doc/14919,2014,1415,binario|ordinal,corrida_massa|movimento_massa,usada,Carangola,MG
+3113404,inundacao,doc/14920,2014,605,binario|ordinal,enxurrada|inundacao,usada,Caratinga,MG
+3113404,massa,doc/14920,2014,4022,binario|ordinal,corrida_massa|movimento_massa,usada,Caratinga,MG
+3115300,inundacao,doc/14921,2014,190,binario|ordinal,enxurrada|inundacao,usada,Cataguases,MG
+3115300,massa,doc/14921,2014,2250,binario|ordinal,corrida_massa|movimento_massa,usada,Cataguases,MG
+3116100,inundacao,doc/14923,2014,200,binario|ordinal,enxurrada|inundacao,usada,Chapada do Norte,MG
+3116100,massa,doc/14923,2014,3040,ordinal,movimento_massa,usada,Chapada do Norte,MG
+3117504,inundacao,doc/22386,2021-10,1536,binario|ordinal,enxurrada|inundacao,usada,Conceição do Mato Dentro,MG
+3117504,massa,doc/22386,2021-10,15622,binario|ordinal,corrida_massa|movimento_massa,usada,Conceição do Mato Dentro,MG
+3118007,inundacao,doc/14924,2014,133,binario|ordinal,enxurrada|inundacao,usada,Congonhas,MG
+3118007,massa,doc/14924,2014,1260,binario|ordinal,corrida_massa|movimento_massa,usada,Congonhas,MG
+3118304,inundacao,doc/14925,2014,114,ordinal,inundacao,usada,Conselheiro Lafaiete,MG
+3118304,massa,doc/14925,2014,1522,ordinal,movimento_massa,usada,Conselheiro Lafaiete,MG
+3118601,inundacao,doc/14926,2015,514,ordinal,inundacao,usada,Contagem,MG
+3118601,massa,doc/14926,2015,490,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Contagem,MG
+3119401,inundacao,doc/24333,2023,580,binario|ordinal,enxurrada|inundacao,usada,Coronel Fabriciano,MG
+3119401,massa,doc/24333,2023,30,binario|ordinal,corrida_massa|movimento_massa,usada,Coronel Fabriciano,MG
+3120870,inundacao,doc/24739,2024-02,175,binario|ordinal,enxurrada|inundacao,usada,Curral de Dentro,MG
+3120870,massa,doc/24739,2024-02,1145,binario|ordinal,corrida_massa|movimento_massa,usada,Curral de Dentro,MG
+3121704,inundacao,doc/17781,2014-11,86,ordinal,inundacao,usada,Diogo de Vasconcelos,MG
+3121704,massa,doc/17781,2014-11,654,ordinal,movimento_massa,usada,Diogo de Vasconcelos,MG
+3124005,inundacao,doc/14928,2014,252,binario|ordinal,enxurrada|inundacao,usada,Ervália,MG
+3124005,massa,doc/14928,2014,1363,binario|ordinal,corrida_massa|movimento_massa,usada,Ervália,MG
+3125002,inundacao,doc/14929,2014,33,ordinal,inundacao,usada,Ewbank da Câmara,MG
+3125002,massa,doc/14929,2014,438,ordinal,movimento_massa,usada,Ewbank da Câmara,MG
+3125101,inundacao,doc/24738,2024-02,596,binario|ordinal,enxurrada|inundacao,usada,Extrema,MG
+3125101,massa,doc/24738,2024-02,1840,binario|ordinal,corrida_massa|movimento_massa,usada,Extrema,MG
+3126901,inundacao,doc/14930,2014,1830,binario|ordinal,enxurrada|inundacao,usada,Frei Inocêncio,MG
+3126901,massa,doc/14930,2014,1149,binario|ordinal,corrida_massa|movimento_massa,usada,Frei Inocêncio,MG
+3127701,inundacao,doc/14931,2014,2961,binario|ordinal,enxurrada|inundacao,usada,Governador Valadares,MG
+3127701,massa,doc/14931,2014,6789,binario|ordinal,corrida_massa|movimento_massa,usada,Governador Valadares,MG
+3128501,inundacao,doc/22732,2022-05,210,binario|ordinal,enxurrada|inundacao,usada,Guarará,MG
+3128501,massa,doc/22732,2022-05,1867,ordinal,movimento_massa,usada,Guarará,MG
+3128808,inundacao,doc/24637,2024,379,binario|ordinal,enxurrada|inundacao,usada,Guidoval,MG
+3128808,massa,doc/24637,2024,2193,binario|ordinal,corrida_massa|movimento_massa,usada,Guidoval,MG
+3129806,inundacao,doc/14932,2015,144,ordinal,inundacao,usada,Ibirité,MG
+3129806,massa,doc/14932,2015,270,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Ibirité,MG
+3130101,inundacao,doc/25707,2025-10,3,ordinal,inundacao,usada,Igarapé,MG
+3130101,massa,doc/25707,2025-10,3,ordinal,movimento_massa,usada,Igarapé,MG
+3131307,inundacao,doc/24335,2023,341,binario|ordinal,enxurrada|inundacao,usada,Ipatinga,MG
+3131307,massa,doc/24335,2023,1508,binario|ordinal,corrida_massa|movimento_massa,usada,Ipatinga,MG
+3131901,inundacao,doc/24336,2023,789,binario|ordinal,enxurrada|inundacao,usada,Itabirito,MG
+3131901,massa,doc/24336,2023,4212,binario|ordinal,corrida_massa|movimento_massa,usada,Itabirito,MG
+3135209,inundacao,doc/14933,2014,2121,binario|ordinal,enxurrada|inundacao,usada,Januária,MG
+3135209,massa,doc/14933,2014,355,ordinal,movimento_massa,usada,Januária,MG
+3136207,inundacao,doc/14934,2014,66,binario|ordinal,enxurrada|inundacao,usada,João Monlevade,MG
+3136207,massa,doc/14934,2014,366,binario|ordinal,corrida_massa|movimento_massa,usada,João Monlevade,MG
+3136702,inundacao,doc/14935,2014,718,binario|ordinal,enxurrada|inundacao,usada,Juiz de Fora,MG
+3136702,massa,doc/14935,2014,5344,binario|ordinal,corrida_massa|movimento_massa,usada,Juiz de Fora,MG
+3137536,inundacao,doc/14936,2015,3,ordinal,inundacao,usada,Lagoa Grande,MG
+3137536,massa,doc/14936,2015,3,ordinal,movimento_massa,usada,Lagoa Grande,MG
+3137700,inundacao,doc/14937,2014,224,binario|ordinal,enxurrada|inundacao,usada,Lajinha,MG
+3137700,massa,doc/14937,2014,1118,binario|ordinal,corrida_massa|movimento_massa,usada,Lajinha,MG
+3138203,inundacao,doc/24210,2023-09,490,binario|ordinal,enxurrada|inundacao,usada,Lavras,MG
+3138203,massa,doc/24210,2023-09,3,ordinal,movimento_massa,usada,Lavras,MG
+3138674,inundacao,doc/23417,2023-01,337,binario|ordinal,enxurrada|inundacao,usada,Luisburgo,MG
+3138674,massa,doc/23417,2023-01,2420,binario|ordinal,corrida_massa|movimento_massa,usada,Luisburgo,MG
+3139409,inundacao,doc/14938,2014,237,binario|ordinal,enxurrada|inundacao,usada,Manhuaçu,MG
+3139409,massa,doc/14938,2014,2891,binario|ordinal,corrida_massa|movimento_massa,usada,Manhuaçu,MG
+3139508,inundacao,doc/14939,2014,104,binario|ordinal,enxurrada|inundacao,usada,Manhumirim,MG
+3139508,massa,doc/14939,2014,826,binario|ordinal,corrida_massa|movimento_massa,usada,Manhumirim,MG
+3139607,inundacao,doc/14940,2014,808,binario|ordinal,enxurrada|inundacao,usada,Mantena,MG
+3139607,massa,doc/14940,2014,3278,binario|ordinal,corrida_massa|movimento_massa,usada,Mantena,MG
+3140001,inundacao,doc/22179,2021-03,2124,binario|ordinal,enxurrada|inundacao,usada,Mariana,MG
+3140001,massa,doc/22179,2021-03,9923,binario|ordinal,corrida_massa|movimento_massa,usada,Mariana,MG
+3140159,inundacao,doc/22940,2022-10,59,binario|ordinal,enxurrada|inundacao,usada,Mário Campos,MG
+3140159,massa,doc/22940,2022-10,1832,binario|ordinal,corrida_massa|movimento_massa,usada,Mário Campos,MG
+3140803,inundacao,doc/14941,2014,125,binario|ordinal,enxurrada|inundacao,usada,Matias Barbosa,MG
+3140803,massa,doc/14941,2014,646,ordinal,movimento_massa,usada,Matias Barbosa,MG
+3143302,inundacao,doc/14942,2014,2090,binario|ordinal,enxurrada|inundacao,usada,Montes Claros,MG
+3143302,massa,doc/14942,2014,8197,ordinal,movimento_massa,usada,Montes Claros,MG
+3143906,inundacao,doc/14943,2014,752,binario|ordinal,enxurrada|inundacao,usada,Muriaé,MG
+3143906,massa,doc/14943,2014,3487,binario|ordinal,corrida_massa|movimento_massa,usada,Muriaé,MG
+3144003,inundacao,doc/14944,2014,1312,binario|ordinal,enxurrada|inundacao,usada,Mutum,MG
+3144003,massa,doc/14944,2014,2938,binario|ordinal,corrida_massa|movimento_massa,usada,Mutum,MG
+3144805,inundacao,doc/14945,2015,936,binario|ordinal,enxurrada|inundacao,usada,Nova Lima,MG
+3144805,massa,doc/14945,2015,1442,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Nova Lima,MG
+3145307,inundacao,doc/14971,2014,628,binario|ordinal,enxurrada|inundacao,usada,Novo Cruzeiro,MG
+3145307,massa,doc/14971,2014,6629,ordinal,movimento_massa,usada,Novo Cruzeiro,MG
+3145877,inundacao,doc/22451,2021-11,188,binario|ordinal,enxurrada|inundacao,usada,Orizânia,MG
+3145877,massa,doc/22451,2021-11,2895,binario|ordinal,corrida_massa|movimento_massa,usada,Orizânia,MG
+3146107,inundacao,doc/14972,2014,357,binario|ordinal,enxurrada|inundacao,usada,Ouro Preto,MG
+3146107,massa,doc/14972,2014,4179,binario|ordinal,corrida_massa|movimento_massa,usada,Ouro Preto,MG
+3149309,inundacao,doc/23527,2023-02,302,binario|ordinal,enxurrada|inundacao,usada,Pedro Leopoldo,MG
+3149309,massa,doc/23527,2023-02,3255,ordinal,movimento_massa,usada,Pedro Leopoldo,MG
+3149952,inundacao,doc/14973,2014,262,ordinal,inundacao,usada,Periquito,MG
+3149952,massa,doc/14973,2014,568,ordinal,movimento_massa,usada,Periquito,MG
+3151206,inundacao,doc/14974,2014,190,ordinal,inundacao,usada,Pirapora,MG
+3151206,massa,doc/14974,2014,298,ordinal,movimento_massa,usada,Pirapora,MG
+3151800,inundacao,doc/24639,2024,858,binario|ordinal,enxurrada|inundacao,usada,Poços de Caldas,MG
+3151800,massa,doc/24639,2024,5542,binario|ordinal,corrida_massa|movimento_massa,usada,Poços de Caldas,MG
+3152501,inundacao,doc/22290,2021-07,814,binario|ordinal,enxurrada|inundacao,usada,Pouso Alegre,MG
+3152501,massa,doc/22290,2021-07,2975,ordinal,movimento_massa,usada,Pouso Alegre,MG
+3153509,inundacao,doc/22385,2021-10,165,binario|ordinal,enxurrada|inundacao,usada,Alto Jequitibá,MG
+3153509,massa,doc/22385,2021-10,1089,binario|ordinal,corrida_massa|movimento_massa,usada,Alto Jequitibá,MG
+3153905,inundacao,doc/22340,2021-09,49,binario|ordinal,enxurrada|inundacao,usada,Raposos,MG
+3153905,massa,doc/22340,2021-09,916,binario|ordinal,corrida_massa|movimento_massa,usada,Raposos,MG
+3154804,inundacao,doc/22341,2021-09,108,binario|ordinal,enxurrada|inundacao,usada,Rio Acima,MG
+3154804,massa,doc/22341,2021-09,2473,ordinal,movimento_massa,usada,Rio Acima,MG
+3156700,inundacao,doc/14975,2015,709,binario|ordinal,enxurrada|inundacao,usada,Sabará,MG
+3156700,massa,doc/14975,2015,1190,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Sabará,MG
+3156809,inundacao,doc/14977,2014,880,binario|ordinal,enxurrada|inundacao,usada,Sabinópolis,MG
+3156809,massa,doc/14977,2014,4143,ordinal,movimento_massa,usada,Sabinópolis,MG
+3157807,inundacao,doc/14976,2015,485,binario|ordinal,enxurrada|inundacao,usada,Santa Luzia,MG
+3157807,massa,doc/14976,2015,414,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Santa Luzia,MG
+3157906,inundacao,doc/22596,2022-01,37,binario|ordinal,enxurrada|inundacao,usada,Santa Margarida,MG
+3157906,massa,doc/22596,2022-01,19,binario|ordinal,corrida_massa|movimento_massa,usada,Santa Margarida,MG
+3162559,inundacao,doc/22901,2022-10,16,binario|ordinal,enxurrada|inundacao,usada,São João do Manhuaçu,MG
+3162559,massa,doc/22901,2022-10,13,binario|ordinal,corrida_massa|movimento_massa,usada,São João do Manhuaçu,MG
+3165537,inundacao,doc/23759,2023-04,70,binario|ordinal,enxurrada|inundacao,usada,Sarzedo,MG
+3165537,massa,doc/23759,2023-04,841,ordinal,movimento_massa,usada,Sarzedo,MG
+3167103,inundacao,doc/24413,2023,224,binario|ordinal,enxurrada|inundacao,usada,Serro,MG
+3167103,massa,doc/24413,2023,36,binario|ordinal,corrida_massa|movimento_massa,usada,Serro,MG
+3168606,inundacao,doc/14978,2014,2296,binario|ordinal,enxurrada|inundacao,usada,Teófilo Otoni,MG
+3168606,massa,doc/14978,2014,12836,binario|ordinal,corrida_massa|movimento_massa,usada,Teófilo Otoni,MG
+3168705,inundacao,doc/14979,2014,137,binario|ordinal,enxurrada|inundacao,usada,Timóteo,MG
+3168705,massa,doc/14979,2014,290,binario|ordinal,corrida_massa|movimento_massa,usada,Timóteo,MG
+3169901,inundacao,doc/24332,2023,782,binario|ordinal,enxurrada|inundacao,usada,Ubá,MG
+3169901,massa,doc/24332,2023,6633,binario|ordinal,corrida_massa|movimento_massa,usada,Ubá,MG
+3170107,inundacao,doc/24826,2024-05,3892,ordinal,inundacao,usada,Uberaba,MG
+3170107,massa,doc/24826,2024-05,6601,ordinal,movimento_massa,usada,Uberaba,MG
+3170404,inundacao,doc/14980,2015,1156,binario|ordinal,enxurrada|inundacao,usada,Unaí,MG
+3170404,massa,doc/14980,2015,27864,binario|ordinal,corrida_massa|movimento_massa,usada,Unaí,MG
+3171303,inundacao,doc/23796,2023-05,836,binario|ordinal,enxurrada|inundacao,usada,Viçosa,MG
+3171303,massa,doc/23796,2023-05,4899,ordinal,movimento_massa,usada,Viçosa,MG
+3172004,inundacao,doc/14981,2014,300,binario|ordinal,enxurrada|inundacao,usada,Visconde do Rio Branco,MG
+3172004,massa,doc/14981,2014,1106,binario|ordinal,corrida_massa|movimento_massa,usada,Visconde do Rio Branco,MG
+3500402,inundacao,doc/21569,2019-12,180,binario|ordinal,enxurrada|inundacao,usada,Águas da Prata,SP
+3500402,massa,doc/21569,2019-12,440,binario|ordinal,corrida_massa|movimento_massa,usada,Águas da Prata,SP
+3500501,inundacao,doc/21326,2019-01,7,binario|ordinal,enxurrada|inundacao,usada,Águas de Lindóia,SP
+3500501,massa,doc/21326,2019-01,3,ordinal,movimento_massa,usada,Águas de Lindóia,SP
+3500600,inundacao,doc/21284,2019-08,20,ordinal,inundacao,usada,Águas de São Pedro,SP
+3500600,massa,doc/21284,2019-08,184,ordinal,movimento_massa,usada,Águas de São Pedro,SP
+3500758,inundacao,doc/24715,2020,88,ordinal,inundacao,usada,Alambari,SP
+3500758,massa,doc/24715,2020,610,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Alambari,SP
+3501004,inundacao,doc/22887,2022,315,binario|ordinal,enxurrada|inundacao,usada,Altinópolis,SP
+3501004,massa,doc/22887,2022,4913,ordinal,movimento_massa,usada,Altinópolis,SP
+3501608,inundacao,doc/17710,2016-08,3,ordinal,inundacao,usada,Americana,SP
+3501608,massa,doc/17710,2016-08,2,ordinal,movimento_massa,usada,Americana,SP
+3501905,inundacao,doc/20808,2019-01,2723,binario|ordinal,enxurrada|inundacao,usada,Amparo,SP
+3501905,massa,doc/20808,2019-01,3,ordinal,movimento_massa,usada,Amparo,SP
+3502002,inundacao,doc/24716,2020,187,binario|ordinal,enxurrada|inundacao,usada,Analândia,SP
+3502002,massa,doc/24716,2020,1142,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Analândia,SP
+3502309,inundacao,doc/21477,2019-11,2346,ordinal,inundacao,usada,Anhembi,SP
+3502309,massa,doc/21477,2019-11,894,ordinal,movimento_massa,usada,Anhembi,SP
+3502507,inundacao,doc/21267,2018-12,450,binario|ordinal,enxurrada|inundacao,usada,Aparecida,SP
+3502507,massa,doc/21267,2018-12,1491,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Aparecida,SP
+3502705,inundacao,doc/19261,2017-12,1594,binario|ordinal,enxurrada|inundacao,usada,Apiaí,SP
+3502705,massa,doc/19261,2017-12,680,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Apiaí,SP
+3502804,inundacao,doc/23752,2023-04,3,ordinal,inundacao,usada,Araçatuba,SP
+3502804,massa,doc/23752,2023-04,9,ordinal,movimento_massa,usada,Araçatuba,SP
+3502903,inundacao,doc/21977,2020-07,3,ordinal,inundacao,usada,Araçoiaba da Serra,SP
+3502903,massa,doc/21977,2020-07,3,ordinal,movimento_massa,usada,Araçoiaba da Serra,SP
+3503158,inundacao,doc/21264,2018-11,424,binario|ordinal,enxurrada|inundacao,usada,Arapeí,SP
+3503158,massa,doc/21264,2018-11,1118,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Arapeí,SP
+3503208,inundacao,doc/22599,2022-01,3,ordinal,inundacao,usada,Araraquara,SP
+3503208,massa,doc/22599,2022-01,3,ordinal,movimento_massa,usada,Araraquara,SP
+3503307,inundacao,doc/24718,2020,314,ordinal,inundacao,usada,Araras,SP
+3503307,massa,doc/24718,2020,1034,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Araras,SP
+3503505,inundacao,doc/21261,2018-11,1101,binario|ordinal,enxurrada|inundacao,usada,Areias,SP
+3503505,massa,doc/21261,2018-11,2312,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Areias,SP
+3503802,inundacao,doc/25905,2026-02,570,ordinal,inundacao,usada,Artur Nogueira,SP
+3503802,massa,doc/25905,2026-02,180,ordinal,movimento_massa,usada,Artur Nogueira,SP
+3503901,inundacao,doc/19018,2017-11,98,binario|ordinal,enxurrada|inundacao,usada,Arujá,SP
+3503901,massa,doc/19018,2017-11,1119,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Arujá,SP
+3504107,inundacao,doc/18246,2017-10,18,binario|ordinal,enxurrada|inundacao,usada,Atibaia,SP
+3504107,massa,doc/18246,2017-10,7,binario|ordinal,corrida_massa|movimento_massa,usada,Atibaia,SP
+3504701,inundacao,doc/21478,2019-11,3,ordinal,inundacao,usada,Balbinos,SP
+3504701,massa,doc/21478,2019-11,2,ordinal,movimento_massa,usada,Balbinos,SP
+3504909,inundacao,doc/21260,2018-11,1825,binario|ordinal,enxurrada|inundacao,usada,Bananal,SP
+3504909,massa,doc/21260,2018-11,2757,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Bananal,SP
+3505708,inundacao,doc/19016,2017-12,274,ordinal,inundacao,usada,Barueri,SP
+3505708,massa,doc/19016,2017-12,749,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Barueri,SP
+3505906,inundacao,doc/22342,2021-09,401,binario|ordinal,enxurrada|inundacao,usada,Batatais,SP
+3505906,massa,doc/22342,2021-09,29966,ordinal,movimento_massa,usada,Batatais,SP
+3506003,inundacao,doc/15160,2015,624,ordinal,inundacao,usada,Bauru,SP
+3506003,massa,doc/15160,2015,135,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Bauru,SP
+3506359,inundacao,doc/19017,2017-12,640,binario|ordinal,enxurrada|inundacao,usada,Bertioga,SP
+3506359,massa,doc/19017,2017-12,917,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Bertioga,SP
+3506508,inundacao,doc/23753,2023-04,3,ordinal,inundacao,usada,Birigui,SP
+3506508,massa,doc/23753,2023-04,3,ordinal,movimento_massa,usada,Birigui,SP
+3506607,inundacao,doc/19383,2017-12,360,binario|ordinal,enxurrada|inundacao,usada,Biritiba Mirim,SP
+3506607,massa,doc/19383,2017-12,1468,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Biritiba Mirim,SP
+3506904,inundacao,doc/21978,2020-06,662,binario|ordinal,enxurrada|inundacao,usada,Bofete,SP
+3506904,massa,doc/21978,2020-06,4898,ordinal,movimento_massa,usada,Bofete,SP
+3507001,inundacao,doc/24717,2020,129,ordinal,inundacao,usada,Boituva,SP
+3507001,massa,doc/24717,2020,1307,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Boituva,SP
+3507100,inundacao,doc/18304,2017-10,17,binario|ordinal,enxurrada|inundacao,usada,Bom Jesus dos Perdões,SP
+3507100,massa,doc/18304,2017-10,6,binario|ordinal,corrida_massa|movimento_massa,usada,Bom Jesus dos Perdões,SP
+3507506,inundacao,doc/21765,2020-06,4,binario|ordinal,enxurrada|inundacao,usada,Botucatu,SP
+3507506,massa,doc/21765,2020-06,3,ordinal,movimento_massa,usada,Botucatu,SP
+3507605,inundacao,doc/20951,2019-03,21,binario|ordinal,enxurrada|inundacao,usada,Bragança Paulista,SP
+3507605,massa,doc/20951,2019-03,3,ordinal,movimento_massa,usada,Bragança Paulista,SP
+3507803,inundacao,doc/22343,2021-09,99,binario|ordinal,enxurrada|inundacao,usada,Brodowski,SP
+3507803,massa,doc/22343,2021-09,2683,ordinal,movimento_massa,usada,Brodowski,SP
+3507902,inundacao,doc/21628,2020-03,7,binario|ordinal,enxurrada|inundacao,usada,Brotas,SP
+3507902,massa,doc/21628,2020-03,3,ordinal,movimento_massa,usada,Brotas,SP
+3508504,inundacao,doc/19036,2018-03,23,binario|ordinal,enxurrada|inundacao,usada,Caçapava,SP
+3508504,massa,doc/19036,2018-03,7,binario|ordinal,corrida_massa|movimento_massa,usada,Caçapava,SP
+3508603,inundacao,doc/21270,2018-11,939,binario|ordinal,enxurrada|inundacao,usada,Cachoeira Paulista,SP
+3508603,massa,doc/21270,2018-11,1742,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Cachoeira Paulista,SP
+3508702,inundacao,doc/21979,2020-08,38,binario|ordinal,enxurrada|inundacao,usada,Caconde,SP
+3508702,massa,doc/21979,2020-08,24,binario|ordinal,corrida_massa|movimento_massa,usada,Caconde,SP
+3509007,inundacao,doc/15161,2015,330,binario|ordinal,enxurrada|inundacao,usada,Caieiras,SP
+3509007,massa,doc/15161,2015,965,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Caieiras,SP
+3509205,inundacao,doc/19384,2017-06,307,binario|ordinal,enxurrada|inundacao,usada,Cajamar,SP
+3509205,massa,doc/19384,2017-06,1245,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Cajamar,SP
+3509254,inundacao,doc/15162,2015,691,binario|ordinal,enxurrada|inundacao,usada,Cajati,SP
+3509254,massa,doc/15162,2015,1562,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Cajati,SP
+3509403,inundacao,doc/21578,2019-12,10,binario|ordinal,enxurrada|inundacao,usada,Cajuru,SP
+3509403,massa,doc/21578,2019-12,3,ordinal,movimento_massa,usada,Cajuru,SP
+3509502,inundacao,doc/15163,2015,1520,ordinal,inundacao,usada,Campinas,SP
+3509502,massa,doc/15163,2015,1482,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Campinas,SP
+3509601,inundacao,doc/15164,2015,142,binario|ordinal,enxurrada|inundacao,usada,Campo Limpo Paulista,SP
+3509601,massa,doc/15164,2015,911,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Campo Limpo Paulista,SP
+3509700,inundacao,doc/15165,2015,576,binario|ordinal,enxurrada|inundacao,usada,Campos do Jordão,SP
+3509700,massa,doc/15165,2015,1246,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Campos do Jordão,SP
+3509908,inundacao,doc/19385,2017-12,834,binario|ordinal,enxurrada|inundacao,usada,Cananéia,SP
+3509908,massa,doc/19385,2017-12,1272,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Cananéia,SP
+3509957,inundacao,doc/21265,2018-11,137,binario|ordinal,enxurrada|inundacao,usada,Canas,SP
+3509957,massa,doc/21265,2018-11,1140,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Canas,SP
+3510302,inundacao,doc/21629,2020-02,6,binario|ordinal,enxurrada|inundacao,usada,Capela do Alto,SP
+3510302,massa,doc/21629,2020-02,3,ordinal,movimento_massa,usada,Capela do Alto,SP
+3510401,inundacao,doc/24719,2020,204,ordinal,inundacao,usada,Capivari,SP
+3510401,massa,doc/24719,2020,1239,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Capivari,SP
+3510500,inundacao,doc/19381,2017,528,binario|ordinal,enxurrada|inundacao,usada,Caraguatatuba,SP
+3510500,massa,doc/19381,2017,1959,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Caraguatatuba,SP
+3510609,inundacao,doc/15166,2015,134,ordinal,inundacao,usada,Carapicuíba,SP
+3510609,massa,doc/15166,2015,678,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Carapicuíba,SP
+3510906,inundacao,doc/22408,2021-11,1139,binario|ordinal,enxurrada|inundacao,usada,Cássia dos Coqueiros,SP
+3510906,massa,doc/22408,2021-11,1552,ordinal,movimento_massa,usada,Cássia dos Coqueiros,SP
+3511508,inundacao,doc/24720,2020,85,ordinal,inundacao,usada,Cerquilho,SP
+3511508,massa,doc/24720,2020,1499,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Cerquilho,SP
+3511607,inundacao,doc/24721,2020,89,ordinal,inundacao,usada,Cesário Lange,SP
+3511607,massa,doc/24721,2020,856,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Cesário Lange,SP
+3511706,inundacao,doc/24722,2020,148,binario|ordinal,enxurrada|inundacao,usada,Charqueada,SP
+3511706,massa,doc/24722,2020,1231,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Charqueada,SP
+3512209,inundacao,doc/24723,2020,77,ordinal,inundacao,usada,Conchal,SP
+3512209,massa,doc/24723,2020,1022,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Conchal,SP
+3512308,inundacao,doc/19386,2017-12,680,ordinal,inundacao,usada,Conchas,SP
+3512308,massa,doc/19386,2017-12,217,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Conchas,SP
+3512407,inundacao,doc/17410,2017,2,ordinal,inundacao,usada,Cordeirópolis,SP
+3512407,massa,doc/17410,2017,3,ordinal,movimento_massa,usada,Cordeirópolis,SP
+3512704,inundacao,doc/17411,2017,3,ordinal,inundacao,usada,Corumbataí,SP
+3512704,massa,doc/17411,2017,3,ordinal,movimento_massa,usada,Corumbataí,SP
+3512803,inundacao,doc/21266,2018-11,186,ordinal,inundacao,usada,Cosmópolis,SP
+3512803,massa,doc/21266,2018-11,583,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Cosmópolis,SP
+3513009,inundacao,doc/19800,2017-12,603,ordinal,inundacao,usada,Cotia,SP
+3513009,massa,doc/19800,2017-12,1619,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Cotia,SP
+3513207,inundacao,doc/23404,2023-01,459,binario|ordinal,enxurrada|inundacao,usada,Cristais Paulista,SP
+3513207,massa,doc/23404,2023-01,1231,ordinal,movimento_massa,usada,Cristais Paulista,SP
+3513405,inundacao,doc/21268,2018-11,720,binario|ordinal,enxurrada|inundacao,usada,Cruzeiro,SP
+3513405,massa,doc/21268,2018-11,1886,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Cruzeiro,SP
+3513504,inundacao,doc/15168,2015,880,binario|ordinal,enxurrada|inundacao,usada,Cubatão,SP
+3513504,massa,doc/15168,2015,277,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Cubatão,SP
+3513603,inundacao,doc/15169,2015,2036,binario|ordinal,enxurrada|inundacao,usada,Cunha,SP
+3513603,massa,doc/15169,2015,6238,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Cunha,SP
+3513801,inundacao,doc/15171,2015,119,ordinal,inundacao,usada,Diadema,SP
+3513801,massa,doc/15171,2015,662,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Diadema,SP
+3513900,inundacao,doc/22080,2021-02,172,binario|ordinal,enxurrada|inundacao,usada,Divinolândia,SP
+3513900,massa,doc/22080,2021-02,1609,ordinal,movimento_massa,usada,Divinolândia,SP
+3514304,inundacao,doc/22600,2022-01,152,binario|ordinal,enxurrada|inundacao,usada,Dourado,SP
+3514304,massa,doc/22600,2022-01,801,ordinal,movimento_massa,usada,Dourado,SP
+3514809,inundacao,doc/15172,2015,1802,binario|ordinal,enxurrada|inundacao,usada,Eldorado,SP
+3514809,massa,doc/15172,2015,5097,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Eldorado,SP
+3514908,inundacao,doc/24724,2020,132,ordinal,inundacao,usada,Elias Fausto,SP
+3514908,massa,doc/24724,2020,1210,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Elias Fausto,SP
+3515004,inundacao,doc/19799,2017-12,208,ordinal,inundacao,usada,Embu das Artes,SP
+3515004,massa,doc/19799,2017-12,1448,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Embu das Artes,SP
+3515103,inundacao,doc/15173,2015,193,ordinal,inundacao,usada,Embu-Guaçu,SP
+3515103,massa,doc/15173,2015,1007,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Embu-Guaçu,SP
+3515152,inundacao,doc/21262,2018-11,172,ordinal,inundacao,usada,Engenheiro Coelho,SP
+3515152,massa,doc/21262,2018-11,1028,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Engenheiro Coelho,SP
+3515186,inundacao,doc/20824,2019-02,633,binario|ordinal,enxurrada|inundacao,usada,Espírito Santo do Pinhal,SP
+3515186,massa,doc/20824,2019-02,3,ordinal,movimento_massa,usada,Espírito Santo do Pinhal,SP
+3515400,inundacao,doc/22297,2021-07,253,binario|ordinal,enxurrada|inundacao,usada,Fartura,SP
+3515400,massa,doc/22297,2021-07,1764,ordinal,movimento_massa,usada,Fartura,SP
+3515707,inundacao,doc/19431,2017,55,ordinal,inundacao,usada,Ferraz de Vasconcelos,SP
+3515707,massa,doc/19431,2017,696,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Ferraz de Vasconcelos,SP
+3516200,inundacao,doc/24636,2024,671,ordinal,inundacao,usada,Franca,SP
+3516200,massa,doc/24636,2024,1576,ordinal,movimento_massa,usada,Franca,SP
+3516309,inundacao,doc/15174,2015,170,ordinal,inundacao,usada,Francisco Morato,SP
+3516309,massa,doc/15174,2015,833,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Francisco Morato,SP
+3516408,inundacao,doc/19804,2017-12,540,ordinal,inundacao,usada,Franco da Rocha,SP
+3516408,massa,doc/19804,2017-12,1122,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Franco da Rocha,SP
+3518305,inundacao,doc/15175,2015,710,ordinal,inundacao,usada,Guararema,SP
+3518305,massa,doc/15175,2015,1116,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Guararema,SP
+3518404,inundacao,doc/15176,2015,307,binario|ordinal,enxurrada|inundacao,usada,Guaratinguetá,SP
+3518404,massa,doc/15176,2015,2410,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Guaratinguetá,SP
+3518701,inundacao,doc/15177,2015,384,binario|ordinal,enxurrada|inundacao,usada,Guarujá,SP
+3518701,massa,doc/15177,2015,421,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Guarujá,SP
+3518800,inundacao,doc/15178,2015,562,binario|ordinal,enxurrada|inundacao,usada,Guarulhos,SP
+3518800,massa,doc/15178,2015,1481,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Guarulhos,SP
+3519055,inundacao,doc/21269,2018-11,77,ordinal,inundacao,usada,Holambra,SP
+3519055,massa,doc/21269,2018-11,576,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Holambra,SP
+3519071,inundacao,doc/21263,2018-11,164,ordinal,inundacao,usada,Hortolândia,SP
+3519071,massa,doc/21263,2018-11,588,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Hortolândia,SP
+3519709,inundacao,doc/19819,2017-12,1697,binario|ordinal,enxurrada|inundacao,usada,Ibiúna,SP
+3519709,massa,doc/19819,2017-12,2052,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Ibiúna,SP
+3520103,inundacao,doc/23405,2023-01,294,binario|ordinal,enxurrada|inundacao,usada,Igarapava,SP
+3520103,massa,doc/23405,2023-01,1626,ordinal,movimento_massa,usada,Igarapava,SP
+3520202,inundacao,doc/19430,2017,1697,binario|ordinal,enxurrada|inundacao,usada,Igaratá,SP
+3520202,massa,doc/19430,2017,1962,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Igaratá,SP
+3520301,inundacao,doc/15179,2015,1848,binario|ordinal,enxurrada|inundacao,usada,Iguape,SP
+3520301,massa,doc/15179,2015,2190,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Iguape,SP
+3520400,inundacao,doc/15180,2015,153,binario|ordinal,enxurrada|inundacao,usada,Ilhabela,SP
+3520400,massa,doc/15180,2015,897,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Ilhabela,SP
+3521002,inundacao,doc/21980,2020-07,3,ordinal,inundacao,usada,Iperó,SP
+3521002,massa,doc/21980,2020-07,3,ordinal,movimento_massa,usada,Iperó,SP
+3521101,inundacao,doc/17412,2017,1109,binario|ordinal,enxurrada|inundacao,usada,Ipeúna,SP
+3521101,massa,doc/17412,2017,3,ordinal,movimento_massa,usada,Ipeúna,SP
+3521408,inundacao,doc/24725,2020,55,ordinal,inundacao,usada,Iracemápolis,SP
+3521408,massa,doc/24725,2020,1027,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Iracemápolis,SP
+3522109,inundacao,doc/19427,2017,952,binario|ordinal,enxurrada|inundacao,usada,Itanhaém,SP
+3522109,massa,doc/19427,2017,1142,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Itanhaém,SP
+3522208,inundacao,doc/15181,2015,239,ordinal,inundacao,usada,Itapecerica da Serra,SP
+3522208,massa,doc/15181,2015,1160,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Itapecerica da Serra,SP
+3522307,inundacao,doc/15182,2015,1964,ordinal,inundacao,usada,Itapetininga,SP
+3522307,massa,doc/15182,2015,1104,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Itapetininga,SP
+3522406,inundacao,doc/25883,2026-01,998,ordinal,inundacao,usada,Itapeva,SP
+3522406,massa,doc/25883,2026-01,3,ordinal,movimento_massa,usada,Itapeva,SP
+3522505,inundacao,doc/15196,2015,277,ordinal,inundacao,usada,Itapevi,SP
+3522505,massa,doc/15196,2015,853,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Itapevi,SP
+3522604,inundacao,doc/22296,2021-07,14,binario|ordinal,enxurrada|inundacao,usada,Itapira,SP
+3522604,massa,doc/22296,2021-07,3,ordinal,movimento_massa,usada,Itapira,SP
+3523107,inundacao,doc/15197,2015,238,ordinal,inundacao,usada,Itaquaquecetuba,SP
+3523107,massa,doc/15197,2015,963,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Itaquaquecetuba,SP
+3523206,inundacao,doc/23756,2023-04,1212,ordinal,inundacao,usada,Itararé,SP
+3523206,massa,doc/23756,2023-04,2642,ordinal,movimento_massa,usada,Itararé,SP
+3523305,inundacao,doc/21288,2019-08,351,binario|ordinal,enxurrada|inundacao,usada,Itariri,SP
+3523305,massa,doc/21288,2019-08,30,binario|ordinal,corrida_massa|movimento_massa,usada,Itariri,SP
+3523404,inundacao,doc/20950,2019-04,5,binario|ordinal,enxurrada|inundacao,usada,Itatiba,SP
+3523404,massa,doc/20950,2019-04,3,ordinal,movimento_massa,usada,Itatiba,SP
+3523909,inundacao,doc/15198,2015,951,ordinal,inundacao,usada,Itu,SP
+3523909,massa,doc/15198,2015,1911,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Itu,SP
+3524303,inundacao,doc/21603,2020-01,781,ordinal,inundacao,usada,Jaboticabal,SP
+3524303,massa,doc/21603,2020-01,524,ordinal,movimento_massa,usada,Jaboticabal,SP
+3524402,inundacao,doc/19433,2017,1086,ordinal,inundacao,usada,Jacareí,SP
+3524402,massa,doc/19433,2017,1879,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Jacareí,SP
+3524600,inundacao,doc/15199,2015,1588,binario|ordinal,enxurrada|inundacao,usada,Jacupiranga,SP
+3524600,massa,doc/15199,2015,2471,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Jacupiranga,SP
+3524709,inundacao,doc/21259,2018-11,96,ordinal,inundacao,usada,Jaguariúna,SP
+3524709,massa,doc/21259,2018-11,600,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Jaguariúna,SP
+3524907,inundacao,doc/21275,2018-11,725,binario|ordinal,enxurrada|inundacao,usada,Jambeiro,SP
+3524907,massa,doc/21275,2018-11,1432,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Jambeiro,SP
+3525003,inundacao,doc/20827,2017-07,136,ordinal,inundacao,usada,Jandira,SP
+3525003,massa,doc/20827,2017-07,1279,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Jandira,SP
+3525300,inundacao,doc/25669,2025,3,ordinal,inundacao,usada,Jaú,SP
+3525300,massa,doc/25669,2025,319,ordinal,movimento_massa,usada,Jaú,SP
+3525409,inundacao,doc/22902,2022-09,3,ordinal,inundacao,usada,Jeriquara,SP
+3525409,massa,doc/22902,2022-09,3,ordinal,movimento_massa,usada,Jeriquara,SP
+3525508,inundacao,doc/19037,2018-02,84,binario|ordinal,enxurrada|inundacao,usada,Joanópolis,SP
+3525508,massa,doc/19037,2018-02,21,binario|ordinal,corrida_massa|movimento_massa,usada,Joanópolis,SP
+3525854,inundacao,doc/24726,2020,26,ordinal,inundacao,usada,Jumirim,SP
+3525854,massa,doc/24726,2020,1464,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Jumirim,SP
+3525904,inundacao,doc/15200,2015,596,binario|ordinal,enxurrada|inundacao,usada,Jundiaí,SP
+3525904,massa,doc/15200,2015,1386,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Jundiaí,SP
+3526100,inundacao,doc/22938,2022-10,1692,binario|ordinal,enxurrada|inundacao,usada,Juquiá,SP
+3526100,massa,doc/22938,2022-10,15671,binario|ordinal,corrida_massa|movimento_massa,usada,Juquiá,SP
+3526209,inundacao,doc/20828,2017-08,605,ordinal,inundacao,usada,Juquitiba,SP
+3526209,massa,doc/20828,2017-08,2815,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Juquitiba,SP
+3526308,inundacao,doc/21282,2018-11,815,binario|ordinal,enxurrada|inundacao,usada,Lagoinha,SP
+3526308,massa,doc/21282,2018-11,1895,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Lagoinha,SP
+3526605,inundacao,doc/21276,2018-11,600,binario|ordinal,enxurrada|inundacao,usada,Lavrinhas,SP
+3526605,massa,doc/21276,2018-11,1538,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Lavrinhas,SP
+3526704,inundacao,doc/24727,2020,212,ordinal,inundacao,usada,Leme,SP
+3526704,massa,doc/24727,2020,1026,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Leme,SP
+3526902,inundacao,doc/17872,2017-07,4,binario|ordinal,enxurrada|inundacao,usada,Limeira,SP
+3526902,massa,doc/17872,2017-07,6,ordinal,movimento_massa,usada,Limeira,SP
+3527009,inundacao,doc/20604,2018-12,12,binario|ordinal,enxurrada|inundacao,usada,Lindóia,SP
+3527009,massa,doc/20604,2018-12,3,ordinal,movimento_massa,usada,Lindóia,SP
+3527207,inundacao,doc/21280,2018-11,1508,binario|ordinal,enxurrada|inundacao,usada,Lorena,SP
+3527207,massa,doc/21280,2018-11,2208,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Lorena,SP
+3528502,inundacao,doc/15201,2015,487,binario|ordinal,enxurrada|inundacao,usada,Mairiporã,SP
+3528502,massa,doc/15201,2015,2254,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Mairiporã,SP
+3529302,inundacao,doc/21576,2019-12,643,ordinal,inundacao,usada,Matão,SP
+3529302,massa,doc/21576,2019-12,729,ordinal,movimento_massa,usada,Matão,SP
+3529401,inundacao,doc/15202,2015,192,ordinal,inundacao,usada,Mauá,SP
+3529401,massa,doc/15202,2015,783,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Mauá,SP
+3529906,inundacao,doc/22888,2022,1864,binario|ordinal,enxurrada|inundacao,usada,Miracatu,SP
+3529906,massa,doc/22888,2022,20100,binario|ordinal,corrida_massa|movimento_massa,usada,Miracatu,SP
+3530607,inundacao,doc/19434,2017,823,binario|ordinal,enxurrada|inundacao,usada,Mogi das Cruzes,SP
+3530607,massa,doc/19434,2017,2152,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Mogi das Cruzes,SP
+3530904,inundacao,doc/16155,2016,3,ordinal,inundacao,usada,Mombuca,SP
+3530904,massa,doc/16155,2016,3,ordinal,movimento_massa,usada,Mombuca,SP
+3531100,inundacao,doc/19437,2017,226,binario|ordinal,enxurrada|inundacao,usada,Mongaguá,SP
+3531100,massa,doc/19437,2017,263,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Mongaguá,SP
+3531209,inundacao,doc/23418,2023-01,365,binario|ordinal,enxurrada|inundacao,usada,Monte Alegre do Sul,SP
+3531209,massa,doc/23418,2023-01,921,ordinal,movimento_massa,usada,Monte Alegre do Sul,SP
+3531704,inundacao,doc/19820,2017-12,483,binario|ordinal,enxurrada|inundacao,usada,Monteiro Lobato,SP
+3531704,massa,doc/19820,2017-12,1434,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Monteiro Lobato,SP
+3532009,inundacao,doc/21279,2018-11,363,ordinal,inundacao,usada,Morungaba,SP
+3532009,massa,doc/21279,2018-11,766,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Morungaba,SP
+3532306,inundacao,doc/21272,2018-11,2266,binario|ordinal,enxurrada|inundacao,usada,Natividade da Serra,SP
+3532306,massa,doc/21272,2018-11,3541,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Natividade da Serra,SP
+3532405,inundacao,doc/18190,2017-10,34,binario|ordinal,enxurrada|inundacao,usada,Nazaré Paulista,SP
+3532405,massa,doc/18190,2017-10,4,binario|ordinal,corrida_massa|movimento_massa,usada,Nazaré Paulista,SP
+3533403,inundacao,doc/21281,2018-11,211,ordinal,inundacao,usada,Nova Odessa,SP
+3533403,massa,doc/21281,2018-11,583,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Nova Odessa,SP
+3533908,inundacao,doc/21981,2020-04,1096,ordinal,inundacao,usada,Olímpia,SP
+3533908,massa,doc/21981,2020-04,2,ordinal,movimento_massa,usada,Olímpia,SP
+3534401,inundacao,doc/15203,2015,120,ordinal,inundacao,usada,Osasco,SP
+3534401,massa,doc/15203,2015,681,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Osasco,SP
+3534708,inundacao,doc/23757,2023-04,175,ordinal,inundacao,usada,Ourinhos,SP
+3534708,massa,doc/23757,2023-04,124,ordinal,movimento_massa,usada,Ourinhos,SP
+3535606,inundacao,doc/21277,2018-11,2533,binario|ordinal,enxurrada|inundacao,usada,Paraibuna,SP
+3535606,massa,doc/21277,2018-11,2917,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Paraibuna,SP
+3536208,inundacao,doc/15204,2015,342,binario|ordinal,enxurrada|inundacao,usada,Pariquera-Açu,SP
+3536208,massa,doc/15204,2015,500,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Pariquera-Açu,SP
+3536505,inundacao,doc/21292,2018,270,ordinal,inundacao,usada,Paulínia,SP
+3536505,massa,doc/21292,2018,585,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Paulínia,SP
+3536703,inundacao,doc/25668,2025-09,690,ordinal,inundacao,usada,Pederneiras,SP
+3536703,massa,doc/25668,2025-09,358,ordinal,movimento_massa,usada,Pederneiras,SP
+3537008,inundacao,doc/21736,2020-05,954,binario|ordinal,enxurrada|inundacao,usada,Pedregulho,SP
+3537008,massa,doc/21736,2020-05,6574,ordinal,movimento_massa,usada,Pedregulho,SP
+3537107,inundacao,doc/21273,2018-11,316,ordinal,inundacao,usada,Pedreira,SP
+3537107,massa,doc/21273,2018-11,714,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Pedreira,SP
+3537503,inundacao,doc/23704,2023-03,3,ordinal,inundacao,usada,Pereiras,SP
+3537503,massa,doc/23704,2023-03,3,ordinal,movimento_massa,usada,Pereiras,SP
+3537602,inundacao,doc/15205,2015,608,binario|ordinal,enxurrada|inundacao,usada,Peruíbe,SP
+3537602,massa,doc/15205,2015,895,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Peruíbe,SP
+3538006,inundacao,doc/19264,2018-04,76,binario|ordinal,enxurrada|inundacao,usada,Pindamonhangaba,SP
+3538006,massa,doc/19264,2018-04,41,binario|ordinal,corrida_massa|movimento_massa,usada,Pindamonhangaba,SP
+3538501,inundacao,doc/21291,2018-11,593,binario|ordinal,enxurrada|inundacao,usada,Piquete,SP
+3538501,massa,doc/21291,2018-11,1722,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Piquete,SP
+3538600,inundacao,doc/19038,2018-02,727,binario|ordinal,enxurrada|inundacao,usada,Piracaia,SP
+3538600,massa,doc/19038,2018-02,3553,binario|ordinal,corrida_massa|movimento_massa,usada,Piracaia,SP
+3538709,inundacao,doc/24728,2020,368,ordinal,inundacao,usada,Piracicaba,SP
+3538709,massa,doc/24728,2020,2213,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Piracicaba,SP
+3538907,inundacao,doc/21982,2020-04,899,ordinal,inundacao,usada,Pirajuí,SP
+3538907,massa,doc/21982,2020-04,1349,ordinal,movimento_massa,usada,Pirajuí,SP
+3539103,inundacao,doc/20826,2017-06,193,binario|ordinal,enxurrada|inundacao,usada,Pirapora do Bom Jesus,SP
+3539103,massa,doc/20826,2017-06,1047,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Pirapora do Bom Jesus,SP
+3539806,inundacao,doc/19429,2017,23,ordinal,inundacao,usada,Poá,SP
+3539806,massa,doc/19429,2017,640,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Poá,SP
+3540101,inundacao,doc/21575,2019-12,3,ordinal,inundacao,usada,Pongaí,SP
+3540101,massa,doc/21575,2019-12,2,ordinal,movimento_massa,usada,Pongaí,SP
+3540507,inundacao,doc/23798,2023-05,639,ordinal,inundacao,usada,Porangaba,SP
+3540507,massa,doc/23798,2023-05,1455,ordinal,movimento_massa,usada,Porangaba,SP
+3540606,inundacao,doc/24729,2020,339,ordinal,inundacao,usada,Porto Feliz,SP
+3540606,massa,doc/24729,2020,1448,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Porto Feliz,SP
+3540754,inundacao,doc/18467,2017-11,3,ordinal,inundacao,usada,Potim,SP
+3540754,massa,doc/18467,2017-11,1,ordinal,movimento_massa,usada,Potim,SP
+3541000,inundacao,doc/15206,2015,171,binario|ordinal,enxurrada|inundacao,usada,Praia Grande,SP
+3541000,massa,doc/15206,2015,365,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Praia Grande,SP
+3541653,inundacao,doc/23825,2023-06,1212,ordinal,inundacao,usada,Quadra,SP
+3541653,massa,doc/23825,2023-06,2,ordinal,movimento_massa,usada,Quadra,SP
+3541901,inundacao,doc/21290,2018-11,899,binario|ordinal,enxurrada|inundacao,usada,Queluz,SP
+3541901,massa,doc/21290,2018-11,1924,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Queluz,SP
+3542107,inundacao,doc/24730,2020,133,ordinal,inundacao,usada,Rafard,SP
+3542107,massa,doc/24730,2020,1292,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Rafard,SP
+3542305,inundacao,doc/21289,2018-11,955,binario|ordinal,enxurrada|inundacao,usada,Redenção da Serra,SP
+3542305,massa,doc/21289,2018-11,1853,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Redenção da Serra,SP
+3542909,inundacao,doc/22698,2022-04,1227,ordinal,inundacao,usada,Ribeirão Bonito,SP
+3542909,massa,doc/22698,2022-04,4186,ordinal,movimento_massa,usada,Ribeirão Bonito,SP
+3543006,inundacao,doc/22292,2021-07,5894,binario|ordinal,enxurrada|inundacao,usada,Ribeirão Branco,SP
+3543006,massa,doc/22292,2021-07,6673,ordinal,movimento_massa,usada,Ribeirão Branco,SP
+3543303,inundacao,doc/15208,2015,466,ordinal,inundacao,usada,Ribeirão Pires,SP
+3543303,massa,doc/15208,2015,953,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Ribeirão Pires,SP
+3543600,inundacao,doc/21983,2020-09,7,binario|ordinal,enxurrada|inundacao,usada,Rifaina,SP
+3543600,massa,doc/21983,2020-09,3,ordinal,movimento_massa,usada,Rifaina,SP
+3543907,inundacao,doc/24731,2020,197,ordinal,inundacao,usada,Rio Claro,SP
+3543907,massa,doc/24731,2020,1046,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Rio Claro,SP
+3544004,inundacao,doc/16517,2016,3,ordinal,inundacao,usada,Rio das Pedras,SP
+3544004,massa,doc/16517,2016,2,ordinal,movimento_massa,usada,Rio das Pedras,SP
+3544103,inundacao,doc/15209,2015,182,ordinal,inundacao,usada,Rio Grande da Serra,SP
+3544103,massa,doc/15209,2015,788,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Rio Grande da Serra,SP
+3544301,inundacao,doc/21293,2018-11,283,binario|ordinal,enxurrada|inundacao,usada,Roseira,SP
+3544301,massa,doc/21293,2018-11,1349,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Roseira,SP
+3545001,inundacao,doc/19435,2017,654,binario|ordinal,enxurrada|inundacao,usada,Salesópolis,SP
+3545001,massa,doc/19435,2017,2972,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Salesópolis,SP
+3545159,inundacao,doc/16516,2016,3,ordinal,inundacao,usada,Saltinho,SP
+3545159,massa,doc/16516,2016,3,ordinal,movimento_massa,usada,Saltinho,SP
+3545209,inundacao,doc/24732,2020,126,ordinal,inundacao,usada,Salto,SP
+3545209,massa,doc/24732,2020,1244,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Salto,SP
+3546009,inundacao,doc/19428,2017,539,binario|ordinal,enxurrada|inundacao,usada,Santa Branca,SP
+3546009,massa,doc/19428,2017,1351,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Santa Branca,SP
+3546207,inundacao,doc/22393,2021-10,243,ordinal,inundacao,usada,Santa Cruz da Conceição,SP
+3546207,massa,doc/22393,2021-10,492,ordinal,movimento_massa,usada,Santa Cruz da Conceição,SP
+3546702,inundacao,doc/17413,2017,2,ordinal,inundacao,usada,Santa Gertrudes,SP
+3546702,massa,doc/17413,2017,2,ordinal,movimento_massa,usada,Santa Gertrudes,SP
+3546801,inundacao,doc/19432,2017,846,binario|ordinal,enxurrada|inundacao,usada,Santa Isabel,SP
+3546801,massa,doc/19432,2017,2137,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Santa Isabel,SP
+3547007,inundacao,doc/24733,2020,109,binario|ordinal,enxurrada|inundacao,usada,Santa Maria da Serra,SP
+3547007,massa,doc/24733,2020,1356,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Santa Maria da Serra,SP
+3547809,inundacao,doc/15211,2015,587,binario|ordinal,enxurrada|inundacao,usada,Santo André,SP
+3547809,massa,doc/15211,2015,1120,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Santo André,SP
+3547908,inundacao,doc/22889,2022,223,binario|ordinal,enxurrada|inundacao,usada,Santo Antônio da Alegria,SP
+3547908,massa,doc/22889,2022,2913,ordinal,movimento_massa,usada,Santo Antônio da Alegria,SP
+3548005,inundacao,doc/21278,2018-11,266,ordinal,inundacao,usada,Santo Antônio de Posse,SP
+3548005,massa,doc/21278,2018-11,605,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Santo Antônio de Posse,SP
+3548203,inundacao,doc/18468,2017-11,879,binario|ordinal,enxurrada|inundacao,usada,Santo Antônio do Pinhal,SP
+3548203,massa,doc/18468,2017-11,851,binario|ordinal,corrida_massa|movimento_massa,usada,Santo Antônio do Pinhal,SP
+3548500,inundacao,doc/15212,2015,482,binario|ordinal,enxurrada|inundacao,usada,Santos,SP
+3548500,massa,doc/15212,2015,678,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Santos,SP
+3548609,inundacao,doc/18989,2018-01,60,binario|ordinal,enxurrada|inundacao,usada,São Bento do Sapucaí,SP
+3548609,massa,doc/18989,2018-01,42,binario|ordinal,corrida_massa|movimento_massa,usada,São Bento do Sapucaí,SP
+3548708,inundacao,doc/15213,2015,1075,ordinal,inundacao,usada,São Bernardo do Campo,SP
+3548708,massa,doc/15213,2015,1777,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,São Bernardo do Campo,SP
+3548807,inundacao,doc/19214,2018-03,3,ordinal,inundacao,usada,São Caetano do Sul,SP
+3548807,massa,doc/19214,2018-03,2,ordinal,movimento_massa,usada,São Caetano do Sul,SP
+3548906,inundacao,doc/21735,2020-04,759,ordinal,inundacao,usada,São Carlos,SP
+3548906,massa,doc/21735,2020-04,1758,ordinal,movimento_massa,usada,São Carlos,SP
+3549102,inundacao,doc/24766,2024-03,1167,binario|ordinal,enxurrada|inundacao,usada,São João da Boa Vista,SP
+3549102,massa,doc/24766,2024-03,1415,binario|ordinal,corrida_massa|movimento_massa,usada,São João da Boa Vista,SP
+3549607,inundacao,doc/21274,2018-11,1816,binario|ordinal,enxurrada|inundacao,usada,São José do Barreiro,SP
+3549607,massa,doc/21274,2018-11,3132,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,São José do Barreiro,SP
+3549706,inundacao,doc/21217,2019-06,319,binario|ordinal,enxurrada|inundacao,usada,São José do Rio Pardo,SP
+3549706,massa,doc/21217,2019-06,4156,ordinal,movimento_massa,usada,São José do Rio Pardo,SP
+3549904,inundacao,doc/15214,2015,716,binario|ordinal,enxurrada|inundacao,usada,São José dos Campos,SP
+3549904,massa,doc/15214,2015,3585,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,São José dos Campos,SP
+3549953,inundacao,doc/20829,2017-08,348,ordinal,inundacao,usada,São Lourenço da Serra,SP
+3549953,massa,doc/20829,2017-08,1870,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,São Lourenço da Serra,SP
+3550001,inundacao,doc/15215,2015,643,binario|ordinal,enxurrada|inundacao,usada,São Luiz do Paraitinga,SP
+3550001,massa,doc/15215,2015,2899,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,São Luiz do Paraitinga,SP
+3550308,inundacao,doc/15216,2015,1203,binario|ordinal,enxurrada|inundacao,usada,São Paulo,SP
+3550308,massa,doc/15216,2015,3178,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,São Paulo,SP
+3550407,inundacao,doc/21287,2019-08,3205,binario|ordinal,enxurrada|inundacao,usada,São Pedro,SP
+3550407,massa,doc/21287,2019-08,2114,binario|ordinal,corrida_massa|movimento_massa,usada,São Pedro,SP
+3550704,inundacao,doc/23448,2017-05,451,binario|ordinal,enxurrada|inundacao,usada,São Sebastião,SP
+3550704,massa,doc/23448,2017-05,1802,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,São Sebastião,SP
+3550803,inundacao,doc/21572,2019-12,4,binario|ordinal,enxurrada|inundacao,usada,São Sebastião da Grama,SP
+3550803,massa,doc/21572,2019-12,4,binario|ordinal,corrida_massa|movimento_massa,usada,São Sebastião da Grama,SP
+3551009,inundacao,doc/15217,2015,288,binario|ordinal,enxurrada|inundacao,usada,São Vicente,SP
+3551009,massa,doc/15217,2015,476,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,São Vicente,SP
+3551603,inundacao,doc/23528,2023-02,1715,binario|ordinal,enxurrada|inundacao,usada,Serra Negra,SP
+3551603,massa,doc/23528,2023-02,5368,ordinal,movimento_massa,usada,Serra Negra,SP
+3551702,inundacao,doc/22697,2022-04,425,ordinal,inundacao,usada,Sertãozinho,SP
+3551702,massa,doc/22697,2022-04,713,ordinal,movimento_massa,usada,Sertãozinho,SP
+3551900,inundacao,doc/22601,2021-12,135,ordinal,inundacao,usada,Severínia,SP
+3551900,massa,doc/22601,2021-12,2,ordinal,movimento_massa,usada,Severínia,SP
+3552007,inundacao,doc/21271,2018-11,1327,binario|ordinal,enxurrada|inundacao,usada,Silveiras,SP
+3552007,massa,doc/21271,2018-11,2570,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Silveiras,SP
+3552205,inundacao,doc/15218,2015,508,ordinal,inundacao,usada,Sorocaba,SP
+3552205,massa,doc/15218,2015,1449,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Sorocaba,SP
+3552403,inundacao,doc/15219,2015,229,ordinal,inundacao,usada,Sumaré,SP
+3552403,massa,doc/15219,2015,1209,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Sumaré,SP
+3552502,inundacao,doc/19436,2017,265,ordinal,inundacao,usada,Suzano,SP
+3552502,massa,doc/19436,2017,904,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Suzano,SP
+3552809,inundacao,doc/15220,2015,125,ordinal,inundacao,usada,Taboão da Serra,SP
+3552809,massa,doc/15220,2015,673,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Taboão da Serra,SP
+3554003,inundacao,doc/24734,2020,267,ordinal,inundacao,usada,Tatuí,SP
+3554003,massa,doc/24734,2020,855,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Tatuí,SP
+3554102,inundacao,doc/19263,2018-04,60,binario|ordinal,enxurrada|inundacao,usada,Taubaté,SP
+3554102,massa,doc/19263,2018-04,3016,binario|ordinal,corrida_massa|movimento_massa,usada,Taubaté,SP
+3554508,inundacao,doc/24735,2020,316,ordinal,inundacao,usada,Tietê,SP
+3554508,massa,doc/24735,2020,1746,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Tietê,SP
+3554656,inundacao,doc/21573,2019-12,367,binario|ordinal,enxurrada|inundacao,usada,Torre de Pedra,SP
+3554656,massa,doc/21573,2019-12,455,ordinal,movimento_massa,usada,Torre de Pedra,SP
+3554755,inundacao,doc/22734,2022-05,60,ordinal,inundacao,usada,Trabiju,SP
+3554755,massa,doc/22734,2022-05,267,ordinal,movimento_massa,usada,Trabiju,SP
+3554805,inundacao,doc/19457,2018-07,1405,binario|ordinal,enxurrada|inundacao,usada,Tremembé,SP
+3554805,massa,doc/19457,2018-07,653,binario|ordinal,corrida_massa|movimento_massa,usada,Tremembé,SP
+3555406,inundacao,doc/15221,2015,468,binario|ordinal,enxurrada|inundacao,usada,Ubatuba,SP
+3555406,massa,doc/15221,2015,2313,binario|ordinal,bacias_corrida_enxurrada|corrida_massa|movimento_massa,usada,Ubatuba,SP
+3555901,inundacao,doc/21571,2019-12,3,ordinal,inundacao,usada,Uru,SP
+3555901,massa,doc/21571,2019-12,2,ordinal,movimento_massa,usada,Uru,SP
+3556404,inundacao,doc/24825,2024-04,5,binario|ordinal,enxurrada|inundacao,usada,Vargem Grande do Sul,SP
+3556404,massa,doc/24825,2024-04,932,ordinal,movimento_massa,usada,Vargem Grande do Sul,SP
+3556453,inundacao,doc/20830,2017-08,127,ordinal,inundacao,usada,Vargem Grande Paulista,SP
+3556453,massa,doc/20830,2017-08,1283,ordinal,bacias_corrida_enxurrada|movimento_massa,usada,Vargem Grande Paulista,SP

@@ -1,0 +1,6 @@
+{
+  "dados_dir": "/caminho/para/dados",
+  "zips_dir": "",
+  "saida_dir": "/caminho/para/saida",
+  "malha_municipal": ""
+}
