@@ -1,0 +1,19 @@
+{
+  "observacao": "Projeto pronto. O config.local.json continua apontando para o app do Drive e NÃO deve ser rodado assim: zips_dir (sgb/cartas_suscetibilidade/t0) tem 346 GB e encheria o disco. Para atualizar ou acrescentar municípios: traga só a documentação e os zips dos municípios em questão (conjunto 'atualizacao' + `dados caminho sources/sgb/cartas_suscetibilidade/t0/<handle>` para cada um), troque zips_dir e saida_dir para ~/data, rode e devolva. Ler o README do dados-tools antes.",
+  "conjuntos": {
+    "atualizacao": {
+      "padrao": true,
+      "descricao": "documentação e saída publicada; os zips vêm um a um com `caminho`",
+      "ler": [
+        "sources/sgb/README.md",
+        "sources/sgb/cartas_suscetibilidade/README.md",
+        "sources/sgb/cartas_suscetibilidade/_docs",
+        "sources/faccin_zenodo/cartas-suscetibilidade-sgb"
+      ],
+      "escrever": [
+        "sources/faccin_zenodo/cartas-suscetibilidade-sgb",
+        "sources/sgb/cartas_suscetibilidade/t0"
+      ]
+    }
+  }
+}
