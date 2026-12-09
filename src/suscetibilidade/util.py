@@ -8,7 +8,7 @@ from pathlib import Path
 import requests
 
 SESSAO = requests.Session()
-SESSAO.headers["User-Agent"] = "cartas-suscetibilidade-sgb (SGB open data)"
+SESSAO.headers["User-Agent"] = "sgb-susceptibility-br (SGB open data)"
 TENTATIVAS = 5
 
 

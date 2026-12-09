@@ -44,7 +44,7 @@ INUNDACAO = {"baixa": "#6FA3E3", "media": "#2A6FC9", "alta": "#0D3F7A"}
 
 FONTE = "Source: SGB/CPRM municipal susceptibility maps (RIGEO). Boundaries: IBGE 2024."
 DOI = "Data: doi.org/10.5281/zenodo.23417168"
-REPO = "Code: github.com/carolinafaccin/cartas-suscetibilidade-sgb"
+REPO = "Code: github.com/carolinafaccin/sgb-susceptibility-br"
 HEAD, FOOT = 1.35, 0.75  # inches reserved for the header and the footer
 POST = (8, 10)           # 4:5, saved at 270 dpi
 

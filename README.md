@@ -1,4 +1,4 @@
-# cartas-suscetibilidade-sgb
+# sgb-susceptibility-br
 
 **The municipal landslide and flood susceptibility maps (*cartas de suscetibilidade a movimentos gravitacionais de massa e inundação*) of the Geological Survey of Brazil (SGB/CPRM) in a single, harmonized national dataset.** It covers 839 municipalities in all 27 states (UFs) and 2.57 million polygons, in GeoParquet, with the IBGE municipality code in every polygon, normalized classes and the original geometry. The dataset is open on [Zenodo](https://doi.org/10.5281/zenodo.23417168).
 
