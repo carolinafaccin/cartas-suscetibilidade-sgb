@@ -1,9 +1,9 @@
-"""Catálogo das cartas: municípios do portal do SGB e o item de cada carta no RIGEO.
+"""Map catalog: the municipalities on the SGB portal and the RIGEO item of each map.
 
-O portal (`produtos-por-estado-cartografia-de-suscetibilidade`) lista, por UF, os municípios
-com carta e o link para o item no RIGEO, o repositório DSpace do SGB. A API do RIGEO dá o
-título, a data, os autores, a citação recomendada, a escala e os zips de cada item, com MD5.
-Saída: docs/itens_rigeo.csv, uma linha por município do portal.
+The portal (`produtos-por-estado-cartografia-de-suscetibilidade`) lists, by state, the
+municipalities with a map and the link to the item in RIGEO, the SGB's DSpace repository. The
+RIGEO API gives the title, date, authors, recommended citation, scale and zips of each item,
+with their MD5. Output: docs/itens_rigeo.csv, one row per portal municipality.
 """
 import json
 import re
@@ -21,14 +21,14 @@ PORTAL = "https://www.sgb.gov.br/produtos-por-estado-cartografia-de-suscetibilid
 SGB = "https://www.sgb.gov.br"
 RIGEO = "https://rigeo.sgb.gov.br"
 
-# Escolha dos zips de cada item do RIGEO. Cada item tem também PDF do mapa,
-# modelo digital de elevação, imagens e ortofoto, que não interessam aqui.
+# Which zips of each RIGEO item to use. Each item also has the map PDF, a digital
+# elevation model, images and an orthophoto, which are not needed here.
 ZIP_SUSC = re.compile(r"(^sig_|suscet|suscept)", re.I)
 ZIP_FORA = re.compile(r"(^mde_|^imagens_|ortofoto)", re.I)
 
 
 def escala(texto: str) -> str:
-    """'1 mapa, color. Escala 1:80.000. SIG.' -> '1:80.000'."""
+    """'1 mapa, color. Escala 1:80.000. SIG.' (dc.format) -> '1:80.000'."""
     m = re.search(r"1\s*:\s*([\d.\s]+\d)", texto or "")
     return f"1:{m.group(1).replace(' ', '')}" if m else ""
 
@@ -53,14 +53,14 @@ def linhas_portal(ufs: list[str] | None) -> list[dict]:
             linhas.append({"sigla_uf": m.group(2), "nm_mun_portal": c[0].get_text(strip=True),
                            "url_rigeo": links[0] if links else ""})
             n += 1
-        print(f"  {m.group(2)}: {n} municípios no portal (o portal diz {td[1].get_text(strip=True)})")
+        print(f"  {m.group(2)}: {n} municipalities on the portal (the portal says {td[1].get_text(strip=True)})")
     return linhas
 
 
 def item_rigeo(url_rigeo: str) -> dict:
-    m = re.search(r"/(?:handle|bitstream)/(\w+/\d+)", url_rigeo)  # há links direto para o PDF
+    m = re.search(r"/(?:handle|bitstream)/(\w+/\d+)", url_rigeo)  # some links go straight to the PDF
     if not m:
-        return {"status": "erro", "erro": f"handle não reconhecido: {url_rigeo}"}
+        return {"status": "erro", "erro": f"handle not recognized: {url_rigeo}"}
     try:
         item = get(f"{RIGEO}/server/api/pid/find", params={"id": m.group(1)}).json()
         meta = item.get("metadata", {})
@@ -79,8 +79,8 @@ def item_rigeo(url_rigeo: str) -> dict:
                 zips.append({"nome": bs["name"], "bytes": bs.get("sizeBytes"),
                              "md5": (bs.get("checkSum") or {}).get("value", ""),
                              "url": f"{RIGEO}/server/api/core/bitstreams/{bs['uuid']}/content"})
-    # Os zips com "sig_"/"suscet" no nome; sem eles, todos os que não são imagem nem MDE
-    # (em algumas cartas a suscetibilidade está no zip da base cartográfica, "bc_").
+    # The zips with "sig_"/"suscet" in the name; without them, all that are not images or DEM
+    # (in some maps the susceptibility is in the base map zip, "bc_").
     escolhidos = [z for z in zips if ZIP_SUSC.search(z["nome"]) and not ZIP_FORA.search(z["nome"])]
     escolhidos = escolhidos or [z for z in zips if not ZIP_FORA.search(z["nome"])]
     formato, citacao = val("dc.format"), val("dc.identifier.citation")
@@ -95,10 +95,10 @@ def item_rigeo(url_rigeo: str) -> dict:
 
 def coletar(cfg: Config, ufs: list[str] | None) -> None:
     garantir_malha(cfg.malha)
-    print("Portal do SGB")
+    print("SGB portal")
     linhas = linhas_portal(ufs)
     urls = sorted({l["url_rigeo"] for l in linhas if l["url_rigeo"]})
-    print(f"Itens do RIGEO: {len(urls)}")
+    print(f"RIGEO items: {len(urls)}")
     itens = {}
     with ThreadPoolExecutor(4) as ex:
         futuros = {ex.submit(item_rigeo, u): u for u in urls}
@@ -118,22 +118,22 @@ def coletar(cfg: Config, ufs: list[str] | None) -> None:
                       "municipio_por": por, "status": it["status"], "erro": it.get("erro", ""),
                       "zips": it.get("zips", "[]"), "zips_descartados": it.get("zips_descartados", "")})
     df = pd.DataFrame(saida)
-    if ufs and cfg.itens.exists():  # rodada parcial: mantém as outras UFs
+    if ufs and cfg.itens.exists():  # partial run: keep the other states
         antigo = pd.read_csv(cfg.itens, dtype=str, keep_default_na=False)
         df = pd.concat([antigo[~antigo["sigla_uf"].isin(ufs)], df])
     cfg.itens.parent.mkdir(parents=True, exist_ok=True)
     df.sort_values(["sigla_uf", "nm_mun_portal"]).to_csv(cfg.itens, index=False)
-    print(f"\n{len(df)} linhas do portal -> {cfg.itens}")
+    print(f"\n{len(df)} portal rows -> {cfg.itens}")
     print(df["status"].value_counts().to_string())
     sem_mun = df[(df["status"] == "ok") & (df["cd_mun"] == "")]
     if len(sem_mun):
-        print(f"[AVISO] {len(sem_mun)} cartas sem município IBGE:")
+        print(f"[WARNING] {len(sem_mun)} maps with no IBGE municipality:")
         print(sem_mun[["sigla_uf", "nm_mun_portal", "titulo"]].to_string(index=False))
 
 
 def ler_itens(cfg: Config) -> pd.DataFrame:
     if not cfg.itens.exists():
-        raise SystemExit(f"[ERRO] {cfg.itens} não existe: rode `coletar` antes.")
+        raise SystemExit(f"[ERROR] {cfg.itens} does not exist: run `coletar` first.")
     return pd.read_csv(cfg.itens, dtype=str, keep_default_na=False)
 
 
@@ -142,6 +142,6 @@ def filtrar_uf(df: pd.DataFrame, ufs: list[str] | None) -> pd.DataFrame:
 
 
 def zips_das_cartas(itens: pd.DataFrame) -> list[tuple[str, dict]]:
-    """(handle, zip) de cada carta com zip."""
+    """(handle, zip) of each map with a zip."""
     itens = itens[itens["status"] == "ok"].drop_duplicates("handle")
     return [(h, z) for h, zs in zip(itens["handle"], itens["zips"]) for z in json.loads(zs)]

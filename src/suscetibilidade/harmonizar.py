@@ -1,14 +1,17 @@
-"""Lê as camadas de suscetibilidade de cada zip e grava a base harmonizada.
+"""Reads the susceptibility layers of each zip and writes the harmonized dataset.
 
-Para cada carta: acha as camadas de suscetibilidade (shapefile, GeoPackage, geodatabase .gdb e
-.rar dentro do zip), classifica cada uma pelo nome, normaliza a classe, reprojeta para
-EPSG:4674 e corrige a geometria, sem simplificar. Depois, por UF, fica uma carta por município
-e tema (a mais recente) e saem os arquivos publicados:
+For each map: finds the susceptibility layers (shapefile, GeoPackage, .gdb geodatabase and .rar
+inside the zip), classifies each one by its name, normalizes the class, reprojects to EPSG:4674
+and repairs the geometry, without simplifying it. Then, by state, one map is kept per
+municipality and theme (the most recent) and the published files are written:
 
-    <saida_dir>/suscetibilidade_inundacao_<UF>.parquet   inundação e enxurrada
-    <saida_dir>/suscetibilidade_massa_<UF>.parquet       movimento de massa, corrida de massa e bacias
-    <saida_dir>/camadas.csv                              cada camada candidata e o que aconteceu com ela
-    docs/selecao.csv                                     carta usada por município e tema
+    <saida_dir>/suscetibilidade_inundacao_<UF>.parquet   flood (inundação) and flash flood (enxurrada)
+    <saida_dir>/suscetibilidade_massa_<UF>.parquet       mass movement, debris flow and basins
+    <saida_dir>/camadas.csv                              each candidate layer and what happened to it
+    docs/selecao.csv                                     map used per municipality and theme
+
+Values written to the data (processes, classes, the `situacao` of each layer) are in Portuguese
+and are documented in English in dicionario.py.
 """
 import json
 import re
@@ -33,26 +36,26 @@ from .util import conserta_encoding, gravar, md5, norm, pasta_handle
 
 TEMAS = ("inundacao", "massa")
 
-# ── Camadas ───────────────────────────────────────────────────────────────────
-# Tipo de cada camada pelo nome normalizado (ver `tipo_camada`). Os nomes reais
-# variam muito entre cartas: Inundacao_A, SuscetibilidadeInundacao, Inundaçao_A,
+# ── Layers ────────────────────────────────────────────────────────────────────
+# Type of each layer from its normalized name (see `tipo_camada`). The actual names
+# vary a lot between maps: Inundacao_A, SuscetibilidadeInundacao, Inundaçao_A,
 # Movimneto_de_massa_A, Corrida_massa_A, SuscetibilidadeCorridas, Enxurrada_A...
-# Ficam de fora: camadas de linha e de edição, o rascunho de campo, a variante _UHT
-# (repete a camada de movimento de massa com outra generalização), corpos d'água,
-# hidrografia e as áreas de risco cadastradas, que não são suscetibilidade.
+# Left out: line and editing layers, the field draft, the _UHT variant (it repeats the
+# mass movement layer with another generalization), water bodies, hydrography and the
+# registered risk areas, which are not susceptibility.
 EXCLUIR_CAMINHO = re.compile(r"para_ir_ao_campo|macosx|areasderisco|areas_de_risco|hidrografia")
 EXCLUIR_NOME = re.compile(
     r"(^|_)(l|p|linha)$|alinha$|linha|edicao|uht|agua|hid_|layout|relevo|ponto|cicatriz"
 )
 TIPO_CAMADA = {
-    # tipo: (tema, processo)
+    # type: (theme, process)
     "inundacao": ("inundacao", "inundacao"),
     "enxurrada": ("inundacao", "enxurrada"),
     "movimento_massa": ("massa", "movimento_massa"),
     "corrida_massa": ("massa", "corrida_massa"),
     "bacias": ("massa", "bacias_corrida_enxurrada"),
 }
-BACIAS = {"enxurrada", "corrida_massa", "bacias"}  # unidade é a bacia de drenagem
+BACIAS = {"enxurrada", "corrida_massa", "bacias"}  # the unit is the drainage basin
 
 PALAVRAS_SUSC = re.compile(r"suscet|inund|enxurr|corrida|movimento|desliz|bacia")
 
@@ -72,7 +75,7 @@ def nome_parquet(tema: str, uf: str) -> str:
 
 
 def tipo_camada(caminho: str, camada: str) -> str | None:
-    """Tipo da camada (chave de TIPO_CAMADA) ou None se não for de suscetibilidade."""
+    """Layer type (a key of TIPO_CAMADA), or None if it is not a susceptibility layer."""
     caminho_n = norm(caminho).replace(" ", "_")
     nome = norm(camada).replace(" ", "_")
     if EXCLUIR_CAMINHO.search(caminho_n) or Path(caminho).name.startswith("._"):
@@ -104,7 +107,7 @@ def tipo_camada(caminho: str, camada: str) -> str | None:
 def normaliza_classe(valor) -> str | None:
     if valor is None or pd.isna(valor):
         return None
-    if str(valor).lstrip().startswith("<"):  # "<!DOCTYPE": há HTML dentro de alguns shapefiles do SGB
+    if str(valor).lstrip().startswith("<"):  # "<!DOCTYPE": some SGB shapefiles have HTML inside
         return None
     n = norm(conserta_encoding(str(valor)))
     if not n or n in ("none", "nan", "null"):
@@ -138,20 +141,20 @@ def esquema(classes: set) -> str:
 
 
 def utm_sirgas(lon: float) -> str:
-    """Fuso UTM SIRGAS 2000 hemisfério sul pela longitude (fuso 22S -> EPSG:31982)."""
+    """SIRGAS 2000 UTM zone, southern hemisphere, from the longitude (zone 22S -> EPSG:31982)."""
     return f"EPSG:{31960 + int((lon + 180) // 6) + 1}"
 
 
 def confere_posicao(gdf: gpd.GeoDataFrame, caixa: tuple) -> bool:
-    """A camada (já em EPSG:4674) cai na caixa do município, com folga de ~20 km."""
+    """The layer (already in EPSG:4674) falls within the municipality's bounding box, with ~20 km of slack."""
     x0, y0, x1, y1 = gdf.total_bounds
     return not (x1 < caixa[0] - 0.2 or x0 > caixa[2] + 0.2 or y1 < caixa[1] - 0.2 or y0 > caixa[3] + 0.2)
 
 
 def ler_bruto(caminho_gdal: str, camada: str | None) -> gpd.GeoDataFrame:
-    """pyogrio com os dois defeitos de shapefile do SGB tratados: atributos em cp1252 sem .cpg
-    ("Inundaçao" dá UnicodeDecodeError em UTF-8) e anel aberto, que o GEOS recusa e derruba a
-    camada inteira. Neste segundo caso as feições com anel aberto são descartadas."""
+    """pyogrio, handling two defects of SGB shapefiles: attributes in cp1252 with no .cpg
+    ("Inundaçao" raises UnicodeDecodeError in UTF-8) and unclosed rings, which GEOS rejects,
+    failing the whole layer. In the second case the features with unclosed rings are dropped."""
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")
         for encoding in (None, "cp1252"):
@@ -164,11 +167,12 @@ def ler_bruto(caminho_gdal: str, camada: str | None) -> gpd.GeoDataFrame:
                                             geometry=shapely.from_wkb(geom, on_invalid="ignore"))
             except UnicodeDecodeError:
                 continue
-        raise UnicodeDecodeError("utf-8", b"", 0, 1, f"nem utf-8 nem cp1252: {caminho_gdal}")
+        raise UnicodeDecodeError("utf-8", b"", 0, 1, f"neither utf-8 nor cp1252: {caminho_gdal}")
 
 
 def ler_camada(caminho_gdal: str, camada: str, caixa: tuple) -> tuple[gpd.GeoDataFrame | None, str, str]:
-    """Lê, corrige CRS e geometria. Devolve (gdf em EPSG:4674 ou None, crs original, motivo)."""
+    """Reads the layer and fixes CRS and geometry. Returns (gdf in EPSG:4674 or None, original crs, reason).
+    The reasons are values of `situacao` in camadas.csv and stay in Portuguese."""
     gdf = ler_bruto(caminho_gdal, camada)
     crs_orig = gdf.crs.to_string() if gdf.crs else ""
     if gdf.empty:
@@ -177,7 +181,7 @@ def ler_camada(caminho_gdal: str, camada: str, caixa: tuple) -> tuple[gpd.GeoDat
     tipos = set(gdf.geom_type.unique())
     if not tipos & {"Polygon", "MultiPolygon"}:
         return None, crs_orig, f"geometria {'/'.join(sorted(map(str, tipos)))}"
-    if gdf.crs is None:  # sem .prj: geográfico se as coordenadas couberem, senão UTM pelo município
+    if gdf.crs is None:  # no .prj: geographic if the coordinates fit, otherwise UTM from the municipality
         x0, y0, x1, y1 = gdf.total_bounds
         geografico = -80 < x0 and x1 < -25 and -40 < y0 and y1 < 10
         gdf = gdf.set_crs(CRS if geografico else utm_sirgas((caixa[0] + caixa[2]) / 2))
@@ -186,7 +190,7 @@ def ler_camada(caminho_gdal: str, camada: str, caixa: tuple) -> tuple[gpd.GeoDat
     if not confere_posicao(gdf, caixa):
         return None, crs_orig, "fora do município (crs errado?)"
     geom = shapely.make_valid(shapely.force_2d(gdf.geometry.values))
-    # make_valid pode devolver GeometryCollection com linhas e pontos: fica só a parte poligonal
+    # make_valid may return a GeometryCollection with lines and points: keep only the polygonal part
     geom = [g if g.geom_type in ("Polygon", "MultiPolygon")
             else shapely.MultiPolygon([p for p in getattr(g, "geoms", [])
                                        if p.geom_type == "Polygon"]
@@ -202,8 +206,8 @@ def ler_camada(caminho_gdal: str, camada: str, caixa: tuple) -> tuple[gpd.GeoDat
 
 
 def camadas_do_zip(caminho_zip: Path, extrair_em: Path) -> list[tuple[str, str, str]]:
-    """(caminho dentro do zip, camada, caminho GDAL) de cada shapefile, GeoPackage e geodatabase
-    (.gdb), inclusive em zip aninhado. Um .rar dentro do zip é extraído em `extrair_em`."""
+    """(path inside the zip, layer, GDAL path) of each shapefile, GeoPackage and geodatabase
+    (.gdb), including in nested zips. A .rar inside the zip is extracted to `extrair_em`."""
     saida = []
 
     def camadas_gpkg_gdb(nome: str, gdal: str):
@@ -218,12 +222,12 @@ def camadas_do_zip(caminho_zip: Path, extrair_em: Path) -> list[tuple[str, str, 
         for nome in nomes:
             baixo = nome.lower()
             gdal = f"{prefixo_gdal}/{nome}"
-            if ".gdb/" in baixo + "/":  # a geodatabase é a pasta; os arquivos dentro dela não contam
+            if ".gdb/" in baixo + "/":  # the geodatabase is the folder; the files inside it do not count
                 raiz = nome[:baixo.index(".gdb") + 4]
                 if raiz not in gdbs:
                     gdbs.add(raiz)
                     camadas_gpkg_gdb(raiz, f"{prefixo_gdal}/{raiz}")
-            elif baixo.endswith(".zip"):  # só um nível de aninhamento
+            elif baixo.endswith(".zip"):  # only one level of nesting
                 try:
                     with zipfile.ZipFile(caminho_zip) as z, z.open(nome) as interno:
                         varre(f"/vsizip/{{{gdal}}}", zipfile.ZipFile(interno).namelist())
@@ -234,7 +238,7 @@ def camadas_do_zip(caminho_zip: Path, extrair_em: Path) -> list[tuple[str, str, 
                 (destino / "conteudo").mkdir(parents=True, exist_ok=True)
                 with zipfile.ZipFile(caminho_zip) as z:
                     z.extract(nome, destino)
-                # bsdtar (vem com o macOS e com a libarchive) abre o .rar; o 7zz dá "Unsupported Method"
+                # bsdtar (ships with macOS and with libarchive) opens the .rar; 7zz fails with "Unsupported Method"
                 membros = subprocess.run(["bsdtar", "-tf", str(destino / nome)], capture_output=True,
                                          text=True, check=True).stdout.splitlines()
                 vetor = [m for m in membros if m.lower().endswith((".shp", ".shx", ".dbf", ".prj", ".cpg"))
@@ -261,13 +265,13 @@ def camadas_do_zip(caminho_zip: Path, extrair_em: Path) -> list[tuple[str, str, 
 
 
 def sem_caminho(erro) -> str:
-    """Mensagem de erro sem o caminho local do zip ('/vsizip/{/tmp/.../x.zip}/camada' -> 'camada')."""
+    """Error message without the local path of the zip ('/vsizip/{/tmp/.../x.zip}/camada' -> 'camada')."""
     return re.sub(r"/vsizip/\{[^}]*\}/", "", str(erro))
 
 
 def zip_para_leitura(origem: Path, z: dict, temporaria: Path) -> Path:
-    """Cópia local do zip, conferida pelo MD5 (a pasta dos zips pode estar num disco de rede).
-    Se o MD5 não bater, o zip é baixado de novo do RIGEO."""
+    """Local copy of the zip, checked against its MD5 (the zip folder may be on a network drive).
+    If the MD5 does not match, the zip is downloaded again from RIGEO."""
     temporaria.mkdir(parents=True, exist_ok=True)
     copia = temporaria / z["nome"]
     shutil.copyfile(origem, copia)
@@ -279,8 +283,8 @@ def zip_para_leitura(origem: Path, z: dict, temporaria: Path) -> Path:
 
 
 def harmonizar_carta(tarefa: dict) -> list[dict]:
-    """Lê todas as camadas de suscetibilidade de uma carta e grava _por_carta/<handle>.parquet.
-    Devolve as linhas do registro de camadas."""
+    """Reads all susceptibility layers of one map and writes _por_carta/<handle>.parquet.
+    Returns the rows of the layer log (camadas.csv)."""
     handle, cds, caixas = tarefa["handle"], tarefa["cd_mun"], tarefa["caixas"]
     por_carta, temporaria = Path(tarefa["por_carta"]), Path(tarefa["tmp"]) / pasta_handle(handle)
     caixa = tuple(pd.DataFrame(caixas).agg({0: "min", 1: "min", 2: "max", 3: "max"}))
@@ -296,7 +300,7 @@ def harmonizar_carta(tarefa: dict) -> list[dict]:
         for caminho, camada, gdal in camadas:
             tipo = tipo_camada(caminho, camada)
             if tipo is None:
-                if PALAVRAS_SUSC.search(norm(camada)):  # registra o que ficou de fora pelo nome
+                if PALAVRAS_SUSC.search(norm(camada)):  # log what was left out by its name
                     log.append({"handle": handle, "arquivo_zip": caminho_zip.name, "camada": caminho,
                                 "situacao": "excluida pelo nome"})
                 continue
@@ -310,9 +314,9 @@ def harmonizar_carta(tarefa: dict) -> list[dict]:
             if gdf is None:
                 log.append({**linha, "situacao": f"descartada: {motivo}"})
                 continue
-            # A mesma camada costuma vir duas vezes (shapefile e GeoPackage, ou zips sig_ e bc_)
+            # The same layer often comes twice (shapefile and GeoPackage, or sig_ and bc_ zips)
             with warnings.catch_warnings():
-                warnings.simplefilter("ignore")  # área em graus: só serve para comparar camadas
+                warnings.simplefilter("ignore")  # area in degrees: only good for comparing layers
                 area = float(gdf.geometry.area.sum())
             igual = next((c for t, n, a, c in assinaturas
                           if t == tipo and n == len(gdf) and abs(a - area) <= 1e-4 * area), None)
@@ -325,7 +329,7 @@ def harmonizar_carta(tarefa: dict) -> list[dict]:
                 if col else pd.Series(pd.NA, index=gdf.index, dtype="string")
             classe = orig.map(normaliza_classe)
             if tipo in BACIAS and classe.isna().all():
-                classe = pd.Series("suscetivel", index=gdf.index)  # camada só com as bacias suscetíveis
+                classe = pd.Series("suscetivel", index=gdf.index)  # layer with only the susceptible basins
             esq = esquema(set(classe.dropna()))
             col_proc = next((c for c in gdf.columns if c.lower() == "processo"), None)
             tema, processo = TIPO_CAMADA[tipo]
@@ -349,7 +353,7 @@ def harmonizar_carta(tarefa: dict) -> list[dict]:
     gdf = pd.concat(partes, ignore_index=True)
     if len(cds) == 1:
         gdf["cd_mun"] = cds[0]
-    else:  # carta de mais de um município ("Corumbá e Ladário"): pelo ponto interior de cada polígono
+    else:  # map of more than one municipality ("Corumbá e Ladário"): by the interior point of each polygon
         muns = ler_malha(Path(tarefa["malha"]))
         muns = muns[muns["cd_mun"].isin(cds)][["cd_mun", "geometry"]]
         pts = gpd.GeoDataFrame(geometry=gdf.geometry.representative_point(), crs=CRS)
@@ -360,7 +364,7 @@ def harmonizar_carta(tarefa: dict) -> list[dict]:
 
 
 def juntar_csv(novo: pd.DataFrame, caminho: Path, handles) -> None:
-    """Grava `novo` substituindo só as linhas das cartas desta rodada (rodadas por UF)."""
+    """Writes `novo`, replacing only the rows of the maps in this run (runs by state)."""
     if caminho.exists():
         antigo = pd.read_csv(caminho, dtype=str, keep_default_na=False)
         novo = pd.concat([antigo[~antigo["handle"].isin(set(handles))], novo.fillna("").astype(str)])
@@ -379,7 +383,7 @@ def harmonizar(cfg: Config, ufs: list[str] | None, refazer: bool, processos: int
     for c in cartas.itertuples():
         zips = json.loads(c.zips)
         if not all(presente(cfg, c.handle, z) for z in zips):
-            print(f"  [AVISO] {c.handle} ({c.nm_mun}): zip ainda não baixado, rode `baixar`")
+            print(f"  [WARNING] {c.handle} ({c.nm_mun}): zip not downloaded yet, run `baixar`")
             continue
         if (cfg.por_carta / f"{pasta_handle(c.handle)}.json").exists() and not refazer:
             continue
@@ -388,7 +392,7 @@ def harmonizar(cfg: Config, ufs: list[str] | None, refazer: bool, processos: int
                         "origens": [str(caminho_zip(cfg, c.handle, z)) for z in zips],
                         "caixas": caixas.loc[cds].values.tolist(), "malha": str(cfg.malha),
                         "por_carta": str(cfg.por_carta), "tmp": str(cfg.tmp)})
-    print(f"{len(cartas)} cartas, {len(tarefas)} a processar")
+    print(f"{len(cartas)} maps, {len(tarefas)} to process")
     with ProcessPoolExecutor(processos) as ex:
         futuros = {ex.submit(harmonizar_carta, t): t for t in tarefas}
         for n, f in enumerate(as_completed(futuros), 1):
@@ -402,7 +406,7 @@ def harmonizar(cfg: Config, ufs: list[str] | None, refazer: bool, processos: int
             if n % 25 == 0 or n == len(tarefas):
                 print(f"  {n}/{len(tarefas)}", flush=True)
 
-    # Registro de camadas de todas as cartas (inclusive as de rodadas anteriores)
+    # Layer log of all maps (including those from previous runs)
     log = []
     for h in cartas["handle"]:
         arq = cfg.por_carta / f"{pasta_handle(h)}.json"
@@ -411,7 +415,7 @@ def harmonizar(cfg: Config, ufs: list[str] | None, refazer: bool, processos: int
     camadas = pd.DataFrame(log)
     juntar_csv(camadas, cfg.saida / "camadas.csv", cartas["handle"])
 
-    # Uma carta por município e tema: a mais recente que tem aquele tema
+    # One map per municipality and theme: the most recent one with that theme
     data = dict(zip(cartas["handle"], cartas["data"]))
     selecao = []
     for uf, grupo in cartas.groupby("sigla_uf"):
@@ -441,9 +445,9 @@ def harmonizar(cfg: Config, ufs: list[str] | None, refazer: bool, processos: int
             p = gpd.GeoDataFrame(p.sort_values(["cd_mun", "processo"])[COLUNAS_SAIDA], crs=CRS)
             gravar(cfg.saida / nome_parquet(tema, uf),
                    lambda d: p.to_parquet(d, compression="zstd", write_covering_bbox=True, index=False))
-        print(f"  {uf}: " + ", ".join(f"{t} {int((gdf['tema'] == t).sum()):,} polígonos" for t in TEMAS))
+        print(f"  {uf}: " + ", ".join(f"{t} {int((gdf['tema'] == t).sum()):,} polygons" for t in TEMAS))
     if selecao:
         juntar_csv(pd.concat(selecao).merge(muns.df[["nm_mun", "sigla_uf"]], left_on="cd_mun", right_index=True),
                    cfg.selecao, cartas["handle"])
     situacoes = camadas["situacao"].fillna("").str.split(":").str[0].value_counts() if len(camadas) else {}
-    print("Camadas:", dict(situacoes))
+    print("Layers:", dict(situacoes))

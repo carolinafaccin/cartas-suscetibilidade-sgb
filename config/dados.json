@@ -1,9 +1,9 @@
 {
-  "observacao": "Projeto pronto. O config.local.json continua apontando para o app do Drive e NÃO deve ser rodado assim: zips_dir (sgb/cartas_suscetibilidade/t0) tem 346 GB e encheria o disco. Para atualizar ou acrescentar municípios: traga só a documentação e os zips dos municípios em questão (conjunto 'atualizacao' + `dados caminho sources/sgb/cartas_suscetibilidade/t0/<handle>` para cada um), troque zips_dir e saida_dir para ~/data, rode e devolva. Ler o README do dados-tools antes.",
+  "observacao": "Finished project. config.local.json still points to the cloud-synced folder and must NOT be run that way: zips_dir has 346 GB and would fill the disk. To update or add municipalities: bring only the documentation and the zips of those municipalities (set 'atualizacao' plus `caminho sources/sgb/cartas_suscetibilidade/t0/<handle>` for each one), point zips_dir and saida_dir to the local copy, run, and return the outputs. Read the data tool's README first.",
   "conjuntos": {
     "atualizacao": {
       "padrao": true,
-      "descricao": "documentação e saída publicada; os zips vêm um a um com `caminho`",
+      "descricao": "documentation and published output; the zips come one by one with `caminho`",
       "ler": [
         "sources/sgb/README.md",
         "sources/sgb/cartas_suscetibilidade/README.md",

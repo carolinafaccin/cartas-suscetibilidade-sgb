@@ -1,5 +1,5 @@
-"""Arquivos de apoio publicados junto com os GeoParquet: cartas, municípios, resumo por UF,
-dicionário de dados e a malha municipal usada."""
+"""Supporting files published with the GeoParquet files: maps, municipalities, summary by state,
+data dictionary and the municipal boundaries used."""
 import json
 
 import pandas as pd
@@ -14,7 +14,9 @@ from .util import gravar
 
 MALHA_PARQUET = "malha_municipal_ibge_2024.parquet"
 
-# Cartas sem polígonos cuja causa foi conferida à mão na coleta de 2026-10-13
+# Maps without polygons whose cause was checked by hand in the 2026-10-13 collection.
+# The reasons are values of the `motivo` column of cartas.csv and stay in Portuguese, like all
+# values in the published data; MOTIVO_EN has their English text for the coverage table.
 MOTIVOS_CONHECIDOS = {
     "doc/15696": "o RIGEO responde erro 500 ao baixar o zip do SIG (sig_canelinha_sc.zip)",
     "doc/15119": "o RIGEO responde erro 500 ao baixar o zip do SIG (bc_corupa_sc.zip)",
@@ -33,6 +35,20 @@ MOTIVO_STATUS = {
     "sem_zip": "o item do RIGEO não tem zip com o SIG",
     "sem_link": "o portal do SGB lista o município, mas sem link para o RIGEO",
 }
+SUBSTITUIDA = "substituída por carta mais recente do mesmo município"
+SEM_ZIP_RIGEO = "zip não disponível para download no RIGEO"
+MOTIVO_EN = {
+    "o RIGEO responde erro 500 ao baixar o zip do SIG": "RIGEO returns error 500 when downloading the GIS zip",
+    "o item do RIGEO traz o zip de outro município": "The RIGEO item holds the zip of another municipality",
+    "o item só tem base cartográfica e MDE, sem vetor de suscetibilidade":
+        "The item only has the base map and DEM, no susceptibility vectors",
+    "a suscetibilidade está em Personal Geodatabase (.mdb), formato não lido":
+        "Susceptibility is in a Personal Geodatabase (.mdb), a format not read",
+    MOTIVO_STATUS["sem_zip"]: "The RIGEO item has no zip with the GIS",
+    MOTIVO_STATUS["sem_link"]: "The SGB portal lists the municipality, but with no link to RIGEO",
+    SUBSTITUIDA: "Replaced by a more recent map of the same municipality",
+    SEM_ZIP_RIGEO: "Zip not available for download from RIGEO",
+}
 
 
 def parquets(cfg: Config) -> list:
@@ -40,7 +56,7 @@ def parquets(cfg: Config) -> list:
 
 
 def atributos(cfg: Config) -> pd.DataFrame:
-    """Colunas sem geometria de todos os GeoParquet."""
+    """Non-geometry columns of all GeoParquet files."""
     cols = ["cd_mun", "nm_mun", "sigla_uf", "handle", "data_carta", "tema", "processo", "esquema", "classe"]
     return pd.concat([pq.read_table(p, columns=cols).to_pandas() for p in parquets(cfg)], ignore_index=True)
 
@@ -51,7 +67,7 @@ def tabela_cartas(cfg: Config, attrs: pd.DataFrame) -> pd.DataFrame:
     selecao = pd.read_csv(cfg.selecao, dtype=str, keep_default_na=False)
     substituidas = set(selecao.loc[selecao["situacao"] != "usada", "handle"]) - set(attrs["handle"])
 
-    # Uma linha por item do RIGEO; os municípios do portal sem link ficam uma linha cada
+    # One row per RIGEO item; portal municipalities with no link get one row each
     com = itens[itens["handle"] != ""].groupby("handle", as_index=False).agg(
         {**{c: "first" for c in itens.columns if c not in ("handle", "nm_mun_portal")},
          "nm_mun_portal": lambda s: "|".join(dict.fromkeys(s))})
@@ -69,13 +85,13 @@ def tabela_cartas(cfg: Config, attrs: pd.DataFrame) -> pd.DataFrame:
         if c["incluida"] == "sim":
             return ""
         if c["handle"] in substituidas:
-            return "substituída por carta mais recente do mesmo município"
+            return SUBSTITUIDA
         if c["handle"] in MOTIVOS_CONHECIDOS:
             return MOTIVOS_CONHECIDOS[c["handle"]]
         if c["status"] in MOTIVO_STATUS:
             return MOTIVO_STATUS[c["status"]]
         sit = camadas.loc[(camadas["handle"] == c["handle"]) & ~camadas["situacao"].str.startswith("zip"), "situacao"]
-        return "; ".join(dict.fromkeys(sit)) or "zip não disponível para download no RIGEO"
+        return "; ".join(dict.fromkeys(sit)) or SEM_ZIP_RIGEO
 
     cartas["motivo"] = cartas.apply(motivo, axis=1)
     cartas["zips"] = cartas["zips"].map(lambda z: "|".join(x["nome"] for x in json.loads(z or "[]")))
@@ -103,8 +119,8 @@ def tabela_resumo(attrs: pd.DataFrame) -> pd.DataFrame:
 
 
 def malha(cfg: Config) -> None:
-    """A malha municipal do IBGE 2024 usada para o código dos municípios, em GeoParquet, com as
-    colunas do IBGE em minúsculas."""
+    """The IBGE 2024 municipal boundaries used for the municipality codes, in GeoParquet, with
+    IBGE's columns in lowercase."""
     m = ler_malha(cfg.malha, todas_colunas=True)
     gravar(cfg.saida / MALHA_PARQUET,
            lambda p: m.to_parquet(p, compression="zstd", write_covering_bbox=True, index=False))
@@ -117,5 +133,5 @@ def tabelas(cfg: Config) -> None:
                      ("dicionario.csv", pd.DataFrame(dicionario.linhas()))]:
         gravar(cfg.saida / nome, lambda p, df=df: df.to_csv(p, index=False))
     malha(cfg)
-    print(f"  {attrs['cd_mun'].nunique()} municípios, {attrs['handle'].nunique()} cartas, {len(attrs):,} polígonos"
+    print(f"  {attrs['cd_mun'].nunique()} municipalities, {attrs['handle'].nunique()} maps, {len(attrs):,} polygons"
           f" -> {cfg.saida}")

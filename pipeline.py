@@ -1,14 +1,15 @@
-"""Base nacional harmonizada das cartas de suscetibilidade do SGB, do catálogo ao pacote do Zenodo.
+"""Harmonized national dataset of the SGB susceptibility maps, from the catalog to the Zenodo package.
 
-    python pipeline.py coletar [--uf AC,ES]        portal do SGB + RIGEO -> catálogo das cartas
-    python pipeline.py baixar [--uf AC,ES]         zips das cartas, conferidos pelo MD5
-    python pipeline.py harmonizar [--uf AC,ES]     GeoParquet por tema e UF + camadas.csv
-    python pipeline.py tabelas                     cartas, municípios, resumo, dicionário, malha
-    python pipeline.py validar                     confere a saída antes do upload
-    python pipeline.py figuras                     figuras do README e previa.jpg
-    python pipeline.py diagnostico                 tabela de cobertura em Markdown
+    python pipeline.py coletar [--uf AC,ES]        collect: SGB portal + RIGEO -> map catalog
+    python pipeline.py baixar [--uf AC,ES]         download: map zips, checked against their MD5
+    python pipeline.py harmonizar [--uf AC,ES]     harmonize: GeoParquet per theme and state + camadas.csv
+    python pipeline.py tabelas                     tables: maps, municipalities, summary, dictionary, boundaries
+    python pipeline.py validar                     validate: check the output before uploading
+    python pipeline.py figuras                     figures: README figures and previa.jpg
+    python pipeline.py diagnostico                 diagnostics: coverage table in Markdown
 
-Pastas em config/config.local.json (ver src/suscetibilidade/config.py).
+Step names are in Portuguese, like the module names. Folders are set in config/config.local.json
+(see src/suscetibilidade/config.py).
 """
 import argparse
 import os
@@ -25,10 +26,11 @@ ETAPAS = ["coletar", "baixar", "harmonizar", "tabelas", "validar", "figuras", "d
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("etapa", choices=ETAPAS)
-    ap.add_argument("--uf", help="só estas UFs, separadas por vírgula (coletar, baixar, harmonizar)")
-    ap.add_argument("--refazer", action="store_true", help="harmonizar: refaz cartas já processadas")
-    ap.add_argument("--processos", type=int, default=max(1, (os.cpu_count() or 2) - 2))
+    ap.add_argument("etapa", choices=ETAPAS, help="pipeline step")
+    ap.add_argument("--uf", help="only these states (UF codes), comma-separated (coletar, baixar, harmonizar)")
+    ap.add_argument("--refazer", action="store_true", help="harmonizar: reprocess maps already harmonized")
+    ap.add_argument("--processos", type=int, default=max(1, (os.cpu_count() or 2) - 2),
+                    help="harmonizar: number of worker processes (default: CPUs minus 2)")
     a = ap.parse_args()
     cfg = Config()
     ufs = [u.strip().upper() for u in a.uf.split(",")] if a.uf else None

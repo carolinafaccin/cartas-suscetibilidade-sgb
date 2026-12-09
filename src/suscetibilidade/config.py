@@ -1,16 +1,16 @@
-"""Pastas a partir de config/config.local.json.
+"""Folders, read from config/config.local.json.
 
-- dados_dir: intermediários da harmonização e a fonte das figuras (pasta local, fora do git).
-- zips_dir: os zips das cartas, em <zips_dir>/<handle>/<nome original>. Padrão: <dados_dir>/zips.
-- saida_dir: os arquivos publicados no Zenodo (GeoParquet e tabelas).
-- malha_municipal: malha municipal do IBGE 2024 (GeoPackage ou o zip do shapefile do IBGE).
-  Padrão: <dados_dir>/ibge/BR_Municipios_2024.zip, baixado pelo `coletar`.
+- dados_dir: intermediate files of the harmonization and the font files of the figures (local folder, outside git).
+- zips_dir: the map zips, in <zips_dir>/<handle>/<original name>. Default: <dados_dir>/zips.
+- saida_dir: the files published on Zenodo (GeoParquet and tables).
+- malha_municipal: IBGE 2024 municipal boundaries (GeoPackage or IBGE's shapefile zip).
+  Default: <dados_dir>/ibge/BR_Municipios_2024.zip, downloaded by `coletar`.
 """
 import json
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
-DOCS = RAIZ / "docs"  # catálogo, seleção e manifesto, versionados no git
+DOCS = RAIZ / "docs"  # catalog, selection and manifest, versioned in git
 DOCS_IMG = DOCS / "img"
 
 
@@ -18,14 +18,14 @@ class Config:
     def __init__(self):
         arq = RAIZ / "config" / "config.local.json"
         if not arq.exists():
-            raise SystemExit("config/config.local.json não existe: copie o .example e preencha as pastas.")
+            raise SystemExit("config/config.local.json does not exist: copy the .example file and fill in the folders.")
         c = json.loads(arq.read_text(encoding="utf-8"))
         self.dados = Path(c["dados_dir"])
         self.zips = Path(c.get("zips_dir") or self.dados / "zips")
         self.saida = Path(c["saida_dir"])
         self.malha = Path(c.get("malha_municipal") or self.dados / "ibge" / "BR_Municipios_2024.zip")
-        self.itens = DOCS / "itens_rigeo.csv"                # catálogo das cartas (`coletar`)
-        self.manifesto = DOCS / "manifesto_download.csv"     # url, caminho, bytes, baixado_em (`baixar`)
-        self.selecao = DOCS / "selecao.csv"                  # carta usada por município e tema (`harmonizar`)
-        self.por_carta = self.dados / "_por_carta"        # uma carta harmonizada por arquivo
+        self.itens = DOCS / "itens_rigeo.csv"                # map catalog (`coletar`)
+        self.manifesto = DOCS / "manifesto_download.csv"     # url, path, bytes, download date (`baixar`)
+        self.selecao = DOCS / "selecao.csv"                  # map used per municipality and theme (`harmonizar`)
+        self.por_carta = self.dados / "_por_carta"        # one harmonized map per file
         self.tmp = self.dados / "_tmp"

@@ -1,4 +1,4 @@
-"""Malha municipal do IBGE 2024 e o casamento do nome do município da carta com o código IBGE."""
+"""IBGE 2024 municipal boundaries, and matching the municipality name of each map to its IBGE code."""
 import difflib
 import re
 import warnings
@@ -15,18 +15,18 @@ CRS = "EPSG:4674"
 
 def garantir_malha(caminho: Path) -> None:
     if not caminho.exists():
-        print(f"Malha municipal do IBGE 2024 -> {caminho}")
+        print(f"IBGE 2024 municipal boundaries -> {caminho}")
         baixar_arquivo(URL_MALHA, caminho)
 
 
 def ler_malha(caminho: Path, com_geometria: bool = True, todas_colunas: bool = False) -> gpd.GeoDataFrame:
-    """cd_mun, nm_mun, sigla_uf (ou todas as colunas do IBGE) e geometria em EPSG:4674,
-    do GeoPackage ou do zip do IBGE."""
+    """cd_mun, nm_mun, sigla_uf (or all IBGE columns) and geometry in EPSG:4674,
+    from the GeoPackage or from IBGE's zip."""
     fonte = f"/vsizip/{caminho}" if caminho.suffix == ".zip" else str(caminho)
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")
         m = gpd.read_file(fonte, ignore_geometry=not com_geometria)
-    m = m.rename(columns={c: c.lower() for c in m.columns})  # o shapefile do IBGE usa CD_MUN, NM_MUN...
+    m = m.rename(columns={c: c.lower() for c in m.columns})  # IBGE's shapefile uses CD_MUN, NM_MUN...
     m["cd_mun"] = m["cd_mun"].astype(str)
     if not todas_colunas:
         m = m[["cd_mun", "nm_mun", "sigla_uf"] + (["geometry"] if com_geometria else [])]
@@ -34,7 +34,7 @@ def ler_malha(caminho: Path, com_geometria: bool = True, todas_colunas: bool = F
 
 
 class Municipios:
-    """Casa nome + UF do portal ou do título da carta com a malha do IBGE 2024."""
+    """Matches name + state (UF) from the portal or the map title to the IBGE 2024 boundaries."""
 
     def __init__(self, malha: Path, com_geometria: bool = False):
         m = ler_malha(malha, com_geometria)
@@ -57,7 +57,7 @@ class Municipios:
         return nomes[parecido[0]] if parecido else None
 
     def casar_lista(self, uf: str, texto: str) -> list[str]:
-        """Um nome, ou vários separados por vírgula ou ' e ' ("Corumbá e Ladário")."""
+        """One name, or several separated by commas or ' e ' ("and"; "Corumbá e Ladário")."""
         cd = self.casar(uf, texto)
         if cd:
             return [cd]
@@ -70,7 +70,7 @@ RE_TITULO = re.compile(r"(?i:munic[íi]pios?)\s+d[eao]s?\s+(.+?)\s*[-–/(,]\s*(
 
 
 def municipios_da_carta(muns: Municipios, titulo: str, uf_portal: str, nm_portal: str) -> tuple[list[str], str]:
-    """Códigos IBGE da carta: pelo título do item no RIGEO e, se falhar, pelo nome no portal."""
+    """IBGE codes of the map: from the title of the RIGEO item and, failing that, from the name on the portal."""
     m = RE_TITULO.search(titulo.strip())
     if m:
         cds = muns.casar_lista(m.group(2), m.group(1))

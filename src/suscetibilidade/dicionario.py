@@ -1,99 +1,111 @@
-"""Dicionário de dados dos arquivos publicados no Zenodo (gravado como dicionario.csv)."""
+"""Data dictionary of the files published on Zenodo (written as dicionario.csv).
+
+Column names, file names and the values inside the data are in Portuguese and stay that way, so
+that the published files and the code that reads them keep working. The descriptions are in
+English and give the meaning of each Portuguese value.
+"""
 
 PROCESSOS = ["inundacao", "enxurrada", "movimento_massa", "corrida_massa", "bacias_corrida_enxurrada"]
 CLASSES = ["muito_alta", "alta", "media", "baixa", "muito_baixa", "suscetivel", "nao_suscetivel", "desconhecida"]
 
+_PROCESSOS_EN = ("inundacao (flood), enxurrada (flash flood), movimento_massa (mass movement: landslides), "
+                 "corrida_massa (debris flow), bacias_corrida_enxurrada (drainage basins susceptible to "
+                 "debris flows and flash floods)")
+_CLASSES_EN = ("muito_alta (very high), alta (high), media (medium), baixa (low), muito_baixa (very low), "
+               "suscetivel (susceptible), nao_suscetivel (not susceptible), desconhecida (unknown: the original "
+               "value could not be classified)")
+
 _PARQUET = [
-    ("cd_mun", "texto", "Código IBGE do município (malha municipal 2024, 7 dígitos). Numa carta de mais de um município, o polígono vai para o município que contém o seu ponto interior"),
-    ("nm_mun", "texto", "Nome do município (malha municipal IBGE 2024)"),
-    ("sigla_uf", "texto", "Sigla da UF"),
-    ("handle", "texto", "Identificador do item no RIGEO. Página da carta: https://rigeo.sgb.gov.br/handle/<handle>"),
-    ("data_carta", "texto", "Data de publicação da carta no RIGEO (dc.date.issued), AAAA ou AAAA-MM"),
-    ("tema", "texto", "inundacao (inundação e enxurrada) ou massa (movimento de massa, corrida de massa e bacias); o mesmo do nome do arquivo"),
-    ("processo", "texto", "Processo, decidido pelo nome da camada na carta: " + ", ".join(PROCESSOS)),
-    ("esquema", "texto", "Como a camada classifica: ordinal (alta, média, baixa), binario (suscetível ou não) ou sem_classe"),
-    ("classe", "texto", "Classe normalizada: " + ", ".join(CLASSES)),
-    ("classe_num", "inteiro", "5 muito alta, 4 alta, 3 média, 2 baixa, 1 muito baixa. Só para esquema ordinal; vazio nas classes binárias"),
-    ("classe_orig", "texto", "Valor original da coluna de classe na carta"),
-    ("processo_orig", "texto", "Valor original da coluna de processo na carta, quando existe"),
-    ("arquivo_zip", "texto", "Zip do RIGEO de onde a camada foi lida"),
-    ("camada", "texto", "Caminho da camada dentro do zip (shapefile, ou GeoPackage/geodatabase::camada)"),
-    ("geometry", "geometria", "MultiPolygon em SIRGAS 2000 (EPSG:4674), geometria original da carta sem simplificação, 2D, corrigida com make_valid"),
+    ("cd_mun", "string", "IBGE municipality code (2024 municipal boundaries, 7 digits). In a map covering more than one municipality, each polygon goes to the municipality that contains its interior point"),
+    ("nm_mun", "string", "Municipality name (IBGE 2024 municipal boundaries)"),
+    ("sigla_uf", "string", "State (UF) abbreviation"),
+    ("handle", "string", "Identifier of the map's item in RIGEO, the SGB repository. Map page: https://rigeo.sgb.gov.br/handle/<handle>"),
+    ("data_carta", "string", "Publication date of the map in RIGEO (dc.date.issued), YYYY or YYYY-MM"),
+    ("tema", "string", "Theme, the same as in the file name: inundacao (flood: flood and flash flood) or massa (mass movement: mass movement, debris flow and basins)"),
+    ("processo", "string", "Process, set from the name of the layer in the map: " + _PROCESSOS_EN),
+    ("esquema", "string", "How the layer classifies susceptibility: ordinal (high, medium, low), binario (binary: susceptible or not) or sem_classe (no class)"),
+    ("classe", "string", "Normalized susceptibility class: " + _CLASSES_EN),
+    ("classe_num", "integer", "5 very high, 4 high, 3 medium, 2 low, 1 very low. Only for the ordinal scheme; empty for binary classes"),
+    ("classe_orig", "string", "Original value of the class column in the map (in Portuguese)"),
+    ("processo_orig", "string", "Original value of the process column in the map, when there is one"),
+    ("arquivo_zip", "string", "RIGEO zip the layer was read from"),
+    ("camada", "string", "Path of the layer inside the zip (shapefile, or GeoPackage/geodatabase::layer)"),
+    ("geometry", "geometry", "MultiPolygon in SIRGAS 2000 (EPSG:4674): original geometry of the map, not simplified, 2D, repaired with make_valid"),
 ]
 
 _CARTAS = [
-    ("handle", "texto", "Identificador do item no RIGEO (vazio quando o portal do SGB não tem link para o RIGEO)"),
-    ("url_rigeo", "texto", "Página da carta no RIGEO, com PDF do mapa, SIG e metadados"),
-    ("titulo", "texto", "Título da carta no RIGEO"),
-    ("sigla_uf", "texto", "UF da carta"),
-    ("cd_mun", "texto", "Código(s) IBGE do(s) município(s) da carta, separados por |"),
-    ("nm_mun", "texto", "Nome(s) do(s) município(s) na malha IBGE 2024, separados por |"),
-    ("nm_mun_portal", "texto", "Nome do município como aparece no portal do SGB"),
-    ("data_carta", "texto", "Data de publicação no RIGEO (dc.date.issued)"),
-    ("autores", "texto", "Autores da carta (dc.contributor.author)"),
-    ("escala", "texto", "Escala do mapa, extraída de dc.format"),
-    ("citacao", "texto", "Citação recomendada pelo SGB (dc.identifier.citation)"),
-    ("licenca_rigeo", "texto", "Valor de dc.rights no RIGEO (open ou vazio)"),
-    ("zips", "texto", "Zips do item lidos na harmonização, separados por |"),
-    ("incluida", "texto", "sim se a carta tem polígonos nos arquivos de suscetibilidade, nao caso contrário"),
-    ("temas", "texto", "Temas com polígonos desta carta (inundacao, massa)"),
-    ("processos", "texto", "Processos com polígonos desta carta"),
-    ("n_poligonos", "inteiro", "Polígonos desta carta nos arquivos de suscetibilidade"),
-    ("motivo", "texto", "Para carta não incluída: por que ficou de fora"),
+    ("handle", "string", "Identifier of the item in RIGEO (empty when the SGB portal has no link to RIGEO)"),
+    ("url_rigeo", "string", "Page of the map in RIGEO, with the map PDF, the GIS files and metadata"),
+    ("titulo", "string", "Title of the map in RIGEO (in Portuguese)"),
+    ("sigla_uf", "string", "State (UF) of the map"),
+    ("cd_mun", "string", "IBGE code(s) of the municipality(ies) of the map, separated by |"),
+    ("nm_mun", "string", "Name(s) of the municipality(ies) in the IBGE 2024 boundaries, separated by |"),
+    ("nm_mun_portal", "string", "Municipality name as it appears on the SGB portal"),
+    ("data_carta", "string", "Publication date in RIGEO (dc.date.issued)"),
+    ("autores", "string", "Authors of the map (dc.contributor.author)"),
+    ("escala", "string", "Map scale, taken from dc.format"),
+    ("citacao", "string", "Citation recommended by the SGB (dc.identifier.citation)"),
+    ("licenca_rigeo", "string", "Value of dc.rights in RIGEO (open or empty)"),
+    ("zips", "string", "Zips of the item read in the harmonization, separated by |"),
+    ("incluida", "string", "sim (yes) if the map has polygons in the susceptibility files, nao (no) otherwise"),
+    ("temas", "string", "Themes with polygons from this map (inundacao, massa)"),
+    ("processos", "string", "Processes with polygons from this map"),
+    ("n_poligonos", "integer", "Number of polygons from this map in the susceptibility files"),
+    ("motivo", "string", "For a map not included: why it was left out (in Portuguese; the README of the code repository has the English text of each reason)"),
 ]
 
 _MUNICIPIOS = [
-    ("cd_mun", "texto", "Código IBGE do município"),
-    ("nm_mun", "texto", "Nome do município"),
-    ("sigla_uf", "texto", "Sigla da UF"),
-    ("handle_inundacao", "texto", "Carta usada no tema inundação"),
-    ("data_inundacao", "texto", "Data dessa carta"),
-    ("handle_massa", "texto", "Carta usada no tema massa"),
-    ("data_massa", "texto", "Data dessa carta"),
+    ("cd_mun", "string", "IBGE municipality code"),
+    ("nm_mun", "string", "Municipality name"),
+    ("sigla_uf", "string", "State (UF) abbreviation"),
+    ("handle_inundacao", "string", "Map used for the inundacao (flood) theme"),
+    ("data_inundacao", "string", "Publication date of that map"),
+    ("handle_massa", "string", "Map used for the massa (mass movement) theme"),
+    ("data_massa", "string", "Publication date of that map"),
 ] + [c for p in PROCESSOS for c in [
-    (f"{p}_esquema", "texto", f"Esquema de classes do processo {p} no município (vazio se a carta não mapeia o processo)"),
-    (f"{p}_poligonos", "inteiro", f"Número de polígonos do processo {p}"),
+    (f"{p}_esquema", "string", f"Class scheme of the {p} process in the municipality: ordinal, binario (binary) or sem_classe (no class), several separated by |; empty if the map does not cover the process"),
+    (f"{p}_poligonos", "integer", f"Number of polygons of the {p} process"),
 ]]
 
 _RESUMO = [
-    ("sigla_uf", "texto", "Sigla da UF"),
-    ("tema", "texto", "inundacao ou massa"),
-    ("processo", "texto", "Processo"),
-    ("classe", "texto", "Classe normalizada"),
-    ("municipios", "inteiro", "Municípios com ao menos um polígono nesta combinação"),
-    ("poligonos", "inteiro", "Número de polígonos"),
+    ("sigla_uf", "string", "State (UF) abbreviation"),
+    ("tema", "string", "Theme: inundacao (flood) or massa (mass movement)"),
+    ("processo", "string", "Process (see the processo column of the susceptibility files)"),
+    ("classe", "string", "Normalized class (see the classe column of the susceptibility files)"),
+    ("municipios", "integer", "Municipalities with at least one polygon in this combination"),
+    ("poligonos", "integer", "Number of polygons"),
 ]
 
 _CAMADAS = [
-    ("handle", "texto", "Item do RIGEO"),
-    ("arquivo_zip", "texto", "Zip lido"),
-    ("camada", "texto", "Caminho da camada dentro do zip; vazio na linha que registra o próprio zip"),
-    ("tipo", "texto", "Tipo atribuído pelo nome da camada: inundacao, enxurrada, movimento_massa, corrida_massa ou bacias"),
-    ("crs_orig", "texto", "Sistema de referência original da camada"),
-    ("n", "inteiro", "Número de feições"),
-    ("esquema", "texto", "Esquema de classes da camada"),
-    ("situacao", "texto", "usada, duplicada de <camada>, descartada: <motivo>, excluida pelo nome, erro: <mensagem>, ou zip: md5 ok na linha que registra o zip"),
-    ("classes", "texto", "Valores originais da coluna de classe, separados por |"),
-    ("coluna_classe", "texto", "Nome da coluna de classe na camada original"),
+    ("handle", "string", "RIGEO item"),
+    ("arquivo_zip", "string", "Zip read"),
+    ("camada", "string", "Path of the layer inside the zip; empty in the row that logs the zip itself"),
+    ("tipo", "string", "Type assigned from the layer name: inundacao (flood), enxurrada (flash flood), movimento_massa (mass movement), corrida_massa (debris flow) or bacias (basins)"),
+    ("crs_orig", "string", "Original coordinate reference system of the layer ('sem crs, assumido <CRS>': no CRS in the source, <CRS> assumed)"),
+    ("n", "integer", "Number of features"),
+    ("esquema", "string", "Class scheme of the layer: ordinal, binario (binary), sem_classe (no class) or misto (mixed)"),
+    ("situacao", "string", "What happened to the layer: usada (used); duplicada de <layer> (duplicate of another layer, left out); descartada: <reason> (discarded: vazia = empty, fora do município (crs errado?) = outside the municipality (wrong CRS?), geometria <type> = not polygons, sem geometria válida = no valid geometry); excluida pelo nome (excluded by its name); erro: <message> (error reading it); zip: md5 ok (in the row that logs the zip); carta sem camada de suscetibilidade (map with no susceptibility layer)"),
+    ("classes", "string", "Original values of the class column, separated by |"),
+    ("coluna_classe", "string", "Name of the class column in the original layer"),
 ]
 
 _MALHA = [
-    ("cd_mun", "texto", "Código IBGE do município (7 dígitos). Inclui as áreas operacionais Lagoa Mirim (4300001) e Lagoa dos Patos (4300002), no RS, que não são municípios"),
-    ("nm_mun", "texto", "Nome do município"),
-    ("cd_rgi", "texto", "Código da região geográfica imediata"),
-    ("nm_rgi", "texto", "Nome da região geográfica imediata"),
-    ("cd_rgint", "texto", "Código da região geográfica intermediária"),
-    ("nm_rgint", "texto", "Nome da região geográfica intermediária"),
-    ("cd_uf", "texto", "Código da UF"),
-    ("nm_uf", "texto", "Nome da UF"),
-    ("sigla_uf", "texto", "Sigla da UF"),
-    ("cd_regia", "texto", "Código da grande região"),
-    ("nm_regia", "texto", "Nome da grande região"),
-    ("sigla_rg", "texto", "Sigla da grande região"),
-    ("cd_concu", "texto", "Código da concentração urbana, quando o município faz parte de uma"),
-    ("nm_concu", "texto", "Nome da concentração urbana"),
-    ("area_km2", "decimal", "Área do município em km², calculada pelo IBGE"),
-    ("geometry", "geometria", "MultiPolygon em SIRGAS 2000 (EPSG:4674), geometria original do IBGE (BR_Municipios_2024)"),
+    ("cd_mun", "string", "IBGE municipality code (7 digits). Includes the operational areas Lagoa Mirim (4300001) and Lagoa dos Patos (4300002), in RS, which are not municipalities"),
+    ("nm_mun", "string", "Municipality name"),
+    ("cd_rgi", "string", "Code of the immediate geographic region (região geográfica imediata)"),
+    ("nm_rgi", "string", "Name of the immediate geographic region"),
+    ("cd_rgint", "string", "Code of the intermediate geographic region (região geográfica intermediária)"),
+    ("nm_rgint", "string", "Name of the intermediate geographic region"),
+    ("cd_uf", "string", "State (UF) code"),
+    ("nm_uf", "string", "State name"),
+    ("sigla_uf", "string", "State (UF) abbreviation"),
+    ("cd_regia", "string", "Code of the major region (grande região)"),
+    ("nm_regia", "string", "Name of the major region (Norte, Nordeste, Sudeste, Sul, Centro-Oeste)"),
+    ("sigla_rg", "string", "Abbreviation of the major region"),
+    ("cd_concu", "string", "Code of the urban concentration (concentração urbana), when the municipality is part of one"),
+    ("nm_concu", "string", "Name of the urban concentration"),
+    ("area_km2", "decimal", "Area of the municipality in km², computed by IBGE"),
+    ("geometry", "geometry", "MultiPolygon in SIRGAS 2000 (EPSG:4674), original IBGE geometry (BR_Municipios_2024)"),
 ]
 
 ARQUIVOS = {

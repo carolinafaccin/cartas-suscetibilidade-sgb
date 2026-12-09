@@ -1,12 +1,12 @@
-# Ambiente
+# Environment
 venv/
 .venv/
 __pycache__/
 *.py[cod]
 .DS_Store
 
-# Configuração local
+# Local configuration
 config/config.local.json
 
-# Zips, malha do IBGE, intermediários da harmonização e fontes das figuras (ver src/suscetibilidade/config.py)
+# Zips, IBGE boundaries, intermediate files of the harmonization and figure fonts (see src/suscetibilidade/config.py)
 dados/
