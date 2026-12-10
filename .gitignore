@@ -8,5 +8,5 @@ __pycache__/
 # Local configuration
 config/config.local.json
 
-# Zips, IBGE boundaries, intermediate files of the harmonization and figure fonts (see src/suscetibilidade/config.py)
-dados/
+# IBGE boundaries, zips and intermediate files of the harmonization (see src/config.py)
+data/

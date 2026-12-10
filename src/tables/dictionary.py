@@ -5,10 +5,10 @@ that the published files and the code that reads them keep working. The descript
 English and give the meaning of each Portuguese value.
 """
 
-PROCESSOS = ["inundacao", "enxurrada", "movimento_massa", "corrida_massa", "bacias_corrida_enxurrada"]
+PROCESSES = ["inundacao", "enxurrada", "movimento_massa", "corrida_massa", "bacias_corrida_enxurrada"]
 CLASSES = ["muito_alta", "alta", "media", "baixa", "muito_baixa", "suscetivel", "nao_suscetivel", "desconhecida"]
 
-_PROCESSOS_EN = ("inundacao (flood), enxurrada (flash flood), movimento_massa (mass movement: landslides), "
+_PROCESSES_EN = ("inundacao (flood), enxurrada (flash flood), movimento_massa (mass movement: landslides), "
                  "corrida_massa (debris flow), bacias_corrida_enxurrada (drainage basins susceptible to "
                  "debris flows and flash floods)")
 _CLASSES_EN = ("muito_alta (very high), alta (high), media (medium), baixa (low), muito_baixa (very low), "
@@ -22,7 +22,7 @@ _PARQUET = [
     ("handle", "string", "Identifier of the map's item in RIGEO, the SGB repository. Map page: https://rigeo.sgb.gov.br/handle/<handle>"),
     ("data_carta", "string", "Publication date of the map in RIGEO (dc.date.issued), YYYY or YYYY-MM"),
     ("tema", "string", "Theme, the same as in the file name: inundacao (flood: flood and flash flood) or massa (mass movement: mass movement, debris flow and basins)"),
-    ("processo", "string", "Process, set from the name of the layer in the map: " + _PROCESSOS_EN),
+    ("processo", "string", "Process, set from the name of the layer in the map: " + _PROCESSES_EN),
     ("esquema", "string", "How the layer classifies susceptibility: ordinal (high, medium, low), binario (binary: susceptible or not) or sem_classe (no class)"),
     ("classe", "string", "Normalized susceptibility class: " + _CLASSES_EN),
     ("classe_num", "integer", "5 very high, 4 high, 3 medium, 2 low, 1 very low. Only for the ordinal scheme; empty for binary classes"),
@@ -33,7 +33,7 @@ _PARQUET = [
     ("geometry", "geometry", "MultiPolygon in SIRGAS 2000 (EPSG:4674): original geometry of the map, not simplified, 2D, repaired with make_valid"),
 ]
 
-_CARTAS = [
+_MAPS = [
     ("handle", "string", "Identifier of the item in RIGEO (empty when the SGB portal has no link to RIGEO)"),
     ("url_rigeo", "string", "Page of the map in RIGEO, with the map PDF, the GIS files and metadata"),
     ("titulo", "string", "Title of the map in RIGEO (in Portuguese)"),
@@ -54,7 +54,7 @@ _CARTAS = [
     ("motivo", "string", "For a map not included: why it was left out (in Portuguese; the README of the code repository has the English text of each reason)"),
 ]
 
-_MUNICIPIOS = [
+_MUNICIPALITIES = [
     ("cd_mun", "string", "IBGE municipality code"),
     ("nm_mun", "string", "Municipality name"),
     ("sigla_uf", "string", "State (UF) abbreviation"),
@@ -62,12 +62,12 @@ _MUNICIPIOS = [
     ("data_inundacao", "string", "Publication date of that map"),
     ("handle_massa", "string", "Map used for the massa (mass movement) theme"),
     ("data_massa", "string", "Publication date of that map"),
-] + [c for p in PROCESSOS for c in [
+] + [c for p in PROCESSES for c in [
     (f"{p}_esquema", "string", f"Class scheme of the {p} process in the municipality: ordinal, binario (binary) or sem_classe (no class), several separated by |; empty if the map does not cover the process"),
     (f"{p}_poligonos", "integer", f"Number of polygons of the {p} process"),
 ]]
 
-_RESUMO = [
+_SUMMARY = [
     ("sigla_uf", "string", "State (UF) abbreviation"),
     ("tema", "string", "Theme: inundacao (flood) or massa (mass movement)"),
     ("processo", "string", "Process (see the processo column of the susceptibility files)"),
@@ -76,7 +76,7 @@ _RESUMO = [
     ("poligonos", "integer", "Number of polygons"),
 ]
 
-_CAMADAS = [
+_LAYERS = [
     ("handle", "string", "RIGEO item"),
     ("arquivo_zip", "string", "Zip read"),
     ("camada", "string", "Path of the layer inside the zip; empty in the row that logs the zip itself"),
@@ -89,7 +89,7 @@ _CAMADAS = [
     ("coluna_classe", "string", "Name of the class column in the original layer"),
 ]
 
-_MALHA = [
+_BOUNDARIES = [
     ("cd_mun", "string", "IBGE municipality code (7 digits). Includes the operational areas Lagoa Mirim (4300001) and Lagoa dos Patos (4300002), in RS, which are not municipalities"),
     ("nm_mun", "string", "Municipality name"),
     ("cd_rgi", "string", "Code of the immediate geographic region (região geográfica imediata)"),
@@ -108,18 +108,18 @@ _MALHA = [
     ("geometry", "geometry", "MultiPolygon in SIRGAS 2000 (EPSG:4674), original IBGE geometry (BR_Municipios_2024)"),
 ]
 
-ARQUIVOS = {
+FILES = {
     "suscetibilidade_<tema>_<UF>.parquet": _PARQUET,
-    "cartas.csv": _CARTAS,
-    "municipios.csv": _MUNICIPIOS,
-    "resumo_por_uf.csv": _RESUMO,
-    "camadas.csv": _CAMADAS,
-    "malha_municipal_ibge_2024.parquet": _MALHA,
+    "cartas.csv": _MAPS,
+    "municipios.csv": _MUNICIPALITIES,
+    "resumo_por_uf.csv": _SUMMARY,
+    "camadas.csv": _LAYERS,
+    "malha_municipal_ibge_2024.parquet": _BOUNDARIES,
 }
 
-COLUNAS_PARQUET = [c for c, _, _ in _PARQUET]
+PARQUET_COLUMNS = [c for c, _, _ in _PARQUET]
 
 
-def linhas() -> list[dict]:
-    return [{"arquivo": arq, "coluna": c, "tipo": t, "descricao": d}
-            for arq, cols in ARQUIVOS.items() for c, t, d in cols]
+def rows() -> list[dict]:
+    return [{"arquivo": file, "coluna": c, "tipo": t, "descricao": d}
+            for file, cols in FILES.items() for c, t, d in cols]

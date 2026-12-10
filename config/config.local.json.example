@@ -1,6 +1,6 @@
 {
-  "dados_dir": "/caminho/para/dados",
+  "data_dir": "/path/to/data",
   "zips_dir": "",
-  "saida_dir": "/caminho/para/saida",
-  "malha_municipal": ""
+  "output_dir": "/path/to/output",
+  "boundaries": ""
 }
