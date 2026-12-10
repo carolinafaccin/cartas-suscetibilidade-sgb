@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "sgb-susceptibility-br: the SGB municipal susceptibility maps in a harmonized national dataset"
+authors:
+  - family-names: Faccin
+    given-names: Carolina
+repository-code: "https://github.com/carolinafaccin/sgb-susceptibility-br"
+license: GPL-3.0
+doi: 10.5281/zenodo.23417168
