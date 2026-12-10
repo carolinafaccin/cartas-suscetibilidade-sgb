@@ -1,16 +1,16 @@
 {
-  "observacao": "zips_dir and output_dir in config.local.json point to the local partial copy; never bring the whole zips folder (346 GB). To update or add municipalities: bring only the documentation and the zips of those municipalities (set 'atualizacao' plus `caminho sources/sgb/cartas_suscetibilidade/t0/<handle>` for each one), run, and return the outputs. Read the data tool's README first.",
-  "conjuntos": {
+  "note": "zips_dir and output_dir in config.local.json point to the local partial copy; never bring the whole zips folder (346 GB). To update or add municipalities: bring only the documentation and the zips of those municipalities (set 'atualizacao' plus `caminho sources/sgb/cartas_suscetibilidade/t0/<handle>` for each one), run, and return the outputs. Read the data tool's README first.",
+  "datasets": {
     "atualizacao": {
-      "padrao": true,
-      "descricao": "documentation and published output; the zips come one by one with `caminho`",
-      "ler": [
+      "default": true,
+      "description": "documentation and published output; the zips come one by one with `caminho`",
+      "read": [
         "sources/sgb/README.md",
         "sources/sgb/cartas_suscetibilidade/README.md",
         "sources/sgb/cartas_suscetibilidade/_docs",
         "sources/faccin_zenodo/cartas-suscetibilidade-sgb"
       ],
-      "escrever": [
+      "write": [
         "sources/faccin_zenodo/cartas-suscetibilidade-sgb",
         "sources/sgb/cartas_suscetibilidade/t0"
       ]
